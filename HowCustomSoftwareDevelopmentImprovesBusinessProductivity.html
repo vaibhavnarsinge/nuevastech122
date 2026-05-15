@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+	<meta name="description" content="How custom software development improves business productivity. Why companies invest in tailored digital solutions instead of off-the-shelf software. Nuevas Technologies.">
+	<meta name="keywords" content="custom software development, business productivity, tailored digital solutions, workflow automation, enterprise software, Nuevas Technologies">
+	<meta name="author" content="Awaiken">
+	<!-- Page Title -->
+    <title>How Custom Software Improves Business Productivity | Nuevas Technologies</title>
+	<!-- Favicon Icon -->
+	<link rel="shortcut icon" type="image/x-icon" href="images/favicon/nuevasFavicon.png">
+	<!-- Google Fonts Css-->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap" rel="stylesheet">
+	<!-- Bootstrap Css -->
+	<link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+	<!-- SlickNav Css -->
+	<link href="css/slicknav.min.css" rel="stylesheet">
+	<!-- Swiper Css -->
+	<link rel="stylesheet" href="css/swiper-bundle.min.css">
+	<!-- Font Awesome Icon Css-->
+	<link href="css/all.css" rel="stylesheet" media="screen">
+	<!-- Animated Css -->
+	<link href="css/animate.css" rel="stylesheet">
+    <!-- Magnific Popup Core Css File -->
+	<link rel="stylesheet" href="css/magnific-popup.css">
+	<!-- Mouse Cursor Css File -->
+	<link rel="stylesheet" href="css/mousecursor.css">
+	<!-- Main Custom Css -->
+	<link href="css/custom.css" rel="stylesheet" media="screen">
+	<style>
+		/* Page design - matches CustomWebAppDevelopmentSolutionsforModernBusinesses */
+		.webapp-page .page-intro-subtitle { font-size: 1.15rem; color: var(--text-color); opacity: 0.9; max-width: 800px; margin: 1.25rem auto 0; line-height: 1.8; }
+		.webapp-page .section-divider { height: 1px; background: linear-gradient(90deg, transparent, var(--divider-color), var(--accent-color), var(--divider-color), transparent); margin: 3rem 0; }
+		.webapp-page .content-card { background: var(--white-color); border-radius: 20px; padding: 2.5rem; margin-bottom: 2rem; box-shadow: 0 4px 24px rgba(1, 147, 151, 0.08); border-left: 4px solid var(--accent-color); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+		.webapp-page .content-card:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(1, 147, 151, 0.12); }
+		.webapp-page .business-process-steps .how-work-item { background: var(--white-color); border-radius: 12px; padding: 1rem 1.25rem; box-shadow: 0 1px 8px rgba(0,0,0,0.05); transition: all 0.25s ease; border: 1px solid rgba(1, 147, 151, 0.1); }
+		.webapp-page .business-process-steps .how-work-item:hover { box-shadow: 0 4px 16px rgba(1, 147, 151, 0.1); border-color: var(--accent-color); transform: translateY(-2px); }
+		.webapp-page .business-process-steps .how-work-content { border-top: none; padding-top: 0.6rem; margin-top: 0rem; }
+		.webapp-page .business-process-steps .how-work-content h3 { font-size: 1rem; margin-bottom: 0.25rem; }
+		.webapp-page .business-process-steps .how-work-content p { font-size: 0.9rem; line-height: 1.4; }
+		.webapp-page .business-process-steps .how-work-item .icon-box { width: 36px !important; height: 36px !important; min-width: 36px !important; }
+		.webapp-page .business-process-steps .how-work-item .icon-box img { width: 18px !important; max-width: 18px !important; }
+		.webapp-page .business-planing-images { gap: 24px; }
+		.webapp-page .business-planing-img figure { border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+		.webapp-page .accordion-item { border: 1px solid var(--divider-color); border-radius: 12px !important; margin-bottom: 12px; overflow: hidden; }
+		.webapp-page .accordion-button:not(.collapsed) { background: linear-gradient(135deg, rgba(1,147,151,0.08), rgba(115,237,124,0.08)); color: var(--primary-color); }
+		.webapp-page .accordion-button:focus { box-shadow: 0 0 0 0.2rem rgba(1,147,151,0.2); border-color: var(--accent-color); }
+		.webapp-page .service-entry h3 { font-size: 1.5rem; margin-top: 0.5rem; margin-bottom: 1rem; }
+		.webapp-page .service-entry hr { border: none; height: 1px; background: linear-gradient(90deg, transparent, var(--divider-color), transparent); margin: 2.5rem 0; }
+		.webapp-page .feature-cards-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+		.webapp-page .feature-card { background: var(--white-color); border-radius: 14px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.06); transition: all 0.3s ease; display: flex; flex-direction: column; border: 1px solid rgba(0,0,0,0.04); min-width: 0; }
+		.webapp-page .feature-card:hover { box-shadow: 0 8px 24px rgba(1,147,151,0.12); transform: translateY(-2px); }
+		.webapp-page .feature-card-top { display: flex; align-items: stretch; min-height: 80px; }
+		.webapp-page .feature-card-title { flex: 1; padding: 1rem 1.25rem; font-size: 1rem; font-weight: 700; color: var(--primary-color); line-height: 1.3; display: flex; align-items: center; }
+		.webapp-page .feature-card-icon-wrap { width: 90px; min-width: 90px; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+		.webapp-page .feature-card-icon-wrap.i-teal { background: rgba(1,147,151,0.12); }
+		.webapp-page .feature-card-icon-wrap.i-mint { background: rgba(115,237,124,0.2); }
+		.webapp-page .feature-card-icon-wrap.i-purple { background: rgba(147,112,219,0.12); }
+		.webapp-page .feature-card-icon-wrap.i-blue { background: rgba(135,206,250,0.25); }
+		.webapp-page .feature-card-icon-wrap i { font-size: 1.75rem; color: var(--dark-color); }
+		.webapp-page .feature-card-bottom { padding: 0.75rem 1.25rem 1rem; border-top: 1px solid rgba(0,0,0,0.05); }
+		.webapp-page .feature-card-desc { font-size: 0.875rem; line-height: 1.5; color: var(--text-color); margin: 0; }
+		.webapp-page .tech-integration-block { background: linear-gradient(135deg, rgba(1,147,151,0.06) 0%, rgba(115,237,124,0.04) 100%); border-radius: 16px; padding: 1.5rem; border: 1px solid rgba(1,147,151,0.12); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.75rem; }
+		.webapp-page .tech-integration-block .tech-item { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--white-color); padding: 10px 12px; border-radius: 10px; font-weight: 500; font-size: 0.85rem; box-shadow: 0 1px 6px rgba(0,0,0,0.05); transition: all 0.25s ease; text-align: center; }
+		.webapp-page .tech-integration-block .tech-item:hover { transform: scale(1.03); box-shadow: 0 4px 20px rgba(1,147,151,0.15); }
+		.webapp-page .productivity-outcomes { background: linear-gradient(135deg, rgba(1,147,151,0.06) 0%, rgba(115,237,124,0.04) 100%); border-radius: 16px; padding: 1.5rem; border: 1px solid rgba(1,147,151,0.12); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.75rem; flex-wrap: wrap; }
+		.webapp-page .productivity-outcomes .outcome-item { display: inline-flex; align-items: center; gap: 8px; background: var(--white-color); padding: 10px 16px; border-radius: 10px; margin: 6px; font-size: 0.9rem; font-weight: 500; box-shadow: 0 1px 6px rgba(0,0,0,0.05); transition: all 0.25s ease; }
+		.webapp-page .productivity-outcomes .outcome-item:hover { transform: scale(1.02); box-shadow: 0 4px 16px rgba(1,147,151,0.12); }
+		.webapp-page .service-entry-img figure { border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+		@media (max-width: 991px) { .webapp-page .business-process-steps .col-lg-4 { margin-bottom: 1rem; } .webapp-page .feature-cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .webapp-page .tech-integration-block, .webapp-page .productivity-outcomes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+		@media (max-width: 575px) { .webapp-page .feature-cards-grid { grid-template-columns: 1fr; } }
+	</style>
+</head>
+<body class="webapp-page">
+
+    <!-- Header Start -->
+    <header class="main-header header-scroll-effect">
+
+        <div class="header-sticky">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <!-- Logo Start -->
+                    <a class="navbar-brand" href="./" style="width: 25%;">
+                        <img src="images/logo/nuevasVCOLORlogo.png" alt="Logo" style="width: 45%;">
+                    </a>
+                    <!-- Logo End -->
+
+                    <!-- Main Menu Start -->
+                    <div class="collapse navbar-collapse main-menu">
+                        <div class="nav-menu-wrapper">
+                            <ul class="navbar-nav mr-auto" id="menu">
+                                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                                <li class="nav-item submenu"><a class="nav-link" href="product.html">Products</a>
+
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#bike-tracker">Bike Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#pet-tracker">Pet Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#car-tracker">Car Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#kids-tracker">Kids Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#assets-tracker">Assets Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#container-tracker">Container Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#rfid-system">RFID System</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-dashcam">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-mdvr">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#vision-360-system">360 Degree Vision System</a></li>
+                                    </ul>
+
+                                </li>
+                                <li class="nav-item submenu"><a class="nav-link" href="#">Solutions</a>
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="vehicle-health-monitoring-and-iot.html">Vehicle Health Monitoring & IoT</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="system-integration.html">System Integration</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="web-app-solution.html">Web App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="mobile-app-solution.html">Mobile App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="consulting-solution.html">IT Consulting Solutions</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="crm-solution.html">CRM Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="erp-solution.html">ERP Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-dashcam.html">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-mdvr.html">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="360-vision.html">AI 360° Vision Systems</a></li>
+                                    </ul>
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                        <!-- Header Btn Start -->
+                        <div class="header-btn d-inline-flex">
+                            <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn" style="padding: 10px 54px 10px 20px !important;">Login</a>
+                        </div>
+                        <!-- Header Btn End -->
+
+                    </div>
+
+                    <!-- Main Menu End -->
+
+                    <div class="header-mobile-actions d-flex align-items-center">
+                        <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn mobile-login-btn">Login</a>
+                        <div class="navbar-toggle"></div>
+                    </div>
+                </div>
+
+            </nav>
+
+            <div class="responsive-menu"></div>
+
+        </div>
+
+    </header>
+    <!-- Header End -->
+
+    <!-- Page Header Start -->
+	<div class="page-header bg-section parallaxie">
+        <!-- Page Header Box Start -->
+        <div class="page-header-box">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <!-- Page Header Content Start -->
+                        <div class="page-header-content">
+                            <h1 class="wow fadeInUp">Custom Software <span>Development</span></h1>
+                            <nav class="wow fadeInUp" data-wow-delay="0.25s">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a href="./">home</a></li>
+                                    <li class="breadcrumb-item"><a href="allblogs.html">blogs</a></li>
+                                    <li class="breadcrumb-item active" aria-current="page">custom software development</li>
+                                </ol>
+                            </nav>
+                        </div>
+                        <!-- Page Header Content End -->
+                    </div>
+                </div>
+            </div>
+        </div>	
+        <!-- Page Header Box End -->	
+	</div>
+	<!-- Page Header End -->
+
+    <!-- Page Intro Section -->
+    <div class="our-faq-section service-faqs-section pt-5 pb-0">
+        <div class="section-title">
+            <h2 class="wow fadeInUp text-center" data-wow-delay="0.2s">How custom software development <span>improves business productivity</span></h2>
+            <p class="wow fadeInUp page-intro-subtitle text-center" data-wow-delay="0.3s">Why companies invest in tailored digital solutions instead of off-the-shelf software for greater control and efficiency.</p>
+        </div>
+    </div>
+
+    <!-- Page Service Single Start -->
+    <div class="page-service-single pt-0">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <!-- Service Single Content Start -->
+                    <div class="service-single-content">
+
+                        <!-- Service Entry Start -->
+                        <div class="service-entry">
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">In today's competitive business environment, organizations rely heavily on technology to manage operations, streamline processes, and improve productivity. While many businesses start with standard software solutions, they often discover that <strong>off-the-shelf applications cannot fully meet their unique operational needs</strong>.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">This is where <strong>custom software development</strong> becomes a valuable investment. Tailored digital solutions are designed specifically for a company's workflows, helping businesses automate tasks, manage data efficiently, and improve overall performance. Technology providers like Nuevas Technologies Pvt. Ltd. specialize in building customized software systems that align with the operational goals of modern businesses.</p>
+
+                            <hr class="wow fadeInUp" data-wow-delay="0.3s">
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Understanding Custom Software Development</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Custom software development involves creating applications that are designed specifically for a particular organization or industry. Unlike generic software products that serve a wide range of users, custom solutions are built to support <strong>specific business processes and operational requirements</strong>.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">These solutions can include:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Enterprise management systems</li>
+                                <li>Workflow automation platforms</li>
+                                <li>Asset and inventory management tools</li>
+                                <li>Customer management systems</li>
+                                <li>Data analytics and reporting platforms</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">By tailoring the software to fit their operations, businesses gain greater control over how their technology supports productivity and efficiency.</p>
+
+                            <!-- Service Entry Img Start -->
+                            <div class="service-entry-img">
+                                <figure class="image-anime reveal">
+                                    <img src="images/service-entry-1.jpg" alt="Custom software development for business productivity">
+                                </figure>
+                            </div>
+                            <!-- Service Entry Img End -->
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Limitations of Off-the-Shelf Software</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">Off-the-shelf software products are designed for general use and may not align perfectly with a company's processes. Businesses often need to adapt their workflows to fit the software rather than the other way around.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Common limitations include:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Features that do not match business requirements</li>
+                                <li>Limited flexibility for customization</li>
+                                <li>Difficulty integrating with existing systems</li>
+                                <li>Licensing costs that increase over time</li>
+                                <li>Restrictions on scalability and expansion</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">These challenges can slow down operations and create inefficiencies across departments.</p>
+
+                            <!-- Business Process Start -->
+                            <div class="business-process-steps">
+                                <div class="row">
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="how-work-item wow fadeInUp">
+                                            <div class="icon-box">
+                                                <img src="images/icon-how-work-1.svg" alt="">
+                                            </div>
+                                            <div class="how-work-content">
+                                                <h3><span>01.</span> Data entry and reporting</h3>
+                                                <p>Automate repetitive data tasks and generate accurate reports.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="how-work-item wow fadeInUp" data-wow-delay="0.2s">
+                                            <div class="icon-box">
+                                                <img src="images/icon-how-work-3.svg" alt="">
+                                            </div>
+                                            <div class="how-work-content">
+                                                <h3><span>02.</span> Inventory and asset tracking</h3>
+                                                <p>Track assets and inventory in real-time for better visibility.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="how-work-item wow fadeInUp" data-wow-delay="0.4s">
+                                            <div class="icon-box">
+                                                <img src="images/icon-how-work-2.svg" alt="">
+                                            </div>
+                                            <div class="how-work-content">
+                                                <h3><span>03.</span> Task assignment and monitoring</h3>
+                                                <p>Streamline workflow with automated task management.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Business Process End -->
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Increased Efficiency Through Automation</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">One of the biggest advantages of custom software is the ability to <strong>automate repetitive and time-consuming tasks</strong>. Automation allows businesses to reduce manual effort and improve accuracy.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Examples of automated processes include:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Data entry and reporting</li>
+                                <li>Inventory and asset tracking</li>
+                                <li>Customer communication workflows</li>
+                                <li>Billing and financial management</li>
+                                <li>Task assignment and monitoring</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">By automating routine operations, employees can focus on strategic activities that contribute to business growth.</p>
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Better Integration with Existing Systems</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">Most organizations already use multiple digital tools for different functions such as accounting, inventory, CRM, and operations. Custom software can be designed to integrate with these systems, ensuring smooth data flow across platforms.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Integration benefits include:</p>
+
+                            <div class="productivity-outcomes wow fadeInUp mt-3 mb-4">
+                                <span class="outcome-item"><i class="fa-solid fa-sync me-2" style="color: var(--accent-color);"></i> Real-time data synchronization</span>
+                                <span class="outcome-item"><i class="fa-solid fa-hand-pointer me-2" style="color: var(--accent-color);"></i> Reduced manual data transfer</span>
+                                <span class="outcome-item"><i class="fa-solid fa-people-group me-2" style="color: var(--accent-color);"></i> Improved collaboration between departments</span>
+                                <span class="outcome-item"><i class="fa-solid fa-chart-line me-2" style="color: var(--accent-color);"></i> More accurate reporting and analytics</span>
+                            </div>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">Companies like Nuevas Technologies Pvt. Ltd. develop scalable software solutions that connect multiple business systems into a unified platform.</p>
+
+                            <!-- Business Planing Images Start -->
+                            <div class="business-planing-images">
+                                <div class="business-planing-img">
+                                    <figure class="image-anime reveal">
+                                        <img src="images/service-entry-2.jpg" alt="System integration and workflow automation">
+                                    </figure>
+                                </div>
+                                <div class="business-planing-img">
+                                    <figure class="image-anime reveal">
+                                        <img src="images/service-entry-3.jpg" alt="Scalable custom software solutions">
+                                    </figure>
+                                </div>
+                            </div>
+                            <!-- Business Planing Images End -->
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Scalability for Business Growth</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">As businesses grow, their operational needs evolve. Custom software is built with scalability in mind, allowing organizations to expand features, users, and capabilities without replacing the entire system.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Scalable solutions enable businesses to:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Add new modules or functionalities</li>
+                                <li>Support increasing volumes of data</li>
+                                <li>Integrate new technologies and platforms</li>
+                                <li>Adapt to changing market demands</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">This flexibility ensures that the software continues to support business growth over time.</p>
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Enhanced Security and Data Control</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">Custom software solutions also provide better control over data security. Organizations can implement security measures tailored to their specific compliance and operational requirements.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Security advantages include:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Controlled access for users and departments</li>
+                                <li>Secure data storage and encryption</li>
+                                <li>Customized authentication systems</li>
+                                <li>Protection against unauthorized access</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">This level of control helps businesses safeguard sensitive information and maintain regulatory compliance.</p>
+
+                            <hr class="wow fadeInUp" data-wow-delay="0.3s">
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Conclusion</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">Custom software development plays a critical role in improving business productivity and operational efficiency. By creating solutions tailored to their unique workflows, organizations can automate tasks, integrate systems, and manage data more effectively.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">With expertise in enterprise software development, Nuevas Technologies Pvt. Ltd. helps businesses design and implement powerful digital solutions that support long-term growth and innovation.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.8s">Investing in custom software enables organizations to move beyond the limitations of generic tools and build technology platforms that truly support their operational goals and productivity.</p>
+
+                        </div>
+                        <!-- Service Entry End -->
+
+                        <!-- Our FAQs Section Start -->
+                        <div class="our-faq-section service-faqs-section">
+                            <div class="section-title">
+                                <h2 class="wow fadeInUp" data-wow-delay="0.2s">Frequently <span>asked questions</span></h2>
+                            </div>
+
+                            <div class="faq-accordion" id="faqaccordion">
+                                <div class="accordion-item wow fadeInUp">
+                                    <h2 class="accordion-header" id="heading1">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                                            What is custom software development and how does it differ from off-the-shelf software?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="heading1" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Custom software development involves creating applications designed specifically for a particular organization or industry. Unlike off-the-shelf software built for general use, custom solutions support specific business processes, workflows, and operational requirements. Businesses gain greater control over functionality, integration, and scalability.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.2s">
+                                    <h2 class="accordion-header" id="heading2">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                                            How does custom software improve business productivity through automation?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Custom software automates repetitive and time-consuming tasks such as data entry, reporting, inventory tracking, customer communication workflows, billing, and task assignment. By reducing manual effort and improving accuracy, employees can focus on strategic activities that drive business growth.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.4s">
+                                    <h2 class="accordion-header" id="heading3">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                                            Can custom software integrate with our existing systems?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Yes. Custom software is designed to integrate seamlessly with your existing accounting, inventory, CRM, and operational systems. This enables real-time data synchronization, reduces manual data transfer, and improves collaboration across departments. Companies like Nuevas Technologies develop scalable solutions that connect multiple business systems into a unified platform.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.6s">
+                                    <h2 class="accordion-header" id="heading4">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                                            What security advantages does custom software provide?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Custom software allows organizations to implement security measures tailored to their specific compliance and operational requirements. Benefits include controlled user and department access, secure data storage and encryption, customized authentication systems, and protection against unauthorized access—helping businesses safeguard sensitive information and maintain regulatory compliance.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Our FAQs Section End -->
+                    </div>
+                    <!-- Service Single Content End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Service Single End -->
+
+    <!-- Footer Start -->
+    <footer class="main-footer bg-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-3">
+
+                    <div class="about-footer">
+                        <a class="navbar-brand" href="./">
+                            <img class="footer-brand-logo" src="images/logo/nuevasVCOLORlogo.png" alt="Logo">
+                        </a>
+                    </div>
+
+                    <div class="accordion-body text-white mt-3">
+                        <p>
+                            "Providing advanced GPS tracking solutions through smart hardware and real-time software integration.
+                            Stay connected for updates, product innovations, and smarter ways to track what matters."
+                        </p>
+                    </div>
+
+                    <div class="mt-3 col-md-12 col-6 d-none d-md-block">
+                        <div class="header-btn d-inline-flex">
+                            <a href="contact.html" class="btn-default">get in touch</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 col-md-6" style="font-size: 14px !important;">
+
+                    <div class="row px-md-5 px-2">
+                        <div class="col-md-6 col-5 ps-md-5 mb-4 mb-md-0">
+
+                            <div class="footer-contact-info mb-3"
+                                style=" border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                <h3 class="mb-1">Company</h3>
+                            </div>
+
+                            <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                <ul class="d-flex flex-column text-start">
+                                    <li style="width: 100%;"><a href="index.html">Home</a></li>
+                                    <li style="width: 100%;"><a href="about.html">About</a></li>
+                                    <li style="width: 100%;"><a href="contact.html">Contact</a></li>
+                                    <li style="width: 100%;"><a href="product.html">Products</a></li>
+                                    <li style="width: 100%;"><a href="index.html#industries">Industries</a></li>
+                                </ul>
+                            </div>
+
+                        </div>
+
+                        <div class="col-md-6 col-7 pe-md-5">
+
+                            <div class="footer-contact-info mb-3"
+                                style=" border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                <h3 class="mb-1">Solutions</h3>
+                            </div>
+
+                            <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                <ul class="d-flex flex-column text-start">
+                                    <li style="width: 100%;"><a href="vehicle-health-monitoring-and-iot.html">Vehicle Tracking & IoT</a></li>
+                                    <li style="width: 100%;"><a href="system-integration.html">System Integration</a></li>
+                                    <li style="width: 100%;"><a href="web-app-solution.html">Web App Development</a></li>
+                                    <li style="width: 100%;"><a href="mobile-app-solution.html">Mobile App Development</a></li>
+                                    <li style="width: 100%;"><a href="consulting-solution.html">IT Consulting Solution</a></li>
+                                    <li style="width: 100%;"><a href="crm-solution.html">CRM Development</a></li>
+                                    <li style="width: 100%;"><a href="erp-solution.html">ERP Development</a></li>
+                                    <li style="width: 100%;"><a href="ai-dashcam.html">AI Dashcam</a></li>
+                                    <li style="width: 100%;"><a href="ai-mdvr.html">AI MDVR</a></li>
+                                    <li style="width: 100%;"><a href="360-vision.html">AI 360° Vision Systems</a></li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-3">
+
+                    <div class="row">
+
+                        <div class="footer-contact-info">
+                            <h3 class="mb-2">Contact Information</h3>
+
+                            <div class="contact-info-body mb-3" style="align-items: flex-start;">
+
+                                <div class="icon-box me-2 mt-1" style="width: 30px; height: 30px; border: none;">
+                                    <img style="width: 18px; height: 18px;" src="images/icon-location.svg" alt="">
+                                </div>
+                                <div>
+                                    <a href="https://www.google.com/maps/place/Nuevas+Technologies+Pvt.+Ltd/data=!4m7!3m6!1s0x3bc2b8c9a4894ecb:0xa12daa5b17e07105!8m2!3d18.59643!4d73.7187876!16s%2Fg%2F11h0d0zbc!19sChIJy06JpMm4wjsRBXHgF1uqLaE" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">
+                                    <h1 class="mt-0 p-0" 
+                                        style="color: white; font-size: 0.8rem; text-decoration: none;">
+                                       <span style="background-clip: text; -webkit-text-fill-color: transparent;
+                                        background-image: linear-gradient(267.43deg, var(--accent-color) 4.95%, var(--dark-color) 97.92%);  font-size: 13px; text-decoration: underline;">
+                                        Corporate Office
+                                        </span> <br>
+                                        <span style="font-size: 14px; font-weight: 350;">1116 Gera Imperium Rise, <br>
+                                        Opp to Wipro Circle, Hinjewadi Phase 2, <br>
+                                        Pune - 411057</span>
+                                    </h1>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="row mb-4">
+                            <div class="footer-contact-info">
+                                <div class="contact-info-body mb-3">
+                                    <div class="icon-box me-2" style="width: 30px; height: 30px; border: none;">
+                                        <img style="width: 18px; height: 18px;" src="images/icon-mail.svg" alt="">
+                                    </div>
+                                    <a href="mailto:info@nuevastech.com" style="color: white; font-size: 14px; text-decoration: none;">info@nuevastech.com</a>
+                                </div>
+
+                                <div class="contact-info-body">
+                                    <div class="icon-box me-2" style="width: 30px; height: 30px; border: none;">
+                                        <img style="width: 18px; height: 18px;" src="images/icon-phone.svg" alt="">
+                                    </div>
+                                    <a href="tel:+919665555777" style="color: white; font-size: 14px; text-decoration: none;">966 5555 777</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="footer-contact-info">
+                                <h3 class="mb-0">Follow Us</h3>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-12 col-6 pe-0">
+                                <div class="footer-social-links m-0">
+                                    <ul>
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://in.pinterest.com/nuevastech/" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color);" class="fa-brands fa-pinterest-p"></i></a></li>
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://x.com/Nuevas_tech" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color);" class="fa-brands fa-x-twitter"></i></a></li>
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://in.linkedin.com/company/nuevas-technologies-pvt-ltd" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color);" class="fa-brands fa-linkedin-in"></i></a></li>
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://www.instagram.com/accounts/login/?next=%2Fnuevastechnologies123%2F&source=omni_redirect" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color);" class="fa-brands fa-instagram"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="row footer-copyright m-0 mt-4 p-0 pt-3">
+                <div class="footer-menu col-md-9 col-12">
+                    <ul class="footer-policy-links">
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-condition.html">Terms and Conditions</a></li>
+                        <li><a href="cancellation-policy.html">Cancellation & Refund Policy</a></li>
+                        <li><a href="shippingdeliverypolicy.html">Shipping & Delivery Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class=" col-md-3 col-12">
+                    <p class="text-white" >© 2026 Nuevastech. All rights reserved.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Jquery Library File -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap js file -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- Validator js file -->
+    <script src="js/validator.min.js"></script>
+    <!-- SlickNav js file -->
+    <script src="js/jquery.slicknav.js"></script>
+    <!-- Swiper js file -->
+    <script src="js/swiper-bundle.min.js"></script>
+    <!-- Counter js file -->
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <!-- Magnific js file -->
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <!-- SmoothScroll -->
+    <script src="js/SmoothScroll.js"></script>
+    <!-- Parallax js -->
+    <script src="js/parallaxie.js"></script>
+    <!-- MagicCursor js file -->
+    <script src="js/gsap.min.js"></script>
+    <script src="js/magiccursor.js"></script>
+    <!-- Text Effect js file -->
+    <script src="js/SplitText.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <!-- YTPlayer js File -->
+    <script src="js/jquery.mb.YTPlayer.min.js"></script>
+    <!-- Wow js file -->
+    <script src="js/wow.js"></script>
+    <!-- Main Custom js file -->
+    <script src="js/function.js"></script>
+</body>
+</html>

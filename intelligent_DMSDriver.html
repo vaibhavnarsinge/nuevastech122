@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <title>GPS Tracking Devices & Fleet Management Products | Nuevas Technologies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="images/favicon/nuevasFavicon.png">
+    <link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+    <link href="css/slicknav.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <link href="css/all.css" rel="stylesheet" media="screen">
+    <link href="css/animate.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/mousecursor.css">
+    <link href="css/custom.css" rel="stylesheet" media="screen">
+
+    <style>
+        .page-header { background-image: url('assets/SolutionImagesNew/productpage.avif'); }
+
+        :root {
+            --g: #2ECC71; --g-dark: #27ae60; --g-pale: #f0faf4;
+            --navy: #0d1f1a; --navy2: #1a2e25; --text: #1c2b22;
+            --soft: #4a6057; --muted: #869c91; --border: #dde8e3;
+            --bg: #f0f2ee; --white: #ffffff; --r: 12px; --r-lg: 20px;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Fustat', sans-serif; background: var(--bg); color: var(--text); }
+
+        .pp-section { padding: 80px 6%; }
+        .pp-section.white-bg { background: var(--white); }
+
+        .pp-tag {
+            display: inline-flex; align-items: center; gap: 7px;
+            font-size: 11px; font-weight: 700; letter-spacing: 2.5px;
+            text-transform: uppercase; color: var(--g-dark); margin-bottom: 16px;
+        }
+        .pp-tag::before { content: '//'; color: var(--g); font-weight: 900; }
+
+        .pp-h2 { font-size: clamp(28px, 4vw, 44px); font-weight: 700; color: var(--text); line-height: 1.15; margin-bottom: 20px; }
+        .pp-h2 em { font-style: normal; color: var(--g); }
+        .pp-body { font-size: 15px; color: var(--soft); line-height: 1.8; }
+        .pp-body.wide { max-width: 100%; }
+
+        /* HERO */
+        .pp-hero { padding: 72px 6% 80px; background: var(--white); display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+        @media(max-width:860px) { .pp-hero { grid-template-columns: 1fr; gap: 40px; } }
+
+        .model-pill {
+            display: inline-block; background: var(--navy); color: var(--white);
+            font-size: 10px; font-weight: 700; letter-spacing: 2px;
+            text-transform: uppercase; padding: 5px 14px; border-radius: 30px; margin-bottom: 20px;
+        }
+        .pp-hero-left h1 { font-size: clamp(30px, 4vw, 50px); font-weight: 800; color: var(--text); line-height: 1.1; margin-bottom: 18px; }
+        .pp-hero-left h1 em { font-style: normal; color: var(--g); }
+        .pp-hero-left p { font-size: 15.5px; color: var(--soft); line-height: 1.75; margin-bottom: 28px; }
+
+        .pp-hero-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+        .pp-badge {
+            display: inline-flex; align-items: center; gap: 5px;
+            background: var(--g-pale); border: 1px solid rgba(46,204,113,.25);
+            color: #1a5e35; font-size: 12px; font-weight: 600; padding: 5px 13px; border-radius: 30px;
+        }
+        .pp-badge::before { content: '✓'; color: var(--g); font-size: 11px; }
+
+        .pp-img-main {
+            width: 100%; border-radius: var(--r-lg); overflow: hidden;
+            display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 20px 60px rgba(13,31,26,.12); height: 380px;
+            background: var(--g-pale); border: 1px solid var(--border);
+        }
+        .pp-img-main img { width: 100%; height: 100%; object-fit: contain; padding: 28px; }
+
+        /* SPECS STRIP */
+        .pp-specs-strip {
+            background: linear-gradient(135deg, #1f7e7e, #0a272b);
+            margin-inline: 40px; border-radius: 24px; overflow: hidden;
+            padding: 24px 4%; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
+        }
+        @media(max-width:800px) { .pp-specs-strip { grid-template-columns: 1fr 1fr; margin-inline: 16px; } }
+        @media(max-width:480px) { .pp-specs-strip { grid-template-columns: 1fr; } }
+
+        .pp-strip-item {
+            padding: 18px 20px; display: flex; flex-direction: column;
+            align-items: flex-start; gap: 4px;
+            border-right: 1px solid rgba(255,255,255,.06);
+            border-bottom: 1px solid rgba(255,255,255,.06);
+            transition: background .2s; min-height: 140px;
+        }
+        .pp-strip-item:hover { background: rgba(46,204,113,.05); }
+        .pp-strip-item:nth-child(4n) { border-right: none; }
+        .pp-strip-item:nth-last-child(-n+4) { border-bottom: none; }
+        .pp-strip-item .si-icon { width: 38px; height: 38px; border-radius: 8px; background: rgb(20 22 23 / 93%); display: flex; align-items: center; justify-content: center; font-size: 20px; margin-bottom: 4px; }
+        .pp-strip-item .si-lbl { font-size: 9px; font-weight: 700; letter-spacing: 1.3px; text-transform: uppercase; color: rgba(255,255,255,.45); margin-bottom: 2px; }
+        .pp-strip-item .si-val { font-size: 15px; font-weight: 700; color: var(--white); line-height: 1.3; }
+
+        /* TWO-COL */
+        .pp-two-col { padding: 80px 6%; display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+        @media(max-width:860px) { .pp-two-col { grid-template-columns: 1fr; gap: 40px; } }
+
+        /* CHECKLIST */
+        .pp-checklist { list-style: none; margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+        .pp-checklist li { display: flex; align-items: flex-start; gap: 12px; font-size: 14.5px; color: var(--soft); line-height: 1.55; }
+        .pp-checklist li::before {
+            content: '✓'; width: 22px; height: 22px; border-radius: 6px;
+            background: var(--g-pale); border: 1px solid rgba(46,204,113,.3);
+            color: var(--g-dark); font-size: 11px; font-weight: 800;
+            display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px;
+        }
+
+        /* ALERT GRID — 4 col */
+        .pp-alert-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 24px; }
+        @media(max-width:900px) { .pp-alert-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media(max-width:500px) { .pp-alert-grid { grid-template-columns: 1fr; } }
+
+        .pp-alert-card {
+            background: var(--white); border: 1px solid var(--border);
+            border-radius: var(--r); padding: 16px 18px;
+            display: flex; align-items: flex-start; gap: 12px; transition: all .2s;
+        }
+        .pp-alert-card:hover { border-color: var(--g); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(46,204,113,.1); }
+        .pp-alert-card .ac-icon { width: 36px; height: 36px; border-radius: 8px; background: var(--g-pale); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+        .pp-alert-card .ac-name { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+        .pp-alert-card .ac-cat { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--g-dark); }
+
+        /* FEAT GRID — 4 col */
+        .pp-feat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 24px; }
+        @media(max-width:900px) { .pp-feat-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media(max-width:500px) { .pp-feat-grid { grid-template-columns: 1fr; } }
+
+        .pp-feat-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--r); padding: 22px 20px; transition: all .2s; }
+        .pp-feat-card:hover { border-color: var(--g); transform: translateY(-3px); box-shadow: 0 8px 28px rgba(46,204,113,.09); }
+        .pp-feat-card .fc-icon { font-size: 26px; margin-bottom: 12px; }
+        .pp-feat-card .fc-name { font-size: 14.5px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+        .pp-feat-card .fc-desc { font-size: 13px; color: var(--soft); line-height: 1.6; }
+
+        /* HW GRID — 4 col */
+        .pp-hw-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 24px; }
+        @media(max-width:900px) { .pp-hw-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media(max-width:500px) { .pp-hw-grid { grid-template-columns: 1fr; } }
+
+        .pp-hw-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--r); padding: 20px 14px; text-align: center; transition: all .2s; }
+        .pp-hw-card:hover { border-color: var(--g); transform: translateY(-3px); box-shadow: 0 8px 24px rgba(46,204,113,.1); }
+        .pp-hw-card .hwc-icon { font-size: 26px; margin-bottom: 10px; }
+        .pp-hw-card .hwc-name { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+        .pp-hw-card .hwc-loc { font-size: 11px; color: var(--muted); }
+
+        /* STAT CALLOUT STRIP */
+        .pp-stat-strip {
+            background: linear-gradient(135deg, var(--navy), #1a3a2e);
+            border-radius: var(--r-lg); padding: 48px 6%;
+            display: grid; grid-template-columns: repeat(3, 1fr);
+            gap: 0; margin: 0 0 0 0; text-align: center;
+        }
+        @media(max-width:700px) { .pp-stat-strip { grid-template-columns: 1fr; } }
+        .pp-stat-item { padding: 20px; border-right: 1px solid rgba(255,255,255,.08); }
+        .pp-stat-item:last-child { border-right: none; }
+        .pp-stat-item .stat-num { font-size: 48px; font-weight: 800; color: var(--g); line-height: 1; margin-bottom: 8px; }
+        .pp-stat-item .stat-lbl { font-size: 14px; color: rgba(255,255,255,.7); line-height: 1.5; }
+
+        /* IFACE CHIPS */
+        .pp-iface-grid { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+        .pp-iface-chip { display: flex; align-items: center; gap: 8px; background: var(--white); border: 1px solid var(--border); border-radius: 30px; padding: 8px 16px; font-size: 13px; font-weight: 600; color: var(--text); transition: all .2s; }
+        .pp-iface-chip:hover { border-color: var(--g); background: var(--g-pale); }
+        .pp-iface-chip .ic-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--g); flex-shrink: 0; }
+
+        /* TABLE */
+        .pp-table-wrap { border-radius: var(--r-lg); overflow: hidden; box-shadow: 0 4px 24px rgba(13,31,26,.07); border: 1px solid var(--border); margin-top: 24px; }
+        .pp-table { width: 100%; border-collapse: collapse; }
+        .pp-table tr { border-bottom: 1px solid var(--border); }
+        .pp-table tr:last-child { border-bottom: none; }
+        .pp-table tr:hover td { background: var(--g-pale) !important; }
+        .pp-table td { padding: 13px 20px; font-size: 14px; vertical-align: top; }
+        .pp-table td:first-child { font-weight: 700; color: var(--soft); width: 40%; background: #fafcfa; border-right: 1px solid var(--border); }
+        .pp-table td:last-child { color: var(--text); font-weight: 500; }
+
+        /* NOTE */
+        .pp-note { margin-top: 16px; background: linear-gradient(135deg, #f3fff7, #ebfff4); border: 1px solid rgba(46,204,113,.18); border-left: 5px solid #2ecc71; border-radius: 16px; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #234; }
+        .pp-note strong { color: #11a75c; }
+
+        /* APP TAGS */
+        .pp-app-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+        .pp-app-tag { background: var(--navy); color: var(--white); font-size: 12px; font-weight: 600; padding: 6px 16px; border-radius: 30px; letter-spacing: .5px; }
+
+        /* CTA */
+        .pp-cta { background: var(--navy); border-radius: var(--r-lg); margin: 0 6% 80px; padding: 52px 48px; display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap; position: relative; overflow: hidden; }
+        .pp-cta::before { content: ''; position: absolute; right: -60px; top: -60px; width: 280px; height: 280px; border-radius: 50%; background: radial-gradient(circle, rgba(46,204,113,.12) 0%, transparent 70%); pointer-events: none; }
+        .pp-cta .cta-text h3 { font-size: 26px; font-weight: 800; color: white; margin-bottom: 6px; }
+        .pp-cta .cta-text p { font-size: 14px; color: rgba(255,255,255,.6); }
+        .pp-cta-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+
+        .btn-g { background: var(--g); color: white; padding: 13px 30px; border-radius: 30px; font-size: 14px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: background .2s, transform .2s; white-space: nowrap; }
+        .btn-g:hover { background: var(--g-dark); transform: translateY(-1px); color: white; }
+
+        @media(max-width:640px) {
+            .pp-section { padding: 56px 5%; }
+            .pp-specs-strip { grid-template-columns: 1fr 1fr; }
+            .pp-cta { padding: 36px 28px; margin: 0 5% 60px; }
+        }
+    </style>
+</head>
+
+<body class="active-sticky-header">
+
+    <!-- HEADER -->
+    <header class="main-header header-scroll-effect">
+        <div class="header-sticky">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="./" style="width: 25%;">
+                        <img src="images/logo/nuevasVCOLORlogo.png" alt="Logo" style="width: 45%;">
+                    </a>
+                    <div class="collapse navbar-collapse main-menu">
+                        <div class="nav-menu-wrapper">
+                            <ul class="navbar-nav mr-auto" id="menu">
+                                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                                <li class="nav-item submenu"><a class="nav-link active" href="product.html">Products</a>
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#bike-tracker">Bike Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#pet-tracker">Pet Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#car-tracker">Car Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#kids-tracker">Kids Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#assets-tracker">Assets Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#container-tracker">Container Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#rfid-system">RFID System</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-dashcam">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-mdvr">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#vision-360-system">360° Vision System</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item submenu"><a class="nav-link" href="#">Solutions</a>
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="vehicle-health-monitoring-and-iot.html">Vehicle Health Monitoring &amp; IoT</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="system-integration.html">System Integration</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="web-app-solution.html">Web App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="mobile-app-solution.html">Mobile App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="consulting-solution.html">IT Consulting Solutions</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="crm-solution.html">CRM Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="erp-solution.html">ERP Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-dashcam.html">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-mdvr.html">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="360-vision.html">AI 360° Vision Systems</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="header-btn d-inline-flex">
+                            <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn" style="padding: 10px 54px 10px 20px !important;">Login</a>
+                        </div>
+                    </div>
+                    <div class="header-mobile-actions d-flex align-items-center">
+                        <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn mobile-login-btn">Login</a>
+                        <div class="navbar-toggle"></div>
+                    </div>
+                </div>
+            </nav>
+            <div class="responsive-menu"></div>
+        </div>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header bg-section parallaxie">
+        <div class="page-header-box">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="page-header-content">
+                            <h1 class="wow fadeInUp"><span>Intelligent DMS Driver <br> Monitoring System</span></h1>
+                            <nav class="wow fadeInUp" data-wow-delay="0.25s">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a href="./">Home</a></li>
+                                    <li class="breadcrumb-item"><a href="product.html">Products</a></li>
+                                    
+                                </ol>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 1 — HERO -->
+    <section class="pp-hero white-bg">
+        <div class="pp-hero-left">
+            <div class="model-pill">Model: DMS31 · STONKAM Driver Status Monitoring System</div>
+            <h1>Intelligent <em>DMS Driver </em><br> Monitoring System</h1>
+            <p>STONKAM DMS31 Driver Status Monitoring System uses visual imaging and deep learning to detect fatigue, distraction, phone use, smoking, and other unsafe driving behaviours — issuing real-time audible and visual alerts to the driver while uploading alarm data to the fleet management platform. Designed for logistics, freight, public transportation, and intelligent driving environments.</p>
+            <div class="pp-hero-badges">
+                <span class="pp-badge">Fatigue Detection</span>
+                <span class="pp-badge">Distraction Monitoring</span>
+                <span class="pp-badge">Driver ID Recognition</span>
+                <span class="pp-badge">Smoking Detection</span>
+                <span class="pp-badge">Seat Belt Detection</span>
+                <span class="pp-badge">FHD 1080P Camera</span>
+                <span class="pp-badge">GPS Tracking</span>
+                <span class="pp-badge">WiFi Configuration</span>
+            </div>
+        </div>
+        <div class="pp-hero-right">
+            <div class="pp-img-main">
+                <img src="assets/product/IntelligentDMSDriverMonitoringSystem(DMS31).jpg" alt="STONKAM DMS31 Driver Status Monitoring System"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div style="display:none; flex-direction:column; align-items:center; gap:12px; width:100%; height:100%; justify-content:center;">
+                    <div style="width:72px;height:72px;border-radius:16px;border:2px dashed rgba(46,204,113,.4);display:flex;align-items:center;justify-content:center;font-size:28px;color:var(--g);opacity:.5;">👁️</div>
+                    <div style="font-size:13px;font-weight:600;color:var(--muted);">Product Image — DMS31</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEY SPECS STRIP -->
+    <div class="pp-specs-strip">
+        <div class="pp-strip-item">
+            <div class="si-icon">🎥</div>
+            <div class="si-lbl">Camera</div>
+            <div class="si-val">FHD 1920×1080P Built-in</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">⚡</div>
+            <div class="si-lbl">Power Supply</div>
+            <div class="si-val">10 – 32 V DC · Max 4 W</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">💾</div>
+            <div class="si-lbl">Storage</div>
+            <div class="si-val">Micro SD · Max 128 GB</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">🌡️</div>
+            <div class="si-lbl">Operating Temp</div>
+            <div class="si-val">−20 °C to +60 °C</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">🪪</div>
+            <div class="si-lbl">Driver ID</div>
+            <div class="si-val">Up to 400 Certifications</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">📡</div>
+            <div class="si-lbl">WiFi</div>
+            <div class="si-val">802.11b/g/n · 150 Mbps</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">📍</div>
+            <div class="si-lbl">GPS</div>
+            <div class="si-val">Built-in · Speed &amp; Position</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">🖥️</div>
+            <div class="si-lbl">Video Output</div>
+            <div class="si-val">AHD / CVBS / Fast Ethernet</div>
+        </div>
+    </div>
+
+    <!-- STAT CALLOUT -->
+    <!-- <section class="pp-section" style="background:var(--bg); padding-top:64px; padding-bottom:64px;">
+        <div class="pp-stat-strip">
+            <div class="pp-stat-item">
+                <div class="stat-num">90%</div>
+                <div class="stat-lbl">of vehicle accidents are caused by unhealthy driving behaviours like fatigue, distraction, and phone use</div>
+            </div>
+            <div class="pp-stat-item">
+                <div class="stat-num">24/7</div>
+                <div class="stat-lbl">continuous driver monitoring — not limited by weather conditions or day/night shift</div>
+            </div>
+            <div class="pp-stat-item">
+                <div class="stat-num">400</div>
+                <div class="stat-lbl">driver ID face certifications stored for fleet-wide identity management</div>
+            </div>
+        </div>
+        <div class="pp-note" style="margin-top:28px;">
+            <strong>Why DMS matters:</strong> For fleet operators it reduces accidents and compensation costs. For insurers it provides claim basis and risk assessment. For regulators it strengthens road safety enforcement.
+        </div>
+    </section> -->
+
+    <!-- SECTION 2 — BEHAVIOUR DETECTION -->
+    <section class="pp-section white-bg">
+        <div class="pp-tag">Aberrant Behaviour Detection</div>
+        <h2 class="pp-h2">What the DMS31<br><em>Detects &amp; Alerts</em></h2>
+        <p class="pp-body">The deep learning model analyses the driver's facial identity, head posture, and facial features continuously — triggering audible and visual alarms the moment any unsafe behaviour is detected.</p>
+        <div class="pp-alert-grid">
+            <div class="pp-alert-card"><div class="ac-icon">😴</div><div><div class="ac-cat">Fatigue</div><div class="ac-name">Drowsiness / Fatigue Detection</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">🥱</div><div><div class="ac-cat">Fatigue</div><div class="ac-name">Yawning Detection</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">👀</div><div><div class="ac-cat">Attention</div><div class="ac-name">Distraction Detection</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">📵</div><div><div class="ac-cat">Attention</div><div class="ac-name">Phone Call Detection</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">🚬</div><div><div class="ac-cat">Behaviour</div><div class="ac-name">Smoking Detection</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">🪑</div><div><div class="ac-cat">Behaviour</div><div class="ac-name">Seat Belt Not Worn</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">😷</div><div><div class="ac-cat">Behaviour</div><div class="ac-name">No Mask Detection</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">🚫</div><div><div class="ac-cat">Behaviour</div><div class="ac-name">No Driver Detection</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">📷</div><div><div class="ac-cat">System</div><div class="ac-name">Camera Block Detection</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">🕶️</div><div><div class="ac-cat">System</div><div class="ac-name">IR Blocking Glasses Detection</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">💧</div><div><div class="ac-cat">Behaviour</div><div class="ac-name">Drinking Water Detection</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">🪪</div><div><div class="ac-cat">Identity</div><div class="ac-name">Driver ID Face Recognition</div></div></div>
+        </div>
+        <div class="pp-note" style="margin-top:28px;">
+            <strong>Auto sensitivity adjustment:</strong> The system automatically stops monitoring when vehicle speed drops below the threshold (0–25 km/h), eliminating false alarms in traffic jams.
+        </div>
+    </section>
+
+    <!-- SECTION 3 — KEY FEATURES -->
+    <section class="pp-section" style="background:var(--bg);">
+        <div class="pp-tag">Key Features</div>
+        <h2 class="pp-h2">Smart Capabilities<br><em>Built for Fleet Safety</em></h2>
+        <p class="pp-body">Every feature of the DMS31 is purpose-built to reduce road accidents, simplify fleet management, and deliver evidence-ready data.</p>
+        <div class="pp-feat-grid">
+            <div class="pp-feat-card">
+                <div class="fc-icon">🧠</div>
+                <div class="fc-name">Deep Learning AI Detection</div>
+                <div class="fc-desc">Uses visual imaging and deep learning to analyse facial identity, head gesture, and facial features — running detection continuously without driver input.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">🔔</div>
+                <div class="fc-name">Audible &amp; Visual Alarm</div>
+                <div class="fc-desc">When unsafe behaviour is detected, the device immediately issues a real-time audible and visual alert to correct the driver before an incident occurs.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">📡</div>
+                <div class="fc-name">Remote Platform Monitoring</div>
+                <div class="fc-desc">When integrated with an MDVR system, the operations centre monitors driver status live. Operators can send voice commands or initiate intercoms to correct behaviour remotely.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">🪪</div>
+                <div class="fc-name">Driver ID Recognition</div>
+                <div class="fc-desc">Face ID database supports up to 400 driver certifications — identifying who is driving before departure and logging driver-linked events for accountability.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">🌙</div>
+                <div class="fc-name">All-Weather 24/7 Operation</div>
+                <div class="fc-desc">Strong adaptability to all driving environments — works continuously through day, night, rain, glare, and all weather conditions without degradation.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">📱</div>
+                <div class="fc-name">WiFi Mobile Configuration</div>
+                <div class="fc-desc">Connect a smartphone to the device's WiFi hotspot to access the WebUI for system calibration, face ID management, video query, and parameter setting — no laptop needed.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">🎬</div>
+                <div class="fc-name">Auto Alarm Video Recording</div>
+                <div class="fc-desc">Every alarm event triggers automatic recording of approximately 20 seconds of 720P/1080P HD footage — stored on a Micro SD card as tamper-evident evidence.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">📍</div>
+                <div class="fc-name">GPS Speed &amp; Position Logging</div>
+                <div class="fc-desc">The built-in GPS records vehicle position and speed at the time of each alarm event — providing full context for analysis, insurance claims, and compliance reporting.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4 — HOW IT WORKS (two-col) -->
+    <section class="pp-two-col pp-section white-bg">
+        <div>
+            <div class="pp-tag">How It Works</div>
+            <h2 class="pp-h2">Smart Detection<br><em>to Platform Alert</em></h2>
+            <p class="pp-body">The DMS31 operates as a standalone unit or fully integrated with your MDVR system — providing both in-cab warnings and remote fleet visibility in one workflow.</p>
+            <ul class="pp-checklist">
+                <li>Built-in FHD camera captures driver's face continuously while driving</li>
+                <li>Deep learning model analyses facial features and head posture in real time</li>
+                <li>Unsafe behaviour triggers immediate in-cab audio and visual alarm</li>
+                <li>Alarm event is recorded as HD video clip on Micro SD card</li>
+                <li>GPS timestamps the event with vehicle location and speed</li>
+                <li>When connected to MDVR, remote platform receives alarm instantly</li>
+                <li>Fleet manager can voice-intercom the driver or issue remote commands</li>
+                <li>All events logged for driver behaviour analysis and reporting</li>
+            </ul>
+        </div>
+        <div>
+            <div class="pp-tag">Who Benefits</div>
+            <h2 class="pp-h2">Built for Every<br><em>Stakeholder</em></h2>
+            <ul class="pp-checklist">
+                <li><strong style="color:var(--text);">Fleet Operators</strong> — reduces accident rates, improves driver discipline, and lowers compensation costs</li>
+                <li><strong style="color:var(--text);">Drivers</strong> — real-time alerts prevent fatigue-related accidents and protect livelihoods</li>
+                <li><strong style="color:var(--text);">Insurance Companies</strong> — provides claim evidence and enables accurate risk assessment per driver</li>
+                <li><strong style="color:var(--text);">Government Regulators</strong> — supports road safety enforcement with verifiable, GPS-linked event data</li>
+                <li><strong style="color:var(--text);">HR &amp; Compliance Teams</strong> — driver ID logs and behaviour reports support performance reviews and audits</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SECTION 5 — HARDWARE -->
+    <section class="pp-section" style="background:var(--bg);">
+        <div class="pp-tag">Hardware</div>
+        <h2 class="pp-h2">Built-in Components &amp;<br><em>Interface Options</em></h2>
+        <p class="pp-body">Compact 110 × 86.5 × 64 mm housing with all essential components built-in — no external control box required. Supports AHD, CVBS, and Fast Ethernet video output.</p>
+        <div class="pp-hw-grid">
+            <div class="pp-hw-card"><div class="hwc-icon">🎥</div><div class="hwc-name">FHD 1080P Camera</div><div class="hwc-loc">Built-in · 25/30 fps</div></div>
+            <div class="pp-hw-card"><div class="hwc-icon">🔊</div><div class="hwc-name">Speaker</div><div class="hwc-loc">Built-in · Max 2 W</div></div>
+            <div class="pp-hw-card"><div class="hwc-icon">📡</div><div class="hwc-name">WiFi Module</div><div class="hwc-loc">802.11b/g/n · 150 Mbps</div></div>
+            <div class="pp-hw-card"><div class="hwc-icon">📍</div><div class="hwc-name">GPS Module</div><div class="hwc-loc">Built-in · Speed + Location</div></div>
+            <div class="pp-hw-card"><div class="hwc-icon">💾</div><div class="hwc-name">Micro SD Slot</div><div class="hwc-loc">Max 128 GB · MP4 Format</div></div>
+            <div class="pp-hw-card"><div class="hwc-icon">🌙</div><div class="hwc-name">IR Night Vision</div><div class="hwc-loc">All-weather · Day/Night</div></div>
+            <div class="pp-hw-card"><div class="hwc-icon">🖥️</div><div class="hwc-name">Video Output</div><div class="hwc-loc">AHD / CVBS / Fast Ethernet</div></div>
+            <div class="pp-hw-card"><div class="hwc-icon">⚡</div><div class="hwc-name">Power Input</div><div class="hwc-loc">10 – 32 V DC · Max 4 W</div></div>
+        </div>
+        <div style="margin-top:36px;">
+            <div class="pp-tag">Interfaces &amp; Protocols</div>
+            <div class="pp-iface-grid">
+                <div class="pp-iface-chip"><div class="ic-dot"></div>AHD Video Output</div>
+                <div class="pp-iface-chip"><div class="ic-dot"></div>CVBS Video Output</div>
+                <div class="pp-iface-chip"><div class="ic-dot"></div>Fast Ethernet Output</div>
+                <div class="pp-iface-chip"><div class="ic-dot"></div>RTSP Network Protocol</div>
+                <div class="pp-iface-chip"><div class="ic-dot"></div>ISO 17215 Protocol</div>
+                <div class="pp-iface-chip"><div class="ic-dot"></div>WiFi 802.11b/g/n</div>
+                <div class="pp-iface-chip"><div class="ic-dot"></div>GPS Built-in</div>
+                <div class="pp-iface-chip"><div class="ic-dot"></div>Micro SD — Max 128 GB</div>
+                <div class="pp-iface-chip"><div class="ic-dot"></div>H.264 Video Compression</div>
+                <div class="pp-iface-chip"><div class="ic-dot"></div>ADPCM Audio Compression</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6 — FULL SPECS TABLE -->
+    <section class="pp-two-col pp-section white-bg">
+        <div>
+            <div class="pp-tag">Specifications</div>
+            <h2 class="pp-h2">Full Technical<br><em>Specifications</em></h2>
+            <p class="pp-body">Complete datasheet for the STONKAM DMS31 Driver Status Monitoring System.</p>
+            <div style="margin-top:28px;display:flex;flex-direction:column;gap:14px;">
+                <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:20px;">🎥</span><div><div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Camera Resolution</div><div style="font-size:15px;font-weight:700;color:var(--text);">FHD 1920 × 1080P / 25f or 30f</div></div></div>
+                <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:20px;">⚡</span><div><div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Power Consumption</div><div style="font-size:15px;font-weight:700;color:var(--text);">Max 4 W</div></div></div>
+                <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:20px;">📦</span><div><div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Dimensions</div><div style="font-size:15px;font-weight:700;color:var(--text);">110 × 86.5 × 64 mm · 200 g</div></div></div>
+                <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:20px;">🌡️</span><div><div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Storage Temp</div><div style="font-size:15px;font-weight:700;color:var(--text);">−40 °C to +85 °C</div></div></div>
+                <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:20px;">🔊</span><div><div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Speaker Power</div><div style="font-size:15px;font-weight:700;color:var(--text);">Max 2 W</div></div></div>
+            </div>
+        </div>
+        <div>
+            <div class="pp-table-wrap" style="max-height:700px;overflow-y:auto;">
+                <table class="pp-table">
+                    <tbody>
+                        <tr><td>Model</td><td>DMS31</td></tr>
+                        <tr><td>Power Supply</td><td>10 – 32 V DC</td></tr>
+                        <tr><td>Power Consumption</td><td>Max 4 W</td></tr>
+                        <tr><td>Built-in Camera</td><td>FHD 1920×1080P / 25f (PAL) or 30f (NTSC)</td></tr>
+                        <tr><td>Video Output</td><td>1 CH · AHD · 1920×1080 / 25f or 30f</td></tr>
+                        <tr><td>Video Compression</td><td>H.264</td></tr>
+                        <tr><td>Record Resolution</td><td>720P or 1080P</td></tr>
+                        <tr><td>Recording Format</td><td>MP4</td></tr>
+                        <tr><td>Storage Media</td><td>Micro SD Card · Max 128 GB</td></tr>
+                        <tr><td>Audio Compression</td><td>ADPCM</td></tr>
+                        <tr><td>WiFi Module</td><td>802.11b/g/n · 150 Mbps</td></tr>
+                        <tr><td>GPS</td><td>Built-in · Speed &amp; position logging</td></tr>
+                        <tr><td>Speaker Power</td><td>Max 2 W</td></tr>
+                        <tr><td>Video Output Types</td><td>AHD / CVBS / Fast Ethernet</td></tr>
+                        <tr><td>Network Protocol</td><td>RTSP / ISO17215</td></tr>
+                        <tr><td>Driver ID Capacity</td><td>Up to 400 face certifications</td></tr>
+                        <tr><td>Auto Speed Threshold</td><td>0 – 25 km/h (configurable via APP)</td></tr>
+                        <tr><td>Operating Temperature</td><td>−20 °C to +60 °C</td></tr>
+                        <tr><td>Storage Temperature</td><td>−40 °C to +85 °C</td></tr>
+                        <tr><td>Dimensions</td><td>110 × 86.5 × 64 mm</td></tr>
+                        <tr><td>Weight</td><td>200 g</td></tr>
+                        <tr><td>Alarm Recording Duration</td><td>~20 seconds per event</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7 — APPLICATIONS -->
+    <section class="pp-section" style="background:var(--bg);">
+        <div class="pp-tag">Applications</div>
+        <h2 class="pp-h2">Designed for<br><em>Commercial &amp; Public Fleets</em></h2>
+        <p class="pp-body wide">The DMS31 is deployed across a wide range of vehicle types and industries where driver safety, fleet compliance, and accident prevention are priorities.</p>
+        <div class="pp-app-tags">
+            <div class="pp-app-tag">🚌 Buses &amp; Coaches</div>
+            <div class="pp-app-tag">🏫 School Buses</div>
+            <div class="pp-app-tag">🚛 Trucks &amp; Heavy Vehicles</div>
+            <div class="pp-app-tag">🏗️ Construction &amp; Sediment Trucks</div>
+            <div class="pp-app-tag">⚗️ Oil Tankers &amp; Chemical Transport</div>
+            <div class="pp-app-tag">🚚 Logistics &amp; Freight</div>
+            <div class="pp-app-tag">🚖 Taxis &amp; Ride-Hailing</div>
+            <div class="pp-app-tag">🏛️ Government Fleet Supervision</div>
+            <div class="pp-app-tag">🚑 Ambulances &amp; Emergency Vehicles</div>
+            <div class="pp-app-tag">🤖 Intelligent Driving Systems</div>
+        </div>
+        <div class="pp-note" style="margin-top:28px;">
+            <strong>MDVR Integration Ready:</strong> The DMS31 connects directly to STONKAM MDVR systems, enabling the operations centre to monitor all drivers in real time and issue voice intercoms when unsafe behaviour is detected.
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="pp-cta">
+        <div class="cta-text">
+            <h3>Ready to Improve Driver Safety?</h3>
+            <p>Our team can help with system selection, MDVR integration, and fleet-wide deployment planning.</p>
+        </div>
+        <div class="pp-cta-btns">
+            <a href="contact.html" class="btn-g">Get in touch <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="main-footer bg-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-3">
+                    <div class="about-footer">
+                        <a class="navbar-brand" href="./">
+                            <img class="footer-brand-logo" src="images/logo/nuevasVCOLORlogo.png" alt="Logo">
+                        </a>
+                    </div>
+                    <div class="accordion-body text-white mt-3">
+                        <p>"Providing advanced GPS tracking solutions through smart hardware and real-time software integration. Stay connected for updates, product innovations, and smarter ways to track what matters."</p>
+                    </div>
+                    <div class="mt-3 col-md-12 col-6 d-none d-md-block">
+                        <div class="header-btn d-inline-flex">
+                            <a href="contact.html" class="btn-default">get in touch</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6" style="font-size: 14px !important;">
+                    <div class="row px-md-5 px-2">
+                        <div class="col-md-6 col-5 ps-md-5 mb-4 mb-md-0">
+                            <div class="footer-contact-info mb-3" style="border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                <h3 class="mb-1">Company</h3>
+                            </div>
+                            <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                <ul class="d-flex flex-column text-start">
+                                    <li style="width: 100%;"><a href="index.html">Home</a></li>
+                                    <li style="width: 100%;"><a href="about.html">About</a></li>
+                                    <li style="width: 100%;"><a href="contact.html">Contact</a></li>
+                                    <li style="width: 100%;"><a href="product.html">Products</a></li>
+                                    <li style="width: 100%;"><a href="index.html#industries">Industries</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-7 pe-md-5">
+                            <div class="footer-contact-info mb-3" style="border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                <h3 class="mb-1">Solutions</h3>
+                            </div>
+                            <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                <ul class="d-flex flex-column text-start">
+                                    <li style="width: 100%;"><a href="vehicle-health-monitoring-and-iot.html">Vehicle Tracking &amp; IoT</a></li>
+                                    <li style="width: 100%;"><a href="system-integration.html">System Integration</a></li>
+                                    <li style="width: 100%;"><a href="web-app-solution.html">Web App Development</a></li>
+                                    <li style="width: 100%;"><a href="mobile-app-solution.html">Mobile App Development</a></li>
+                                    <li style="width: 100%;"><a href="consulting-solution.html">IT Consulting Solution</a></li>
+                                    <li style="width: 100%;"><a href="crm-solution.html">CRM Development</a></li>
+                                    <li style="width: 100%;"><a href="erp-solution.html">ERP Development</a></li>
+                                    <li style="width: 100%;"><a href="ai-dashcam.html">AI Dashcam</a></li>
+                                    <li style="width: 100%;"><a href="ai-mdvr.html">AI MDVR</a></li>
+                                    <li style="width: 100%;"><a href="360-vision.html">AI 360° Vision Systems</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3">
+                    <div class="footer-contact-info">
+                        <h3 class="mb-2">Contact Information</h3>
+                        <div class="contact-info-body mb-3" style="align-items: flex-start;">
+                            <div class="icon-box me-2 mt-1" style="width: 30px; height: 30px; border: none;">
+                                <img style="width: 18px; height: 18px;" src="images/icon-location.svg" alt="">
+                            </div>
+                            <div>
+                                <a href="https://www.google.com/maps/place/Nuevas+Technologies+Pvt.+Ltd/data=!4m7!3m6!1s0x3bc2b8c9a4894ecb:0xa12daa5b17e07105!8m2!3d18.59643!4d73.7187876!16s%2Fg%2F11h0d0zbc!19sChIJy06JpMm4wjsRBXHgF1uqLaE" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">
+                                    <h1 class="mt-0 p-0" style="color: white; font-size: 0.8rem;">
+                                        <span style="background-clip: text; -webkit-text-fill-color: transparent; background-image: linear-gradient(267.43deg, var(--accent-color) 4.95%, var(--dark-color) 97.92%); font-size: 13px; text-decoration: underline;">Corporate Office</span><br>
+                                        <span style="font-size: 14px; font-weight: 350;">1116 Gera Imperium Rise,<br>Opp to Wipro Circle, Hinjewadi Phase 2,<br>Pune - 411057</span>
+                                    </h1>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row footer-copyright m-0 mt-4 p-0 pt-3">
+          <div class="footer-menu col-md-9 col-12">
+            <ul class="footer-policy-links">
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="terms-condition.html">Terms and Conditions</a></li>
+              <li><a href="cancellation-policy.html">Cancellation & Refund Policy</a></li>
+              <li><a href="shippingdeliverypolicy.html">Shipping & Delivery Policy</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-12">
+            <p class="text-white">© 2026 Nuevastech. All rights reserved.</p>
+          </div>
+        </div>
+        </div>
+    </footer>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/mousecursor.js"></script>
+    <script src="js/custom.js"></script>
+</body>
+</html>

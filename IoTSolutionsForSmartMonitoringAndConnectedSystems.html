@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+	<meta name="description" content="How Internet of Things technology helps businesses monitor assets and improve efficiency. IoT solutions for smart monitoring and connected systems by Nuevas Technologies.">
+	<meta name="keywords" content="IoT solutions, smart monitoring, connected systems, asset monitoring, real-time data, industrial IoT, Nuevas Technologies">
+	<meta name="author" content="Awaiken">
+	<!-- Page Title -->
+    <title>IoT Solutions for Smart Monitoring & Connected Systems | Nuevas Technologies</title>
+	<!-- Favicon Icon -->
+	<link rel="shortcut icon" type="image/x-icon" href="images/favicon/nuevasFavicon.png">
+	<!-- Google Fonts Css-->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap" rel="stylesheet">
+	<!-- Bootstrap Css -->
+	<link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+	<!-- SlickNav Css -->
+	<link href="css/slicknav.min.css" rel="stylesheet">
+	<!-- Swiper Css -->
+	<link rel="stylesheet" href="css/swiper-bundle.min.css">
+	<!-- Font Awesome Icon Css-->
+	<link href="css/all.css" rel="stylesheet" media="screen">
+	<!-- Animated Css -->
+	<link href="css/animate.css" rel="stylesheet">
+    <!-- Magnific Popup Core Css File -->
+	<link rel="stylesheet" href="css/magnific-popup.css">
+	<!-- Mouse Cursor Css File -->
+	<link rel="stylesheet" href="css/mousecursor.css">
+	<!-- Main Custom Css -->
+	<link href="css/custom.css" rel="stylesheet" media="screen">
+	<style>
+		/* Blog page design - matches CustomWebAppDevelopmentSolutionsforModernBusinesses */
+		.webapp-page .page-intro-subtitle { font-size: 1.15rem; color: var(--text-color); opacity: 0.9; max-width: 800px; margin: 1.25rem auto 0; line-height: 1.8; }
+		.webapp-page .section-divider { height: 1px; background: linear-gradient(90deg, transparent, var(--divider-color), var(--accent-color), var(--divider-color), transparent); margin: 3rem 0; }
+		.webapp-page .content-card { background: var(--white-color); border-radius: 20px; padding: 2.5rem; margin-bottom: 2rem; box-shadow: 0 4px 24px rgba(1, 147, 151, 0.08); border-left: 4px solid var(--accent-color); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+		.webapp-page .content-card:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(1, 147, 151, 0.12); }
+		.webapp-page .content-card h3 { margin-bottom: 1rem; position: relative; padding-bottom: 0.5rem; }
+		.webapp-page .content-card h3::after { content: ''; position: absolute; bottom: 0; left: 0; width: 50px; height: 3px; background: linear-gradient(90deg, var(--accent-color), var(--dark-color)); border-radius: 2px; }
+		.webapp-page .business-process-steps .how-work-item { background: var(--white-color); border-radius: 12px; padding: 1rem 1.25rem; box-shadow: 0 1px 8px rgba(0,0,0,0.05); transition: all 0.25s ease; border: 1px solid rgba(1, 147, 151, 0.1); }
+		.webapp-page .business-process-steps .how-work-item:hover { box-shadow: 0 4px 16px rgba(1, 147, 151, 0.1); border-color: var(--accent-color); transform: translateY(-2px); }
+		.webapp-page .business-process-steps .how-work-content { border-top: none; padding-top: 0.6rem; margin-top: 0rem; }
+		.webapp-page .business-process-steps .how-work-content h3 { font-size: 1rem; margin-bottom: 0.25rem; }
+		.webapp-page .business-process-steps .how-work-content p { font-size: 0.9rem; line-height: 1.4; }
+		.webapp-page .business-process-steps .how-work-item .icon-box { width: 36px !important; height: 36px !important; min-width: 36px !important; }
+		.webapp-page .business-process-steps .how-work-item .icon-box img { width: 18px !important; max-width: 18px !important; }
+		.webapp-page .business-planing-images { gap: 24px; }
+		.webapp-page .business-planing-img figure { border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+		.webapp-page .accordion-item { border: 1px solid var(--divider-color); border-radius: 12px !important; margin-bottom: 12px; overflow: hidden; }
+		.webapp-page .accordion-button:not(.collapsed) { background: linear-gradient(135deg, rgba(1,147,151,0.08), rgba(115,237,124,0.08)); color: var(--primary-color); }
+		.webapp-page .accordion-button:focus { box-shadow: 0 0 0 0.2rem rgba(1,147,151,0.2); border-color: var(--accent-color); }
+		.webapp-page .service-entry h3 { font-size: 1.5rem; margin-top: 0.5rem; margin-bottom: 1rem; }
+		.webapp-page .service-entry hr { border: none; height: 1px; background: linear-gradient(90deg, transparent, var(--divider-color), transparent); margin: 2.5rem 0; }
+		.webapp-page .feature-icon-grid .how-work-item { background: var(--white-color); border-radius: 12px; padding: 1rem 1.25rem; box-shadow: 0 1px 8px rgba(0,0,0,0.05); transition: all 0.25s ease; border: 1px solid rgba(1, 147, 151, 0.1); }
+		.webapp-page .feature-icon-grid .how-work-item:hover { box-shadow: 0 4px 16px rgba(1, 147, 151, 0.1); border-color: var(--accent-color); transform: translateY(-2px); }
+		.webapp-page .feature-cards-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+		.webapp-page .feature-card { background: var(--white-color); border-radius: 14px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.06); transition: all 0.3s ease; display: flex; flex-direction: column; border: 1px solid rgba(0,0,0,0.04); min-width: 0; }
+		.webapp-page .feature-card:hover { box-shadow: 0 8px 24px rgba(1,147,151,0.12); transform: translateY(-2px); }
+		.webapp-page .feature-card-top { display: flex; align-items: stretch; min-height: 80px; }
+		.webapp-page .feature-card-title { flex: 1; padding: 1rem 1.25rem; font-size: 1rem; font-weight: 700; color: var(--primary-color); line-height: 1.3; display: flex; align-items: center; }
+		.webapp-page .feature-card-icon-wrap { width: 90px; min-width: 90px; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+		.webapp-page .feature-card-icon-wrap.i-teal { background: rgba(1,147,151,0.12); }
+		.webapp-page .feature-card-icon-wrap.i-mint { background: rgba(115,237,124,0.2); }
+		.webapp-page .feature-card-icon-wrap.i-purple { background: rgba(147,112,219,0.12); }
+		.webapp-page .feature-card-icon-wrap.i-blue { background: rgba(135,206,250,0.25); }
+		.webapp-page .feature-card-icon-wrap i { font-size: 1.75rem; color: var(--dark-color); }
+		.webapp-page .feature-card-bottom { padding: 0.75rem 1.25rem 1rem; border-top: 1px solid rgba(0,0,0,0.05); }
+		.webapp-page .feature-card-desc { font-size: 0.875rem; line-height: 1.5; color: var(--text-color); margin: 0; }
+		.webapp-page .tech-integration-block { background: linear-gradient(135deg, rgba(1,147,151,0.06) 0%, rgba(115,237,124,0.04) 100%); border-radius: 16px; padding: 1.5rem; border: 1px solid rgba(1,147,151,0.12); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.75rem; }
+		.webapp-page .tech-integration-block .tech-item { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--white-color); padding: 10px 12px; border-radius: 10px; font-weight: 500; font-size: 0.85rem; box-shadow: 0 1px 6px rgba(0,0,0,0.05); transition: all 0.25s ease; text-align: center; }
+		.webapp-page .tech-integration-block .tech-item:hover { transform: scale(1.03); box-shadow: 0 4px 20px rgba(1,147,151,0.15); }
+		.webapp-page .productivity-outcomes { background: linear-gradient(135deg, rgba(1,147,151,0.06) 0%, rgba(115,237,124,0.04) 100%); border-radius: 16px; padding: 1.5rem; border: 1px solid rgba(1,147,151,0.12); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.75rem; flex-wrap: wrap; }
+		.webapp-page .productivity-outcomes h3 { color: var(--primary-color) !important; margin-bottom: 0.5rem; font-size: 1.1rem; grid-column: 1 / -1; }
+		.webapp-page .productivity-outcomes .outcome-item { display: inline-flex; align-items: center; gap: 8px; background: var(--white-color); padding: 10px 16px; border-radius: 10px; margin: 6px; font-size: 0.9rem; font-weight: 500; box-shadow: 0 1px 6px rgba(0,0,0,0.05); transition: all 0.25s ease; }
+		.webapp-page .productivity-outcomes .outcome-item:hover { transform: scale(1.02); box-shadow: 0 4px 16px rgba(1,147,151,0.12); }
+		.webapp-page .service-entry-img figure { border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+		@media (max-width: 991px) { .webapp-page .business-process-steps .col-lg-4 { margin-bottom: 1rem; } .webapp-page .feature-cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .webapp-page .tech-integration-block, .webapp-page .productivity-outcomes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+		@media (max-width: 575px) { .webapp-page .feature-cards-grid { grid-template-columns: 1fr; } }
+	</style>
+</head>
+<body class="webapp-page">
+
+    <!-- Header Start -->
+    <header class="main-header header-scroll-effect">
+
+        <div class="header-sticky">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <!-- Logo Start -->
+                    <a class="navbar-brand" href="./" style="width: 25%;">
+                        <img src="images/logo/nuevasVCOLORlogo.png" alt="Logo" style="width: 45%;">
+                    </a>
+                    <!-- Logo End -->
+
+                    <!-- Main Menu Start -->
+                    <div class="collapse navbar-collapse main-menu">
+                        <div class="nav-menu-wrapper">
+                            <ul class="navbar-nav mr-auto" id="menu">
+                                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                                <li class="nav-item submenu"><a class="nav-link" href="product.html">Products</a>
+
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#bike-tracker">Bike Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#pet-tracker">Pet Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#car-tracker">Car Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#kids-tracker">Kids Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#assets-tracker">Assets Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#container-tracker">Container Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#rfid-system">RFID System</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-dashcam">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-mdvr">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#vision-360-system">360 Degree Vision System</a></li>
+                                    </ul>
+
+                                </li>
+                                <li class="nav-item submenu"><a class="nav-link" href="#">Solutions</a>
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="vehicle-health-monitoring-and-iot.html">Vehicle Health Monitoring & IoT</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="system-integration.html">System Integration</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="web-app-solution.html">Web App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="mobile-app-solution.html">Mobile App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="consulting-solution.html">IT Consulting Solutions</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="crm-solution.html">CRM Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="erp-solution.html">ERP Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-dashcam.html">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-mdvr.html">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="360-vision.html">AI 360° Vision Systems</a></li>
+                                    </ul>
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                        <!-- Header Btn Start -->
+                        <div class="header-btn d-inline-flex">
+                            <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn" style="padding: 10px 54px 10px 20px !important;">Login</a>
+                        </div>
+                        <!-- Header Btn End -->
+
+                    </div>
+
+                    <!-- Main Menu End -->
+
+                    <div class="header-mobile-actions d-flex align-items-center">
+                        <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn mobile-login-btn">Login</a>
+                        <div class="navbar-toggle"></div>
+                    </div>
+                </div>
+
+            </nav>
+
+            <div class="responsive-menu"></div>
+
+        </div>
+
+    </header>
+    <!-- Header End -->
+
+    <!-- Page Header Start -->
+	<div class="page-header bg-section parallaxie">
+        <!-- Page Header Box Start -->
+        <div class="page-header-box">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <!-- Page Header Content Start -->
+                        <div class="page-header-content">
+                            <h1 class="wow fadeInUp">IoT Solutions for <span>Smart Monitoring</span></h1>
+                            <nav class="wow fadeInUp" data-wow-delay="0.25s">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a href="./">home</a></li>
+                                    <li class="breadcrumb-item"><a href="allblogs.html">blogs</a></li>
+                                    <li class="breadcrumb-item active" aria-current="page">iot solutions for smart monitoring</li>
+                                </ol>
+                            </nav>
+                        </div>
+                        <!-- Page Header Content End -->
+                    </div>
+                </div>
+            </div>
+        </div>	
+        <!-- Page Header Box End -->	
+	</div>
+	<!-- Page Header End -->
+
+    <!-- Page Intro Section -->
+    <div class="our-faq-section service-faqs-section pt-5 pb-0">
+        <div class="section-title">
+            <h2 class="wow fadeInUp text-center" data-wow-delay="0.2s">How IoT technology enables <span>smart monitoring</span> and connected systems</h2>
+            <p class="wow fadeInUp page-intro-subtitle text-center" data-wow-delay="0.3s">Discover how connected devices and real-time data help businesses monitor assets, automate processes, and improve operational efficiency.</p>
+        </div>
+    </div>
+
+    <!-- Page Service Single Start -->
+    <div class="page-service-single pt-0">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <!-- Service Single Content Start -->
+                    <div class="service-single-content">
+
+                        <!-- Service Entry Start -->
+                        <div class="service-entry">
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">In today's rapidly evolving digital landscape, businesses are constantly looking for smarter ways to monitor operations, manage assets, and improve efficiency. One of the most transformative technologies enabling this shift is the <strong>Internet of Things (IoT)</strong>. By connecting devices, sensors, and systems through the internet, IoT allows businesses to collect real-time data and make better operational decisions.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Organizations across industries are adopting IoT solutions to improve visibility, automate processes, and build more connected systems. Technology providers like Nuevas Technologies Pvt. Ltd. are helping businesses implement intelligent IoT solutions that enable smart monitoring, automation, and data-driven management.</p>
+
+                            <hr class="wow fadeInUp" data-wow-delay="0.3s">
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Understanding IoT in Modern Business</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">The <strong>Internet of Things (IoT)</strong> refers to a network of physical devices embedded with sensors, software, and connectivity that allows them to collect and exchange data. These connected devices communicate with centralized platforms, providing businesses with real-time insights into their operations.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">IoT solutions are widely used in industries such as:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Logistics and transportation</li>
+                                <li>Smart cities and municipal services</li>
+                                <li>Manufacturing and industrial operations</li>
+                                <li>Asset and fleet management</li>
+                                <li>Energy and environmental monitoring</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">By integrating IoT into their systems, businesses can monitor equipment, track assets, and improve operational efficiency.</p>
+
+                            <!-- Service Entry Img Start -->
+                            <div class="service-entry-img">
+                                <figure class="image-anime reveal">
+                                    <img src="images/service-entry-1.jpg" alt="IoT solutions for smart monitoring and connected systems">
+                                </figure>
+                            </div>
+                            <!-- Service Entry Img End -->
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Real-Time Asset Monitoring</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">One of the biggest advantages of IoT technology is <strong>real-time monitoring</strong>. Sensors attached to devices or equipment continuously collect and transmit data to centralized platforms, enabling organizations to track their assets at any time.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Real-time monitoring helps businesses:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Track the location and condition of assets</li>
+                                <li>Monitor vehicle movements and routes</li>
+                                <li>Detect equipment issues early</li>
+                                <li>Reduce asset loss and downtime</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">This level of visibility allows organizations to manage resources more effectively and respond quickly to operational challenges.</p>
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Improving Operational Efficiency</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">IoT technology helps automate many business processes that were previously manual. By collecting real-time data and enabling automated responses, organizations can significantly improve operational efficiency.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Key efficiency improvements include:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Automated alerts for maintenance or issues</li>
+                                <li>Optimized resource utilization</li>
+                                <li>Reduced manual inspections</li>
+                                <li>Faster decision-making through real-time analytics</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">For businesses managing large operations or distributed assets, IoT solutions can dramatically reduce operational costs and increase productivity.</p>
+
+                            <!-- Business Process Start -->
+                            <div class="business-process-steps">
+                                <div class="row">
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="how-work-item wow fadeInUp">
+                                            <div class="icon-box">
+                                                <img src="images/icon-how-work-1.svg" alt="">
+                                            </div>
+                                            <div class="how-work-content">
+                                                <h3><span>01.</span> Automated maintenance alerts</h3>
+                                                <p>Get notified before equipment failures occur.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="how-work-item wow fadeInUp" data-wow-delay="0.2s">
+                                            <div class="icon-box">
+                                                <img src="images/icon-how-work-3.svg" alt="">
+                                            </div>
+                                            <div class="how-work-content">
+                                                <h3><span>02.</span> Resource optimization</h3>
+                                                <p>Use real-time data to optimize asset utilization.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="how-work-item wow fadeInUp" data-wow-delay="0.4s">
+                                            <div class="icon-box">
+                                                <img src="images/icon-how-work-2.svg" alt="">
+                                            </div>
+                                            <div class="how-work-content">
+                                                <h3><span>03.</span> Faster decision-making</h3>
+                                                <p>Make informed decisions with live analytics.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Business Process End -->
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Data-Driven Decision Making</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">Connected devices generate large amounts of data that can be analyzed to gain valuable insights. IoT platforms provide dashboards and analytics tools that help organizations understand patterns, identify inefficiencies, and improve performance.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">With data-driven insights, businesses can:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Optimize operational processes</li>
+                                <li>Predict maintenance requirements</li>
+                                <li>Improve resource planning</li>
+                                <li>Enhance service delivery</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">This data-focused approach allows companies to move from reactive management to <strong>proactive and predictive operations</strong>.</p>
+
+                            <!-- Business Planing Images Start -->
+                            <div class="business-planing-images">
+                                <div class="business-planing-img">
+                                    <figure class="image-anime reveal">
+                                        <img src="images/service-entry-2.jpg" alt="IoT integration and connected systems">
+                                    </figure>
+                                </div>
+                                <div class="business-planing-img">
+                                    <figure class="image-anime reveal">
+                                        <img src="images/service-entry-3.jpg" alt="Smart monitoring and analytics">
+                                    </figure>
+                                </div>
+                            </div>
+                            <!-- Business Planing Images End -->
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Integration with Smart Technologies</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">IoT solutions can be integrated with other advanced technologies to create powerful digital ecosystems. Businesses can combine IoT with:</p>
+
+                            <div class="tech-integration-block wow fadeInUp mt-4 mb-4">
+                                <span class="tech-item"><i class="fa-solid fa-satellite-dish me-2" style="color: var(--accent-color);"></i> GPS vehicle monitoring</span>
+                                <span class="tech-item"><i class="fa-solid fa-barcode me-2" style="color: var(--accent-color);"></i> RFID asset tracking</span>
+                                <span class="tech-item"><i class="fa-solid fa-cloud me-2" style="color: var(--accent-color);"></i> Cloud platforms</span>
+                                <span class="tech-item"><i class="fa-solid fa-mobile-screen me-2" style="color: var(--accent-color);"></i> Mobile apps for field</span>
+                                <span class="tech-item"><i class="fa-solid fa-chart-line me-2" style="color: var(--accent-color);"></i> AI analytics</span>
+                            </div>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">Technology companies like Nuevas Technologies Pvt. Ltd. design integrated IoT platforms that connect devices, software, and analytics tools to create efficient and scalable solutions.</p>
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Enabling Smart and Connected Systems</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">IoT plays a key role in developing <strong>smart infrastructure and connected systems</strong>. From smart cities to intelligent logistics networks, connected technologies allow organizations to manage complex operations more effectively.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Examples of connected systems include:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Smart waste management and municipal services</li>
+                                <li>Intelligent transportation systems</li>
+                                <li>Smart building monitoring</li>
+                                <li>Industrial automation systems</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">These systems enable organizations to monitor operations remotely and optimize resources using real-time information.</p>
+
+                            <hr class="wow fadeInUp" data-wow-delay="0.3s">
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Conclusion</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">The Internet of Things is transforming how businesses monitor assets, manage operations, and make decisions. By connecting devices and systems, IoT solutions provide real-time visibility, automation, and valuable insights that improve efficiency and productivity.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">With expertise in smart technology and digital solutions, Nuevas Technologies Pvt. Ltd. helps organizations implement scalable IoT platforms that support modern, connected business environments.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.8s">As industries continue to embrace digital transformation, IoT will remain a key driver of innovation, enabling businesses to build smarter systems and achieve sustainable growth. 🌐📡</p>
+
+                        </div>
+                        <!-- Service Entry End -->
+
+                        <!-- Our FAQs Section Start -->
+                        <div class="our-faq-section service-faqs-section">
+                            <div class="section-title">
+                                <h2 class="wow fadeInUp" data-wow-delay="0.2s">Frequently <span>asked questions</span></h2>
+                            </div>
+
+                            <div class="faq-accordion" id="faqaccordion">
+                                <div class="accordion-item wow fadeInUp">
+                                    <h2 class="accordion-header" id="heading1">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                                            What is IoT and how does it benefit businesses?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="heading1" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>IoT (Internet of Things) refers to a network of physical devices embedded with sensors and connectivity that collect and exchange data. For businesses, IoT enables real-time asset monitoring, automated alerts, improved operational efficiency, and data-driven decision making. It helps reduce downtime, optimize resources, and move from reactive to proactive management.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.2s">
+                                    <h2 class="accordion-header" id="heading2">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                                            Which industries can use IoT solutions?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>IoT solutions are widely used across logistics and transportation, smart cities and municipal services, manufacturing and industrial operations, asset and fleet management, and energy and environmental monitoring. Any industry that needs to monitor assets, track equipment, or improve operational visibility can benefit from IoT.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.4s">
+                                    <h2 class="accordion-header" id="heading3">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                                            How can IoT be integrated with existing systems?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>IoT can be integrated with GPS tracking for vehicle monitoring, RFID for asset tracking, cloud platforms for centralized data storage, mobile applications for field operations, and AI-based analytics for predictive insights. Nuevas Technologies designs integrated IoT platforms that connect devices, software, and analytics tools with your existing business systems.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.6s">
+                                    <h2 class="accordion-header" id="heading4">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                                            How does Nuevas Technologies implement IoT solutions?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Nuevas Technologies helps organizations implement scalable IoT platforms that support smart monitoring, automation, and data-driven management. They design integrated solutions that connect devices, software, and analytics tools to create efficient and scalable connected systems for modern business environments.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Our FAQs Section End -->
+                    </div>
+                    <!-- Service Single Content End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Service Single End -->
+
+    <!-- Footer Start -->
+    <footer class="main-footer bg-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-3">
+
+                    <div class="about-footer">
+                        <a class="navbar-brand" href="./">
+                            <img class="footer-brand-logo" src="images/logo/nuevasVCOLORlogo.png" alt="Logo">
+                        </a>
+                    </div>
+
+                    <div class="accordion-body text-white mt-3">
+                        <p>
+                            "Providing advanced GPS tracking solutions through smart hardware and real-time software integration.
+                            Stay connected for updates, product innovations, and smarter ways to track what matters."
+                        </p>
+                    </div>
+
+                    <div class="mt-3 col-md-12 col-6 d-none d-md-block">
+                        <div class="header-btn d-inline-flex">
+                            <a href="contact.html" class="btn-default">get in touch</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 col-md-6" style="font-size: 14px !important;">
+
+                    <div class="row px-md-5 px-2">
+                        <div class="col-md-6 col-5 ps-md-5 mb-4 mb-md-0">
+
+                            <div class="footer-contact-info mb-3"
+                                style=" border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                <h3 class="mb-1">Company</h3>
+                            </div>
+
+                            <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                <ul class="d-flex flex-column text-start">
+                                    <li style="width: 100%;"><a href="index.html">Home</a></li>
+                                    <li style="width: 100%;"><a href="about.html">About</a></li>
+                                    <li style="width: 100%;"><a href="contact.html">Contact</a></li>
+                                    <li style="width: 100%;"><a href="product.html">Products</a></li>
+                                    <li style="width: 100%;"><a href="index.html#industries">Industries</a></li>
+                                </ul>
+                            </div>
+
+                        </div>
+
+                        <div class="col-md-6 col-7 pe-md-5">
+
+                            <div class="footer-contact-info mb-3"
+                                style=" border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                <h3 class="mb-1">Solutions</h3>
+                            </div>
+
+                            <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                <ul class="d-flex flex-column text-start">
+                                    <li style="width: 100%;"><a href="vehicle-health-monitoring-and-iot.html">Vehicle Tracking & IoT</a></li>
+                                    <li style="width: 100%;"><a href="system-integration.html">System Integration</a></li>
+                                    <li style="width: 100%;"><a href="web-app-solution.html">Web App Development</a></li>
+                                    <li style="width: 100%;"><a href="mobile-app-solution.html">Mobile App Development</a></li>
+                                    <li style="width: 100%;"><a href="consulting-solution.html">IT Consulting Solution</a></li>
+                                    <li style="width: 100%;"><a href="crm-solution.html">CRM Development</a></li>
+                                    <li style="width: 100%;"><a href="erp-solution.html">ERP Development</a></li>
+                                    <li style="width: 100%;"><a href="ai-dashcam.html">AI Dashcam</a></li>
+                                    <li style="width: 100%;"><a href="ai-mdvr.html">AI MDVR</a></li>
+                                    <li style="width: 100%;"><a href="360-vision.html">AI 360° Vision Systems</a></li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-3">
+
+                    <div class="row">
+
+                        <div class="footer-contact-info">
+                            <h3 class="mb-2">Contact Information</h3>
+
+                            <div class="contact-info-body mb-3" style="align-items: flex-start;">
+
+                                <div class="icon-box me-2 mt-1" style="width: 30px; height: 30px; border: none;">
+                                    <img style="width: 18px; height: 18px;" src="images/icon-location.svg" alt="">
+                                </div>
+                                <div>
+                                    <a href="https://www.google.com/maps/place/Nuevas+Technologies+Pvt.+Ltd/data=!4m7!3m6!1s0x3bc2b8c9a4894ecb:0xa12daa5b17e07105!8m2!3d18.59643!4d73.7187876!16s%2Fg%2F11h0d0zbc!19sChIJy06JpMm4wjsRBXHgF1uqLaE" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">
+                                    <h1 class="mt-0 p-0" 
+                                        style="color: white; font-size: 0.8rem; text-decoration: none;">
+                                       <span style="background-clip: text; -webkit-text-fill-color: transparent;
+                                        background-image: linear-gradient(267.43deg, var(--accent-color) 4.95%, var(--dark-color) 97.92%);  font-size: 13px; text-decoration: underline;">
+                                        Corporate Office
+                                        </span> <br>
+                                        <span style="font-size: 14px; font-weight: 350;">1116 Gera Imperium Rise, <br>
+                                        Opp to Wipro Circle, Hinjewadi Phase 2, <br>
+                                        Pune - 411057</span>
+                                    </h1>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="row mb-4">
+                            <div class="footer-contact-info">
+                                <div class="contact-info-body mb-3">
+                                    <div class="icon-box me-2" style="width: 30px; height: 30px; border: none;">
+                                        <img style="width: 18px; height: 18px;" src="images/icon-mail.svg" alt="">
+                                    </div>
+                                    <a href="mailto:info@nuevastech.com" style="color: white; font-size: 14px; text-decoration: none;">info@nuevastech.com</a>
+                                </div>
+
+                                <div class="contact-info-body">
+                                    <div class="icon-box me-2" style="width: 30px; height: 30px; border: none;">
+                                        <img style="width: 18px; height: 18px;" src="images/icon-phone.svg" alt="">
+                                    </div>
+                                    <a href="tel:+919665555777" style="color: white; font-size: 14px; text-decoration: none;">966 5555 777</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="footer-contact-info">
+                                <h3 class="mb-0">Follow Us</h3>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-12 col-6 pe-0">
+                                <div class="footer-social-links m-0">
+                                    <ul>
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://in.pinterest.com/nuevastech/" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color);" class="fa-brands fa-pinterest-p"></i></a></li>
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://x.com/Nuevas_tech" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color);" class="fa-brands fa-x-twitter"></i></a></li>
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://in.linkedin.com/company/nuevas-technologies-pvt-ltd" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color);" class="fa-brands fa-linkedin-in"></i></a></li>
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://www.instagram.com/accounts/login/?next=%2Fnuevastechnologies123%2F&source=omni_redirect" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color);" class="fa-brands fa-instagram"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="row footer-copyright m-0 mt-4 p-0 pt-3">
+                <div class="footer-menu col-md-9 col-12">
+                    <ul class="footer-policy-links">
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-condition.html">Terms and Conditions</a></li>
+                        <li><a href="cancellation-policy.html">Cancellation & Refund Policy</a></li>
+                        <li><a href="shippingdeliverypolicy.html">Shipping & Delivery Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class=" col-md-3 col-12">
+                    <p class="text-white" >© 2026 Nuevastech. All rights reserved.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Jquery Library File -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap js file -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- Validator js file -->
+    <script src="js/validator.min.js"></script>
+    <!-- SlickNav js file -->
+    <script src="js/jquery.slicknav.js"></script>
+    <!-- Swiper js file -->
+    <script src="js/swiper-bundle.min.js"></script>
+    <!-- Counter js file -->
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <!-- Magnific js file -->
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <!-- SmoothScroll -->
+    <script src="js/SmoothScroll.js"></script>
+    <!-- Parallax js -->
+    <script src="js/parallaxie.js"></script>
+    <!-- MagicCursor js file -->
+    <script src="js/gsap.min.js"></script>
+    <script src="js/magiccursor.js"></script>
+    <!-- Text Effect js file -->
+    <script src="js/SplitText.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <!-- YTPlayer js File -->
+    <script src="js/jquery.mb.YTPlayer.min.js"></script>
+    <!-- Wow js file -->
+    <script src="js/wow.js"></script>
+    <!-- Main Custom js file -->
+    <script src="js/function.js"></script>
+</body>
+</html>

@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+	<meta name="description" content="">
+	<meta name="keywords" content="">
+	<meta name="author" content="Awaiken">
+	<!-- Page Title -->
+    <title>Vehicle Health Monitoring & IoT Solutions | Fleet Management | Nuevas Technologies</title>
+	<!-- Favicon Icon -->
+	<link rel="shortcut icon" type="image/x-icon" href="images/favicon/nuevasFavicon.png">
+	<!-- Google Fonts Css-->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap" rel="stylesheet">
+	<!-- Bootstrap Css -->
+	<link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+	<!-- SlickNav Css -->
+	<link href="css/slicknav.min.css" rel="stylesheet">
+	<!-- Swiper Css -->
+	<link rel="stylesheet" href="css/swiper-bundle.min.css">
+	<!-- Font Awesome Icon Css-->
+	<link href="css/all.css" rel="stylesheet" media="screen">
+	<!-- Animated Css -->
+	<link href="css/animate.css" rel="stylesheet">
+    <!-- Magnific Popup Core Css File -->
+	<link rel="stylesheet" href="css/magnific-popup.css">
+	<!-- Mouse Cursor Css File -->
+	<link rel="stylesheet" href="css/mousecursor.css">
+	<!-- Main Custom Css -->
+	<link href="css/custom.css" rel="stylesheet" media="screen">
+
+    <style>
+        
+        @media (max-width: 650px) {   
+                .custom-connection-container .svgdiv,
+                .custom-connection-container .svgdivi {
+                    height: 80px;
+                    /* width: 60px; */
+                }
+                .titleSubtitle{
+                    padding: 2rem 3rem !important;
+                }
+        }
+
+        @media (max-width: 525px) {
+            .custom-connection-container .svgdiv,
+            .custom-connection-container .svgdivi {
+                height: 80px;
+                /* width: 50px; */
+            }
+            .titleSubtitle{
+                padding: 2rem 1rem !important;
+            }
+        }
+
+                
+        /* Remove extra space above banner / navbar - no white band at top */
+        /* html, body.vehicle-health-page {
+            margin: 0 !important;
+            padding: 0 !important;
+        } */
+        /* Vehicle Health page: custom banner image (global responsive styles in custom.css) */
+        body.vehicle-health-page .page-header{
+            background-image: url('assets/SolutionImagesNew/VehicleHealthMonitoring%26IoTBanner.avif');
+        }
+
+        /* Mobile: left-align business process steps list (same as system-integration.html) */
+        @media (max-width: 767px) {
+            .business-process-steps .row {
+                justify-content: flex-start;
+                margin-left: 0;
+                margin-right: 0;
+            }
+            .business-process-steps > .row > [class*="col-"] {
+                max-width: 100%;
+                flex: 0 0 100%;
+                padding-left: 0;
+                padding-right: 0;
+            }
+            .business-process-steps .how-work-item {
+                margin-left: 0 !important;
+                margin-right: 0 !important;
+                margin-bottom: 12px;
+            }
+            .business-process-steps .how-work-item > div {
+                justify-content: flex-start !important;
+                align-items: center;
+                text-align: left;
+                padding-left: 0;
+            }
+            .business-process-steps .how-work-item .icon-box {
+                margin-left: 0 !important;
+                margin-right: 12px;
+            }
+            .business-process-steps .offset-lg-2 {
+                margin-left: 0 !important;
+            }
+        }
+    </style>
+    
+</head>
+<body class="vehicle-health-page active-sticky-header">
+
+    <!-- Preloader Start -->
+    <!-- <div class="preloader">
+        <div class="loading-container">
+            <div class="loading"></div>
+            <div id="loading-icon"><img src="images/loader.svg" alt=""></div>
+        </div>
+    </div> -->
+    <!-- Preloader End -->
+
+    <header class="main-header header-scroll-effect">
+
+
+        <div class="header-sticky">
+
+            <nav class="navbar navbar-expand-lg">
+
+                <div class="container-fluid">
+
+                    <!-- Logo Start -->
+
+                    <a class="navbar-brand" href="./" style="width: 25%;">
+                        <img src="images/logo/nuevasVCOLORlogo.png" alt="Logo" style="width: 45%;">
+                    </a>
+
+                    <!-- Logo End -->
+
+
+                    <!-- Main Menu Start -->
+
+                    <div class="collapse navbar-collapse main-menu">
+
+                        <div class="nav-menu-wrapper">
+
+                            <ul class="navbar-nav mr-auto" id="menu">
+
+                                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+                                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+                                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+                                <li class="nav-item submenu"><a class="nav-link" href="product.html">Products</a>
+
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#bike-tracker">Bike Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#pet-tracker">Pet Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#car-tracker">Car Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#kids-tracker">Kids Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#assets-tracker">Assets Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#container-tracker">Container Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#rfid-system">RFID System</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-dashcam">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-mdvr">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#vision-360-system">360 Degree Vision System</a></li>
+                                    </ul>
+
+                                </li>
+
+                                <li class="nav-item submenu"><a class="nav-link" href="#">Solutions</a>
+
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link active" href="vehicle-health-monitoring-and-iot.html">Vehicle Health Monitoring & IoT</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="system-integration.html">System Integration</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="web-app-solution.html">Web App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="mobile-app-solution.html">Mobile App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="consulting-solution.html">IT Consulting Solutions</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="crm-solution.html">CRM Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="erp-solution.html">ERP Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-dashcam.html">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-mdvr.html">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="360-vision.html">AI 360° Vision Systems</a></li>
+                                    </ul>
+
+                                </li>
+
+                             <!-- <li class="nav-item submenu"><a class="nav-link" href="#">Pages</a>
+
+                                    <ul>
+
+                                        <li class="nav-item"><a class="nav-link" href="service-single.html">Service Details</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="blog-single.html">Blog Details</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="team.html">Our Team</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="team-single.html">Team Details</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing Plan</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="testimonial.html">Testimonial</a> </li>
+
+                                        <li class="nav-item"><a class="nav-link" href="image-gallery.html">Image Gallery</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="video-gallery.html">Video Gallery</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="faqs.html">FAQs</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="book-appointment.html">Book Appointment</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="404.html">404</a></li>
+
+                                    </ul>
+
+                                </li> -->
+
+
+
+                            </ul>
+
+                        </div>
+
+                        <!-- Header Btn Start -->
+
+                        <div class="header-btn d-inline-flex">
+                            <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn" style="padding: 10px 54px 10px 20px !important;">Login</a>
+                        </div>
+
+                        <!-- Header Btn End -->
+
+                    </div>
+
+                    <!-- Main Menu End -->
+
+                    <div class="header-mobile-actions d-flex align-items-center">
+                        <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn mobile-login-btn">Login</a>
+                        <div class="navbar-toggle"></div>
+                    </div>
+
+                </div>
+
+            </nav>
+
+            <div class="responsive-menu"></div>
+
+        </div>
+
+    </header>
+    <!-- Header End -->
+
+    <!-- Page Header Start -->
+	<div class="page-header bg-section parallaxie">
+        <!-- Page Header Box Start -->
+        <div class="page-header-box">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <!-- Page Header Content Start -->
+                        <div class="page-header-content">
+                            <h1 class="wow fadeInUp">Vehicle Health <br> Monitoring &<span> IoT</span></h1>
+                            <nav class="wow fadeInUp" data-wow-delay="0.25s">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a href="./">home</a></li>
+                                    <li class="breadcrumb-item"><a href="service.html">Solution</a></li>
+                                    <li class="breadcrumb-item active" aria-current="page">Vehicle Health Monitoring & IoT</li>
+                                </ol>
+                            </nav>
+                        </div>
+                        <!-- Page Header Content End -->
+                    </div>
+                </div>
+            </div>
+        </div>	
+        <!-- Page Header Box End -->	
+	</div>
+	<!-- Page Header End -->
+
+
+
+    <div class="about-us titleSubtitle pb-0" style="padding: 4rem 4rem;">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="about-us-content">
+
+                    <!-- Section Title Start -->
+                    <div class="post-entry text-center">
+                        <h2 class= "wow fadeInUp m-0" data-wow-delay="0.8s">
+                            " Vehicle Health Monitoring & IoT-Based GPS Tracking Solutions for Smart Fleet Management "
+                        </h2>
+                    </div>
+                    <div class="section-title">
+                        <p class="wow fadeInUp text-center" data-wow-delay="0.4s">
+                            "Empower your business with real-time vehicle insights, predictive health monitoring, and IoT-enabled GPS tracking to boost fleet efficiency, safety, and operational uptime. "
+                        </p>
+                    </div>
+                    <!-- Section Title End -->
+
+                </div>
+                
+            </div>
+
+        </div>
+
+    </div>
+    <!-- Main Title Section end -->
+
+    <!-- Page Service Single Start -->
+    <div class="page-service-single pt-0">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <!-- Service Single Content Start -->
+                    <div class="service-single-content">
+
+                        <!-- Service Entry Start -->
+                        <div class="service-entry">
+                           <!-- Overview Start -->
+                           <h2 class="wow fadeInUp mt-5" data-wow-delay="0.2s"><span>Overview</span></h2>
+
+
+                           <!-- 1st -->
+                           <div class="row bg-white mx-2 mx-md-0 mb-5" style="border: 1px solid #00000024; border-radius: 19px;">
+
+                                <div class="col-md-8 px-3 px-md-5 pb-md-0 pb-3 order-2 order-md-1">
+                                    <div class="how-work-content mt-0 pt-md-3 pt-4" style="border: none;">
+                                        <h3>Live Vehicle Health Monitoring</h3>
+                                    </div>
+
+                                    <p class="wow fadeInUp" style="text-align: justify;" data-wow-delay="0.2s">
+                                        Our VHMS keeps an eye on every critical vehicle component, 24/7. It tracks parameters like engine temperature, oil pressure, coolant levels, brake condition, and tire pressure in real time. The moment something unusual occurs, the system sends an alert to the fleet manager’s dashboard. This helps prevent sudden breakdowns and saves valuable time during operations. With live tracking, maintenance teams can prioritize repairs efficiently, avoid costly delays, and ensure that every trip runs safely and smoothly.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-4 p-3 pb-md-3 pb-0 order-1 order-md-2" data-wow-delay="0.2s">
+                                    <img  src="assets/SolutionImagesNew/LiveVehicleHealthMonitoring.avif" 
+                                        style=" aspect-ratio: 1 / 0.60; object-fit: cover; border-radius: 20px;" 
+                                        alt="">
+                                </div>
+
+                           </div>
+
+                           <!-- 2nd -->
+                           <div class="row bg-white mx-2 mx-md-0 mb-5" style="border: 1px solid #00000024; border-radius: 19px;">
+
+                                <div class="col-md-4 p-3 pb-md-3 pb-0 order-1 order-md-1" data-wow-delay="0.2s">
+                                    <img  src="assets/SolutionImagesNew/PredictiveMaintenanceSystem.avif" 
+                                        style=" aspect-ratio: 1 / 0.60; object-fit: cover; border-radius: 20px;" 
+                                        alt="">
+                                </div>
+
+                                <div class="col-md-8 px-3 px-md-5 pb-md-0 pb-3 order-2 order-md-2">
+                                    <div class="how-work-content mt-0 pt-md-3 pt-4" style="border: none;">
+                                        <h3>Predictive Maintenance System</h3>
+                                    </div>
+
+                                    <p class="wow fadeInUp" style="text-align: justify;" data-wow-delay="0.2s">
+                                        NuevasTech’s system uses smart analytics to predict upcoming failures based on data trends and sensor readings. Instead of relying on scheduled checkups, our VHMS tells you exactly when a component needs attention. It analyzes long-term wear patterns, temperature variations, and engine vibrations to forecast issues before they happen. This proactive approach helps reduce downtime, lowers maintenance expenses, and extends the lifespan of vehicle parts. Predictive maintenance ensures your fleet remains reliable, cost-efficient, and performance-driven.
+                                    </p>
+                                    <!-- School Bus Student Tracking End -->
+                                </div>
+
+                           </div>
+
+                           <!-- 3rd -->
+                           <div class="row bg-white mx-2 mx-md-0 mb-5" style="border: 1px solid #00000024; border-radius: 19px;">
+
+                                <div class="col-md-8 px-3 px-md-5 pb-md-0 pb-3 order-2 order-md-1">
+                                    <div class="how-work-content mt-0 pt-md-3 pt-4" style="border: none;">
+                                        <h3>Engine Health Monitoring</h3>
+                                    </div>
+
+                                    <p class="wow fadeInUp" style="text-align: justify;" data-wow-delay="0.2s">
+                                        The engine is the core of your vehicle, and keeping it in peak condition is crucial. Our system continuously monitors parameters like RPM, fuel combustion, vibration levels, and oil quality to detect any signs of internal damage or wear. Early detection allows timely servicing, reducing the risk of engine failure and ensuring long-term performance. With deep insights into every ignition cycle and combustion event, you gain complete visibility into your vehicle’s heart. A healthy engine means stronger performance, better mileage, and reduced emissions. 
+                                    </p>
+                                </div>
+
+                                <div class="col-md-4 p-3 pb-md-3 pb-0 order-1 order-md-2" data-wow-delay="0.2s">
+                                    <img  src="assets/SolutionImagesNew/EngineHealthMonitoring..avif" 
+                                        style=" aspect-ratio: 1 / 0.60; object-fit: cover; border-radius: 20px;" 
+                                        alt="">
+                                </div>
+
+                           </div>
+
+                           <!-- 4th -->
+                           <div class="row bg-white mx-2 mx-md-0 mb-5" style="border: 1px solid #00000024; border-radius: 19px;">
+
+                                <div class="col-md-4 p-3 pb-md-4 pb-0 order-1 order-md-1" data-wow-delay="0.2s">
+                                    <img  src="assets/SolutionImagesNew/BrakeSuspensionMonitoring.avif" 
+                                        style=" aspect-ratio: 1 / 0.60; object-fit: cover; border-radius: 20px;" 
+                                        alt="">
+                                </div>
+
+                                <div class="col-md-8 px-3 px-md-5 pb-md-0 pb-3 order-2 order-md-2">
+                                    <div class="how-work-content mt-0 pt-md-3 pt-4" style="border: none;">
+                                        <h3>Brake & Suspension Monitoring</h3>
+                                    </div>
+
+                                    <p class="wow fadeInUp" style="text-align: justify;" data-wow-delay="0.2s">
+                                        Braking and suspension systems play a key role in safety, stability, and control. NuevasTech’s VHMS keeps track of brake pressure, pad wear, hydraulic efficiency, and suspension balance to ensure your vehicles always perform safely. The system immediately flags irregularities like poor brake response or unbalanced load distribution. This not only prevents accidents but also boosts driver confidence and comfort. With automated alerts and detailed health reports, maintenance teams can take action before small issues become safety risks.
+                                    </p>
+                                </div>
+
+                           </div>
+
+                           <!-- 5rd -->
+                           <div class="row bg-white mx-2 mx-md-0 mb-5" style="border: 1px solid #00000024; border-radius: 19px;">
+
+                                <div class="col-md-8 px-3 px-md-5 pb-md-0 pb-3 order-2 order-md-1">
+                                    <div class="how-work-content mt-0 pt-md-3 pt-4" style="border: none;">
+                                        <h3>Battery & Electrical System Health</h3>
+                                    </div>
+
+                                    <p class="wow fadeInUp" style="text-align: justify;" data-wow-delay="0.2s">
+                                        Your fleet’s electrical system powers more than just the ignition — it’s the backbone of reliable operation. Our VHMS constantly monitors battery voltage, alternator output, and charging efficiency to ensure consistent performance. By identifying irregular voltage drops and unstable connections, it helps prevent unexpected shutdowns or power failures. Detailed battery health insights let you plan replacements in advance, ensuring your fleet never stops due to simple electrical faults. With this, vehicles stay powered, predictable, and productive all year long.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-4 p-3 pb-md-4 pb-0 order-1 order-md-2" data-wow-delay="0.2s">
+                                    <img  src="assets/SolutionImagesNew/batteryandelectricsystem..avif" 
+                                        style=" aspect-ratio: 1 / 0.60; object-fit: cover; border-radius: 20px;" 
+                                        alt="">
+                                </div>
+
+                           </div>
+
+                           <!-- 6th -->
+                           <div class="row bg-white mx-2 mx-md-0 mb-5" style="border: 1px solid #00000024; border-radius: 19px;">
+
+                                <div class="col-md-4 p-3 pb-md-4 pb-0 order-1 order-md-1" data-wow-delay="0.2s">
+                                    <img  src="assets/SolutionImagesNew/FuelEfficiencyEmissionTracking.avif" 
+                                        style=" aspect-ratio: 1 / 0.60; object-fit: cover; border-radius: 20px;" 
+                                        alt="">
+                                </div>
+
+                                <div class="col-md-8 px-3 px-md-5 pb-md-0 pb-3 order-2 order-md-2">
+                                    <div class="how-work-content mt-0 pt-md-3 pt-4" style="border: none;">
+                                        <h3>Fuel Efficiency & Emission Tracking</h3>
+                                    </div>
+
+                                    <p class="wow fadeInUp" style="text-align: justify;" data-wow-delay="0.2s">
+                                        Fuel and emissions data tell the real story of how efficiently your vehicles are running. NuevasTech’s system analyzes fuel injection quality, combustion cycles, and emission readings to identify inefficiencies before they become costly. By monitoring these parameters, operators can detect fuel leakage, clogged filters, or poor tuning early on. This not only saves money but also supports cleaner, eco-friendly fleet operations. A more efficient engine means lower costs, improved performance, and a reduced environmental footprint.
+                                    </p>
+                                </div>
+
+                           </div>
+
+                           <!-- 7th -->
+                           <div class="row bg-white mx-2 mx-md-0 mb-5" style="border: 1px solid #00000024; border-radius: 19px;">
+
+                                <div class="col-md-8 px-3 px-md-5 pb-md-0 pb-3 order-2 order-md-1">
+                                    <div class="how-work-content mt-0 pt-md-3 pt-4" style="border: none;">
+                                        <h3>Tire & Load Monitoring</h3>
+                                    </div>
+
+                                    <p class="wow fadeInUp" style="text-align: justify;" data-wow-delay="0.2s">
+                                        Tires and load management play a vital role in vehicle safety and stability. Our system monitors tire pressure, temperature, and load balance in real time to avoid risks such as blowouts or uneven wear. Alerts are generated whenever the load distribution shifts or pressure drops below the safe threshold. Maintaining proper tire health ensures smoother drives, better mileage, and increased tire lifespan. Fleet managers can plan tire maintenance confidently, reducing costs and improving road safety for every journey.
+                                    </p>
+                                </div>
+
+                                <div class="col-md-4 p-3 pb-md-4 pb-0 order-1 order-md-2" data-wow-delay="0.2s">
+                                    <img  src="assets/SolutionImagesNew/TireLoadMonitoring.avif" 
+                                        style=" aspect-ratio: 1 / 0.60; object-fit: cover; border-radius: 20px;" 
+                                        alt="">
+                                </div>
+
+                           </div>
+
+                           <!-- 8th -->
+                           <div class="row bg-white mx-2 mx-md-0 mb-5" style="border: 1px solid #00000024; border-radius: 19px;">
+
+                                <div class="col-md-4 p-3 pb-md-4 pb-0 order-1 order-md-1" data-wow-delay="0.2s">
+                                    <img  src="assets/SolutionImagesNew/DriverBehavior.avif" 
+                                        style=" aspect-ratio: 1 / 0.60; object-fit: cover; border-radius: 20px;" 
+                                        alt="">
+                                </div>
+
+                                <div class="col-md-8 px-3 px-md-5 pb-md-0 pb-3 order-2 order-md-2">
+                                    <div class="how-work-content mt-0 pt-md-3 pt-4" style="border: none;">
+                                        <h3>Driver Behavior & Impact Analysis</h3>
+                                    </div>
+
+                                    <p class="wow fadeInUp" style="text-align: justify;" data-wow-delay="0.2s">
+                                        A driver’s behavior has a direct impact on vehicle condition and maintenance cycles. NuevasTech’s VHMS connects driving patterns — such as harsh acceleration, frequent braking, and long idling — with overall vehicle health. The system identifies stress points caused by poor driving habits and provides actionable insights for training and improvement. By promoting safer driving styles, it not only protects the vehicle but also increases operational efficiency. Better driving equals fewer repairs, lower fuel costs, and longer vehicle life.
+                                    </p>
+                                </div>
+
+                           </div>
+
+                           <!-- Overview Start -->
+
+                           <!-- How It Works Start -->
+                           <div class="row">
+                                <div class="col-lg-12 col-md-12">
+                                    <h2 class="wow fadeInUp mt-5" data-wow-delay="0.2s"><span>Cost Reduction & Efficiency Boost</span></h2>
+
+                                    <div class="how-work-content">
+                                        <h3>Cost Reduction with Vehicle Health Monitoring System</h3>
+                                    </div>
+
+                                    <p class="wow fadeInUp" data-wow-delay="0.2s">
+                                        This technology not only cuts expenses but also improves fleet reliability and performance in the long run.
+                                    </p>
+        
+                                    <!-- Business Process Start -->
+                                    <div class="business-process-steps">
+                                        <div class="row">
+        
+                                            <div class="col-lg-4 col-md-6 col-12">
+                                                <!-- How Work Item Start -->
+                                                <div class="how-work-item wow fadeInUp row m-2" style="height: auto;">
+                                                    <div class="p-0 col-md-2 col-2">
+                                                        <div class="icon-box mt-3 ms-3 ms-md-0">
+                                                            <!-- <img src="images/icon-how-work-1.svg" alt=""> -->
+                                                            <h3 class="text-white" style="font-weight: 700;" >30 
+                                                                <sup style="margin-left: -5px;">%</sup> 
+                                                            </h3>
+                                                        </div>
+                                                    </div>
+                                                    <div class="px-3 py-3 col-md-10 col-10">
+                                                        <h5 class="m-0">Predictive Maintenance</h5>
+                                                        <p>Early fault detection reduces unexpected repairs and lowers maintenance costs by up to 
+                                                           <strong style="color: rebeccapurple;" > 30% </strong>.
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                                <!-- How Work Item End -->
+                                            </div>
+        
+                                            <div class="col-lg-4 col-md-6 col-12">
+                                                <!-- How Work Item Start -->
+                                                <div class="how-work-item wow fadeInUp row m-2" style="height: auto;">
+                                                    <div class="p-0 col-md-2 col-2">
+                                                        <div class="icon-box mt-3 ms-3 ms-md-0">
+                                                            <!-- <img src="images/icon-how-work-1.svg" alt=""> -->
+                                                            <h3 class="text-white" style="font-weight: 700;" >15
+                                                                <sup style="margin-left: -5px;">%</sup> 
+                                                            </h3>
+                                                        </div>
+                                                    </div>
+                                                    <div class="px-3 py-3 col-md-10 col-10">
+                                                        <h5 class="m-0">Fuel Efficiency</h5>
+                                                        <p>Engine and driver monitoring improves mileage, saving <strong style="color: rebeccapurple;" > 10–15% </strong> on fuel expenses.</p>
+                                                    </div>
+                                                </div>
+                                                <!-- How Work Item End -->
+                                            </div>
+        
+                                            <div class="col-lg-4 col-md-6 col-12">
+                                                <!-- How Work Item Start -->
+                                                <div class="how-work-item wow fadeInUp row m-2" style="height: auto;">
+                                                    <div class="p-0 col-md-2 col-2">
+                                                        <div class="icon-box mt-3 ms-3 ms-md-0">
+                                                            <!-- <img src="images/icon-how-work-1.svg" alt=""> -->
+                                                            <h3 class="text-white" style="font-weight: 700;" >25
+                                                                <sup style="margin-left: -5px;">%</sup> 
+                                                            </h3>
+                                                        </div>
+                                                    </div>
+                                                    <div class="px-3 py-3 col-md-10 col-10">
+                                                        <h5 class="m-0">Extended Lifespan</h5>
+                                                        <p>
+                                                            Proactive vehicle health checks extend component life by <strong style="color: rebeccapurple;" > 20–25% </strong>.
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                                <!-- How Work Item End -->
+                                            </div>
+        
+                                            <div class="col-lg-4 col-md-6 col-12 mt-md-3">
+                                                <!-- How Work Item Start -->
+                                                <div class="how-work-item wow fadeInUp row m-2" style="height: auto;">
+                                                    <div class="p-0 col-md-2 col-2">
+                                                        <div class="icon-box mt-3 ms-3 ms-md-0">
+                                                            <!-- <img src="images/icon-how-work-1.svg" alt=""> -->
+                                                            <h3 class="text-white" style="font-weight: 700;" >40
+                                                                <sup style="margin-left: -5px;">%</sup> 
+                                                            </h3>
+                                                        </div>
+                                                    </div>
+                                                    <div class="px-3 py-3 col-md-10 col-10">
+                                                        <h5 class="m-0">Reduced Downtime</h5>
+                                                        <p>
+                                                            Real-time alerts prevent breakdowns, increasing fleet uptime by <strong style="color: rebeccapurple;" > 30–40% </strong>.
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                                <!-- How Work Item End -->
+                                            </div>
+        
+                                            <div class="col-lg-4 col-md-6 col-12 mt-md-3">
+                                                <!-- How Work Item Start -->
+                                                <div class="how-work-item wow fadeInUp row m-2" style="height: auto;">
+                                                    <div class="p-0 col-md-2 col-2">
+                                                        <div class="icon-box mt-3 ms-3 ms-md-0">
+                                                            <!-- <img src="images/icon-how-work-1.svg" alt=""> -->
+                                                            <h3 class="text-white" style="font-weight: 700;" >15
+                                                                <sup style="margin-left: -5px;">%</sup> 
+                                                            </h3>
+                                                        </div>
+                                                    </div>
+                                                    <div class="px-3 py-3 col-md-10 col-10">
+                                                        <h5 class="m-0">Safety & Insurance</h5>
+                                                        <p>
+                                                            Well-maintained vehicles reduce accident risk and insurance costs by <strong style="color: rebeccapurple;" > 10–15% </strong>.
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                                <!-- How Work Item End -->
+                                            </div>
+
+                                            <div class="col-lg-4 col-md-6 col-12 mt-md-3">
+                                                <!-- How Work Item Start -->
+                                                <div class="how-work-item wow fadeInUp row m-2" style="height: auto;">
+                                                    <div class="p-0 col-md-2 col-2">
+                                                        <div class="icon-box mt-3 ms-3 ms-md-0">
+                                                            <!-- <img src="images/icon-how-work-1.svg" alt=""> -->
+                                                            <h3 class="text-white" style="font-weight: 700;" >20 
+                                                                <sup style="margin-left: -5px;">%</sup> 
+                                                            </h3>
+                                                        </div>
+                                                    </div>
+                                                    <div class="px-3 py-3 col-md-10 col-10">
+                                                        <h5 class="m-0">Smart Scheduling</h5>
+                                                        <p>
+                                                            Condition-based servicing cuts unnecessary maintenance by <strong style="color: rebeccapurple;" > 15–20% </strong>.
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                                <!-- How Work Item End -->
+                                            </div>
+        
+                                        </div>
+                                    </div>
+                                    <!-- Business Process End -->
+
+                                </div>
+                           </div>
+                           <!-- How It Works End -->
+
+                           <!-- Who Benefits Start -->
+                           <div class="row">
+                                <div class="col-lg-12 col-md-12">
+                                    <h2 class="wow fadeInUp mt-5" data-wow-delay="0.2s"><span>Who Benefits</span></h2>
+
+                                    <!-- <div class="how-work-content">
+                                        <h3>School Officials, Parents and Students All Gain</h3>
+                                    </div> -->
+
+                                    <!-- <p class="wow fadeInUp" data-wow-delay="0.2s">
+                                        Our GPS Vehicle Tracking System is versatile and can be used across different industries and personal needs.
+                                    </p> -->
+
+                                    <div class="row" >
+                                        <div class="col-lg-8 col-md-8">
+                                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                                <li>
+                                                    <span style="font-weight: 700;"> Fleet Owners & Logistics Providers -</span> 
+                                                    For real-time monitoring, route optimization, and maintenance scheduling. 
+                                                </li>
+                                                <li>
+                                                    <span style="font-weight: 700;">Public Transport Operators -</span> 
+                                                    Ensure passenger safety and meet government compliance standards. 
+                                                </li>
+                                                <li>
+                                                    <span style="font-weight: 700;">Corporate Vehicle Managers -</span> 
+                                                    Track employee transport and optimize fuel and asset usage. 
+                                                </li>
+                                                <li>
+                                                    <span style="font-weight: 700;">Construction & Mining Companies -</span> 
+                                                    Monitor heavy equipment health, fuel levels, and on-site productivity. 
+                                                </li>
+                                                <li>
+                                                    <span style="font-weight: 700;">Rental & Leasing Businesses -</span> 
+                                                    Ensure vehicle usage transparency and protect assets from misuse. 
+                                                </li>
+                                                <li>
+                                                    <span style="font-weight: 700;">Emergency & Ambulance Services  -</span> 
+                                                    Achieve instant response with GPS tracking and route intelligence. 
+                                                </li>
+                                            </ul>
+                                        </div>
+
+                                        <div class="col-lg-4 col-md-4">
+                                            <!-- Business Planing Images Start -->
+                                            <div style="height: 100%; width: 100%; display: flex; justify-content: center; align-items: center;">
+                                                <img src="assets/SolutionImagesNew/WhoBenefitsVHMS.avif" alt="">
+                                            </div>
+                                            <!-- Business Planing Images End -->
+                                        </div>
+                                    </div>
+
+                                </div>
+                           </div>
+                           <!-- Who Benefits End -->
+
+                            <!-- VHMS Hub Infographic Section Start - 8 Point Check -->
+                            <h2 class="wow fadeInUp mt-5 pt-5" data-wow-delay="0.2s"><span>Features</span></h2>
+                            <div class="how-work-content">
+                                <h3>Smart features for modern needs</h3>
+                            </div>
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">
+                                Our product is designed with powerful features that simplify complex processes.
+                                Each element is crafted to boost efficiency and deliver seamless user experiences.
+                            </p>
+                            <div class="vhms-hub-infographic vhms-hub-8point mt-5">
+                                <svg class="vhms-hub-connectors" viewBox="0 0 800 700" preserveAspectRatio="xMidYMid meet">
+                                    <line x1="400" y1="350" x2="180" y2="150" stroke="#555" stroke-width="2"/>
+                                    <line x1="400" y1="350" x2="620" y2="150" stroke="#555" stroke-width="2"/>
+                                    <line x1="400" y1="350" x2="140" y2="350" stroke="#555" stroke-width="2"/>
+                                    <line x1="400" y1="350" x2="660" y2="350" stroke="#555" stroke-width="2"/>
+                                    <line x1="400" y1="350" x2="400" y2="600" stroke="#555" stroke-width="2"/>
+                                    <line x1="400" y1="350" x2="400" y2="130" stroke="#555" stroke-width="2"/>
+                                    <line x1="400" y1="350" x2="160" y2="550" stroke="#555" stroke-width="2"/>
+                                    <line x1="400" y1="350" x2="640" y2="550" stroke="#555" stroke-width="2"/>
+                                    <circle cx="400" cy="350" r="5" fill="#555"/>
+                                    <circle cx="180" cy="150" r="4" fill="#555"/>
+                                    <circle cx="400" cy="130" r="4" fill="#555"/>
+                                    <circle cx="620" cy="150" r="4" fill="#555"/>
+                                    <circle cx="140" cy="350" r="4" fill="#555"/>
+                                    <circle cx="660" cy="350" r="4" fill="#555"/>
+                                    <circle cx="160" cy="550" r="4" fill="#555"/>
+                                    <circle cx="400" cy="600" r="4" fill="#555"/>
+                                    <circle cx="640" cy="550" r="4" fill="#555"/>
+                                </svg>
+                                <div class="vhms-hub-center wow fadeIn" data-wow-delay="0s" data-wow-duration="0.6s">
+                                    <span class="vhms-hub-title">Features</span>
+                                    <div class="vhms-hub-dots">
+                                        <span class="vhms-dot vhms-dot-blue"></span>
+                                        <span class="vhms-dot vhms-dot-blue"></span>
+                                        <span class="vhms-dot vhms-dot-teal"></span>
+                                        <span class="vhms-dot vhms-dot-teal"></span>
+                                        <span class="vhms-dot vhms-dot-dark"></span>
+                                        <span class="vhms-dot vhms-dot-dark"></span>
+                                        <span class="vhms-dot vhms-dot-blue"></span>
+                                        <span class="vhms-dot vhms-dot-blue"></span>
+                                    </div>
+                                </div>
+                                <div class="vhms-hub-node vhms-hub-node-01 wow fadeInUp" data-wow-delay="0.1s" data-wow-duration="0.6s">
+                                    <i class="fas fa-search vhms-hub-icon vhms-icon-01"></i>
+                                    <div class="vhms-hub-node-inner vhms-border-01">
+                                        <!-- <span class="vhms-hub-num">01</span> -->
+                                        <h4>Real Time Tracking</h4>
+                                        <p>GPS monitoring, live location, and route history. Monitor your fleet instantly from anywhere.</p>
+                                    </div>
+                                </div>
+                                <div class="vhms-hub-node vhms-hub-node-02 wow fadeInUp" data-wow-delay="0.2s" data-wow-duration="0.6s">
+                                    <i class="fas fa-lightbulb vhms-hub-icon vhms-icon-02"></i>
+                                    <div class="vhms-hub-node-inner vhms-border-02">
+                                        <!-- <span class="vhms-hub-num">02</span> -->
+                                        <h4>Predictive Analytics</h4>
+                                        <p>AI-driven maintenance alerts and vehicle health scoring. Prevent downtime before it happens.</p>
+                                    </div>
+                                </div>
+                                <div class="vhms-hub-node vhms-hub-node-03 wow fadeInUp" data-wow-delay="0.3s" data-wow-duration="0.6s">
+                                    <i class="fas fa-cog vhms-hub-icon vhms-icon-03"></i>
+                                    <div class="vhms-hub-node-inner vhms-border-03">
+                                        <!-- <span class="vhms-hub-num">03</span> -->
+                                        <h4>Fleet Management</h4>
+                                        <p>Vehicle assignment, scheduling, and compliance tracking. Streamline operations seamlessly.</p>
+                                    </div>
+                                </div>
+                                <div class="vhms-hub-node vhms-hub-node-04 wow fadeInUp" data-wow-delay="0.4s" data-wow-duration="0.6s">
+                                    <i class="fas fa-chart-bar vhms-hub-icon vhms-icon-04"></i>
+                                    <div class="vhms-hub-node-inner vhms-border-04">
+                                        <!-- <span class="vhms-hub-num">04</span> -->
+                                        <h4>Data & Reports</h4>
+                                        <p>Analytics dashboard with fuel efficiency, driver behavior, and custom reporting.</p>
+                                    </div>
+                                </div>
+                                <div class="vhms-hub-node vhms-hub-node-05 wow fadeIn" data-wow-delay="0.5s" data-wow-duration="0.6s">
+                                    <i class="fas fa-bullseye vhms-hub-icon vhms-icon-05"></i>
+                                    <div class="vhms-hub-node-inner vhms-border-05">
+                                        <!-- <span class="vhms-hub-num">05</span> -->
+                                        <h4>Safety & Compliance</h4>
+                                        <p>SOS alerts, speed limits, AIS-140 certification. Keep your fleet safe and compliant.</p>
+                                    </div>
+                                </div>
+                                <div class="vhms-hub-node vhms-hub-node-06 wow fadeIn" data-wow-delay="0.6s" data-wow-duration="0.6s">
+                                    <i class="fas fa-cloud vhms-hub-icon vhms-icon-06"></i>
+                                    <div class="vhms-hub-node-inner vhms-border-06">
+                                        <!-- <span class="vhms-hub-num">06</span> -->
+                                        <h4>Cloud & Mobile Access</h4>
+                                        <p>Manage fleets remotely from anywhere. Real-time access on web and mobile devices.</p>
+                                    </div>
+                                </div>
+                                <div class="vhms-hub-node vhms-hub-node-07 wow fadeInUp" data-wow-delay="0.7s" data-wow-duration="0.6s">
+                                    <i class="fas fa-tachometer-alt vhms-hub-icon vhms-icon-07"></i>
+                                    <div class="vhms-hub-node-inner vhms-border-07">
+                                        <!-- <span class="vhms-hub-num">07</span> -->
+                                        <h4>Fuel & Efficiency</h4>
+                                        <p>Monitor fuel consumption, idle time, and mileage. Optimize costs and reduce waste.</p>
+                                    </div>
+                                </div>
+                                <div class="vhms-hub-node vhms-hub-node-08 wow fadeInUp" data-wow-delay="0.8s" data-wow-duration="0.6s">
+                                    <i class="fas fa-tools vhms-hub-icon vhms-icon-08"></i>
+                                    <div class="vhms-hub-node-inner vhms-border-08">
+                                        <!-- <span class="vhms-hub-num">08</span> -->
+                                        <h4>Maintenance Alerts</h4>
+                                        <p>Proactive service reminders and parts tracking. Extend vehicle lifespan.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- VHMS Hub Infographic Section End -->
+
+                    </div>
+                    <!-- Service Entry End -->
+
+                        <!-- Our FAQs Section Start -->
+                        <div class="our-faq-section service-faqs-section pt-5">
+
+                            <!-- Section Title Start -->
+                            <div class="section-title">
+                                <h2 class="wow fadeInUp" data-wow-delay="0.2s">Frequently <span>asked questions</span></h2>
+                            </div>
+                            <!-- Section Title End -->
+
+                            <!-- FAQ Accordion Start -->
+                            <div class="faq-accordion" id="faqaccordion">
+                                <!-- FAQ Item Start -->
+                                <div class="accordion-item wow fadeInUp">
+                                    <h2 class="accordion-header" id="heading1">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                                            What is Vehicle Health Monitoring (VHMS)?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="heading1" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Vehicle Health Monitoring System (VHMS) is an IoT-based solution that tracks critical vehicle components 24/7 in real time. It monitors engine temperature, oil pressure, coolant levels, brake condition, tire pressure, and more. The system sends instant alerts to the fleet manager's dashboard when something unusual occurs, helping prevent breakdowns, prioritize repairs, and ensure every trip runs safely and smoothly.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- FAQ Item End -->
+
+                                <!-- FAQ Item Start -->
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.1s">
+                                    <h2 class="accordion-header" id="heading2">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                                            How does Predictive Maintenance work?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>NuevasTech's system uses smart analytics to predict upcoming failures based on data trends and sensor readings. Instead of scheduled checkups, VHMS analyzes long-term wear patterns, temperature variations, and engine vibrations to forecast issues before they happen. This proactive approach can reduce downtime, lower maintenance expenses by up to 30%, and extend the lifespan of vehicle parts.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- FAQ Item End -->
+
+                                <!-- FAQ Item Start -->
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.2s">
+                                    <h2 class="accordion-header" id="heading3">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                                            What vehicle parameters does the system monitor?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>VHMS monitors engine health (RPM, fuel combustion, vibrations, oil quality), brake and suspension (brake pressure, pad wear, hydraulic efficiency), battery and electrical systems (voltage, alternator output), fuel efficiency and emissions, tire pressure and load balance. The system provides complete visibility into your vehicle's critical components for comprehensive fleet management.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- FAQ Item End -->
+
+                                <!-- FAQ Item Start -->
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.3s">
+                                    <h2 class="accordion-header" id="heading4">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                                            How does driver behavior affect vehicle health?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Driver behavior has a direct impact on vehicle condition. The system connects driving patterns such as harsh acceleration, frequent braking, and long idling with overall vehicle health. It identifies stress points caused by poor driving habits and provides actionable insights for driver training. Better driving means fewer repairs, lower fuel costs (10–15% savings), and longer vehicle life.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- FAQ Item End -->
+
+                                <!-- FAQ Item Start -->
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.4s">
+                                    <h2 class="accordion-header" id="heading5">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                                            What industries benefit from Vehicle Health Monitoring & IoT?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="heading5" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Fleet owners, logistics providers, public transport operators, corporate vehicle managers, construction and mining companies, rental and leasing businesses, and emergency or ambulance services all benefit from VHMS. It supports real-time monitoring, route optimization, maintenance scheduling, passenger safety, compliance standards, and instant response capabilities.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- FAQ Item End -->
+
+                                <!-- FAQ Item Start -->
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.5s">
+                                    <h2 class="accordion-header" id="heading6">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6" aria-expanded="false" aria-controls="collapse6">
+                                            What cost savings can I expect with VHMS?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse6" class="accordion-collapse collapse" aria-labelledby="heading6" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>VHMS can deliver up to 30% savings on maintenance costs through predictive maintenance, 10–15% fuel savings, 20–25% extended component lifespan, 30–40% increased fleet uptime, 10–15% reduction in insurance costs, and 15–20% cut in unnecessary maintenance through condition-based servicing. These combined benefits significantly improve fleet reliability and reduce operational expenses.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- FAQ Item End -->
+
+                                <!-- FAQ Item Start -->
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.6s">
+                                    <h2 class="accordion-header" id="heading7">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7">
+                                            What features does NuevasTech's VHMS offer?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse7" class="accordion-collapse collapse" aria-labelledby="heading7" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Key features include real-time GPS tracking and route history, AI-driven predictive analytics and vehicle health scoring, fleet management and compliance tracking, data analytics and custom reporting, safety and compliance (SOS alerts, speed limits, AIS-140 certification), cloud and mobile access, fuel consumption and efficiency monitoring, and proactive maintenance alerts.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- FAQ Item End -->
+
+                                <!-- FAQ Item Start -->
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.7s">
+                                    <h2 class="accordion-header" id="heading8">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse8" aria-expanded="false" aria-controls="collapse8">
+                                            How does the system alert fleet managers about issues?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse8" class="accordion-collapse collapse" aria-labelledby="heading8" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>The moment something unusual occurs—such as low tire pressure, brake irregularities, engine anomalies, or electrical faults—the system sends instant alerts to the fleet manager's dashboard. These real-time notifications help maintenance teams prioritize repairs efficiently, avoid costly delays, and take action before small issues become safety risks. Alerts can also be accessed via web and mobile devices.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- FAQ Item End -->
+
+                                <!-- FAQ Item Start -->
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.8s">
+                                    <h2 class="accordion-header" id="heading9">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse9" aria-expanded="false" aria-controls="collapse9">
+                                            Does VHMS support AIS-140 compliance?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse9" class="accordion-collapse collapse" aria-labelledby="heading9" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Yes. NuevasTech's VHMS includes safety and compliance features such as SOS alerts, speed limit monitoring, and AIS-140 certification support. This helps public transport operators, fleet owners, and logistics providers meet government compliance standards while ensuring passenger safety and operational transparency.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- FAQ Item End -->
+
+                                <!-- FAQ Item Start -->
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.9s">
+                                    <h2 class="accordion-header" id="heading10">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse10" aria-expanded="false" aria-controls="collapse10">
+                                            Can I access the VHMS from mobile devices?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse10" class="accordion-collapse collapse" aria-labelledby="heading10" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Yes. VHMS offers cloud and mobile access, allowing you to manage fleets remotely from anywhere. Fleet managers get real-time access on both web and mobile devices, so they can monitor vehicle health, view analytics, receive alerts, and take action on the go—whether in the office or on the field.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- FAQ Item End -->
+                            </div>
+                            <!-- FAQ Accordion End -->
+
+                        </div>
+                        <!-- Our FAQs Section End -->
+
+                    </div>
+                    <!-- Service Single Content End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Service Single End -->
+
+
+        <!-- Footer Start -->
+        <footer class="main-footer bg-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-md-3">
+
+                        <!-- About Footer Start -->
+
+                        <div class="about-footer">
+
+                            <!-- Section Title Start -->
+                            <!-- <div class="section-title">
+                                <h2><span>Nuevastech</span></h2>
+                            </div> -->
+
+                            <!-- Section Title End -->
+
+                            <!-- Logo Start -->
+                            <a class="navbar-brand" href="./">
+                                <img class="footer-brand-logo" src="images/logo/nuevasVCOLORlogo.png" alt="Logo">
+                            </a>
+                            <!-- Logo End -->
+                        </div>
+                        <!-- <div class="testimonial-content mt-3">
+
+                            <p>"Stay ahead of the curve with our exclusive updates! Get the latest news, product releases, and industry insights delivered directly to your inbox. Sign up now to be in the loop!"</p>								
+
+                        </div> -->
+
+                        <div class="accordion-body text-white mt-3">
+                            <p>
+                                "Providing advanced GPS tracking solutions through smart hardware and real-time software integration.
+                                Stay connected for updates, product innovations, and smarter ways to track what matters."
+                            </p>
+                        </div>
+
+                        <!-- About Footer End -->
+
+                        <div class="mt-3 col-md-12 col-6 d-none d-md-block">
+                            <div class="header-btn d-inline-flex">
+                                <a href="contact.html" class="btn-default">get in touch</a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-6 col-md-6" style="font-size: 14px !important;">
+
+                        <div class="row px-md-5 px-2">
+                            <div class="col-md-6 col-5 ps-md-5 mb-4 mb-md-0">
+
+                                <!-- Footer Contact Information Start -->
+
+                                <div class="footer-contact-info mb-3"
+                                    style=" border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                    <h3 class="mb-1">Company</h3>
+                                </div>
+
+                                <!-- Footer Contact Information End -->
+
+                                <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                    <ul class="d-flex flex-column text-start">
+                                        <li style="width: 100%;"><a href="index.html">Home</a></li>
+                                        <li style="width: 100%;"><a href="about.html">About</a></li>
+                                        <li style="width: 100%;"><a href="contact.html">Contact</a></li>
+                                        <li style="width: 100%;"><a href="product.html">Products</a></li>
+                                        <li style="width: 100%;"><a href="index.html#industries">Industries</a></li>
+                                        <!-- <li style="width: 100%;"><a href="blog.html">Case Studies</a></li>
+                                        <li style="width: 100%;"><a href="contact.html">Careers</a></li>
+                                        <li style="width: 100%;"><a href="contact.html">Company Overview</a></li> -->
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                            <div class="col-md-6 col-7 pe-md-5">
+
+                                <!-- Footer Contact Information Start -->
+
+                                <div class="footer-contact-info mb-3"
+                                    style=" border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                    <h3 class="mb-1">Solutions</h3>
+                                </div>
+
+                                <!-- Footer Contact Information End -->
+
+                                <!-- Footer Menu Start -->
+
+                                <!-- Footer Menu Start -->
+
+                                <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                    <ul class="d-flex flex-column text-start">
+                                        <li style="width: 100%;"><a href="vehicle-health-monitoring-and-iot.html">Vehicle Tracking & IoT</a></li>
+                                        <li style="width: 100%;"><a href="system-integration.html">System Integration</a></li>
+                                        <li style="width: 100%;"><a href="web-app-solution.html">Web App Development</a></li>
+                                        <li style="width: 100%;"><a href="mobile-app-solution.html">Mobile App Development</a></li>
+                                        <li style="width: 100%;"><a href="consulting-solution.html">IT Consulting Solution</a></li>
+                                        <li style="width: 100%;"><a href="crm-solution.html">CRM Development</a></li>
+                                        <li style="width: 100%;"><a href="erp-solution.html">ERP Development</a></li>
+                                        <li style="width: 100%;"><a href="ai-dashcam.html">AI Dashcam</a></li>
+                                        <li style="width: 100%;"><a href="ai-mdvr.html">AI MDVR</a></li>
+                                        <li style="width: 100%;"><a href="360-vision.html">AI 360° Vision Systems</a></li>
+                                    </ul>
+                                </div>
+
+                                <!-- Footer Menu End -->
+
+                                <!-- Footer Menu End -->
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-3">
+
+                        <div class="row">
+
+                            <!-- Footer Contact Information Start -->
+                            <div class="footer-contact-info">
+                                <h3 class="mb-2">Contact Information</h3>
+
+                                <div class="contact-info-body mb-3" style="align-items: flex-start;">
+
+                                    <div class="icon-box me-2 mt-1" style="width: 30px; height: 30px; border: none;">
+                                        <img style="width: 18px; height: 18px;" src="images/icon-location.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <!-- <h1 class="p-2" style="color: rgb(255, 255, 255); font-size: 0.8rem; 
+                                                     line-height: 15px; background-color: rgba(255, 255, 255, 0.083); border-radius: 5px;">
+                                            <span style="background-clip: text; -webkit-text-fill-color: transparent;
+                                            background-image: linear-gradient(267.43deg, var(--accent-color) 4.95%, var(--dark-color) 97.92%);  font-size: 13px; text-decoration: underline;"> Head Office </span> <br>
+                                            1116 Gera Imperium Rise, <br>
+                                            Opp to Wipro Circle, Hinjewadi Phase 2, <br>
+                                            Pune - 411057
+                                        </h1> -->
+                                        <a href="https://www.google.com/maps/place/Nuevas+Technologies+Pvt.+Ltd/data=!4m7!3m6!1s0x3bc2b8c9a4894ecb:0xa12daa5b17e07105!8m2!3d18.59643!4d73.7187876!16s%2Fg%2F11h0d0zbc!19sChIJy06JpMm4wjsRBXHgF1uqLaE" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">
+                                        <h1 class="mt-0 p-0" 
+                                            style="color: white; font-size: 0.8rem; text-decoration: none;">
+                                           <span style="background-clip: text; -webkit-text-fill-color: transparent;
+                                            background-image: linear-gradient(267.43deg, var(--accent-color) 4.95%, var(--dark-color) 97.92%);  font-size: 13px; text-decoration: underline;">
+                                            Corporate Office
+                                            </span> <br>
+                                            <span style="font-size: 14px; font-weight: 350;">1116 Gera Imperium Rise, <br>
+                                            Opp to Wipro Circle, Hinjewadi Phase 2, <br>
+                                            Pune - 411057</span>
+                                        </h1>
+                                        </a>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- Footer Contact Information End -->
+
+                            <div class="row mb-4">
+                                <!-- Footer Contact Information Start -->
+
+                                <div class="footer-contact-info">
+
+                                    <!-- <h3 class="mb-1">Contact</h3> -->
+                                    <div class="contact-info-body mb-3">
+                                        <div class="icon-box me-2" style="width: 30px; height: 30px; border: none;">
+                                            <img style="width: 18px; height: 18px;" src="images/icon-mail.svg" alt="">
+                                        </div>
+                                        <!-- <div class="contact-info-title">
+                                            <h3>info@nuevastech.com</h3>
+                                        </div> -->
+                                        <a href="mailto:info@nuevastech.com" style="color: white; font-size: 14px; text-decoration: none;">info@nuevastech.com</a>
+                                    </div>
+
+
+
+                                    <div class="contact-info-body">
+
+                                        <div class="icon-box me-2" style="width: 30px; height: 30px; border: none;">
+                                            <img style="width: 18px; height: 18px;" src="images/icon-phone.svg" alt="">
+                                        </div>
+
+                                        <!-- <div class="contact-info-title">
+                                            <h3>info@nuevastech.com</h3>
+                                        </div> -->
+                                        <a href="tel:+919665555777" style="color: white; font-size: 14px; text-decoration: none;">966 5555 777</a>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- Footer Contact Information End -->
+
+                            </div>
+
+
+
+                            <div class="row">
+                                <!-- Footer Contact Information Start -->
+                                <div class="footer-contact-info">
+                                    <h3 class="mb-0">Follow Us</h3>
+                                </div>
+                                <!-- Footer Contact Information End -->
+
+                            </div>
+
+                            <!-- Footer Contact Information End -->
+
+
+
+                            <!-- Footer Social Link Start -->
+
+                            <div class="row">
+                                <div class="col-md-12 col-6 pe-0">
+                                    <div class="footer-social-links m-0">
+                                        <ul>
+                                            <li><a style="width: 25px; height: 25px; border: none;" href="https://in.pinterest.com/nuevastech/" target="_blank" rel="noopener noreferrer"><i
+                                                        style="color: var(--accent-color);"
+                                                        class="fa-brands fa-pinterest-p"></i></a></li>
+
+                                            <li><a style="width: 25px; height: 25px; border: none;" href="https://x.com/Nuevas_tech" target="_blank" rel="noopener noreferrer"><i
+                                                        style="color: var(--accent-color);"
+                                                        class="fa-brands fa-x-twitter"></i></a></li>
+
+                                            <li><a style="width: 25px; height: 25px; border: none;" href="https://in.linkedin.com/company/nuevas-technologies-pvt-ltd" target="_blank" rel="noopener noreferrer"><i
+                                                        style="color: var(--accent-color);"
+                                                        class="fa-brands fa-linkedin-in"></i></a></li>
+
+                                            <li><a style="width: 25px; height: 25px; border: none;" href="https://www.instagram.com/accounts/login/?next=%2Fnuevastechnologies123%2F&source=omni_redirect" target="_blank" rel="noopener noreferrer"><i
+                                                        style="color: var(--accent-color);"
+                                                        class="fa-brands fa-instagram"></i></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!-- Footer Social Link End -->
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="row footer-copyright m-0 mt-4 p-0 pt-3">
+                    <div class="footer-menu col-md-9 col-12">
+                        <ul class="footer-policy-links">
+                            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                            <li><a href="terms-condition.html">Terms and Conditions</a></li>
+                            <li><a href="cancellation-policy.html">Cancellation & Refund Policy</a></li>
+                            <li><a href="shippingdeliverypolicy.html">Shipping & Delivery Policy</a></li>
+                        </ul>
+
+                    </div>
+
+                    <div class=" col-md-3 col-12">
+                        <p class="text-white" >© 2026 Nuevastech. All rights reserved.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </footer>
+        <!-- Footer End -->
+
+    <!-- Jquery Library File -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap js file -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- Validator js file -->
+    <script src="js/validator.min.js"></script>
+    <!-- SlickNav js file -->
+    <script src="js/jquery.slicknav.js"></script>
+    <!-- Swiper js file -->
+    <script src="js/swiper-bundle.min.js"></script>
+    <!-- Counter js file -->
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <!-- Magnific js file -->
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <!-- SmoothScroll -->
+    <script src="js/SmoothScroll.js"></script>
+    <!-- Parallax js -->
+    <script src="js/parallaxie.js"></script>
+    <!-- MagicCursor js file -->
+    <script src="js/gsap.min.js"></script>
+    <script src="js/magiccursor.js"></script>
+    <!-- Text Effect js file -->
+    <script src="js/SplitText.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <!-- YTPlayer js File -->
+    <script src="js/jquery.mb.YTPlayer.min.js"></script>
+    <!-- Wow js file -->
+    <script src="js/wow.js"></script>
+    <!-- Main Custom js file -->
+    <script src="js/function.js"></script>
+</body>
+</html>

@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zxx">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <meta name="description" content="4G/5G Connected MDVR with GPS Tracking - Intelligent 4CH HD Vehicle Video Recording System" />
+    <meta name="keywords" content="" />
+    <meta name="author" content="Awaiken" />
+    <title>GPS Tracking Devices & Fleet Management Products | Nuevas Technologies</title>
+    <link rel="shortcut icon" type="image/x-icon" href="images/favicon/nuevasFavicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap" rel="stylesheet" />
+    <link href="css/bootstrap.min.css" rel="stylesheet" media="screen" />
+    <link href="css/slicknav.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+    <link href="css/all.css" rel="stylesheet" media="screen" />
+    <link href="css/animate.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/magnific-popup.css" />
+    <link rel="stylesheet" href="css/mousecursor.css" />
+    <link href="css/custom.css" rel="stylesheet" media="screen" />
+
+    <style>
+      .page-header {
+        background-image: url("assets/SolutionImagesNew/productpage.avif");
+      }
+
+      :root {
+        --g: #2ecc71;
+        --g-dark: #27ae60;
+        --g-pale: #f0faf4;
+        --navy: #0d1f1a;
+        --navy2: #1a2e25;
+        --text: #1c2b22;
+        --soft: #4a6057;
+        --muted: #869c91;
+        --border: #dde8e3;
+        --bg: #f0f2ee;
+        --white: #ffffff;
+        --r: 12px;
+        --r-lg: 20px;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+      body {
+        font-family: "Fustat", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        overflow-x: hidden;
+      }
+
+      .pp-tag {
+        display: inline-flex; align-items: center; gap: 7px;
+        font-size: 11px; font-weight: 700; letter-spacing: 2.5px;
+        text-transform: uppercase; color: var(--g-dark); margin-bottom: 16px;
+      }
+      .pp-tag::before { content: "//"; color: var(--g); font-weight: 900; }
+
+      .pp-h2 {
+        font-size: clamp(28px, 4vw, 44px); font-weight: 700;
+        color: var(--text); line-height: 1.15; margin-bottom: 20px;
+      }
+      .pp-h2 em { font-style: normal; color: var(--g); }
+
+      .pp-body { font-size: 15px; color: var(--soft); line-height: 1.8; max-width: 600px; }
+
+      .pp-section { padding: 80px 6%; }
+      .pp-section.white-bg { background: var(--white); }
+
+      /* HERO */
+      .pp-hero {
+        padding: 72px 6% 80px; background: var(--white);
+        display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;
+      }
+      .pp-hero-left .model-pill {
+        display: inline-block; background: var(--navy); color: var(--white);
+        font-size: 10px; font-weight: 700; letter-spacing: 2px;
+        text-transform: uppercase; padding: 5px 14px; border-radius: 30px; margin-bottom: 20px;
+      }
+      .pp-hero-left h1 {
+        font-size: clamp(34px, 5vw, 54px); font-weight: 800;
+        color: var(--text); line-height: 1.1; margin-bottom: 18px;
+      }
+      .pp-hero-left h1 em { font-style: normal; color: var(--g); }
+      .pp-hero-left p { font-size: 15.5px; color: var(--soft); line-height: 1.75; margin-bottom: 28px; }
+      .pp-hero-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+      .pp-badge {
+        display: inline-flex; align-items: center; gap: 5px;
+        background: var(--g-pale); border: 1px solid rgba(46, 204, 113, 0.25);
+        color: #1a5e35; font-size: 12px; font-weight: 600;
+        padding: 5px 13px; border-radius: 30px;
+      }
+      .pp-badge::before { content: "✓"; color: var(--g); font-size: 11px; }
+      .pp-hero-right { position: relative; }
+      .pp-img-main {
+        width: 100%; border-radius: var(--r-lg); overflow: hidden;
+        background: linear-gradient(135deg, #e8f5ee, #d0ead8);
+        aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center;
+        box-shadow: 0 20px 60px rgba(13, 31, 26, 0.12);
+      }
+      .pp-img-main img { width: 100%; height: 100%; object-fit: contain; padding: 28px; }
+
+      /* SPECS STRIP */
+      .pp-specs-strip {
+        background: linear-gradient(135deg, #1f7e7e, #0a272b);
+        margin-inline: 40px; border-radius: 24px; overflow: hidden;
+        padding: 24px 4%; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
+      }
+      .pp-strip-item {
+        padding: 18px 20px; display: flex; flex-direction: column;
+        align-items: flex-start; gap: 4px;
+        border-right: 1px solid rgba(255, 255, 255, 0.06);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        transition: background 0.2s; min-height: 140px;
+      }
+      .pp-strip-item:hover { background: rgba(46, 204, 113, 0.05); }
+      .pp-strip-item:nth-child(4n) { border-right: none; }
+      .pp-strip-item:nth-last-child(-n+4) { border-bottom: none; }
+      .pp-strip-item .si-icon {
+        width: 38px; height: 38px; border-radius: 8px;
+        background: rgb(20 22 23 / 93%);
+        display: flex; align-items: center; justify-content: center;
+        font-size: 20px; margin-bottom: 4px;
+      }
+      .pp-strip-item .si-lbl {
+        font-size: 9px; font-weight: 700; letter-spacing: 1.3px;
+        text-transform: uppercase; color: rgba(255, 255, 255, 0.45); margin-bottom: 2px;
+      }
+      .pp-strip-item .si-val { font-size: 15px; font-weight: 700; color: var(--white); line-height: 1.3; }
+
+      /* TWO COL */
+      .pp-two-col {
+        padding: 80px 6%; display: grid;
+        grid-template-columns: 1fr 1fr; gap: 72px; align-items: center;
+      }
+
+      /* CHECKLIST */
+      .pp-checklist { list-style: none; margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+      .pp-checklist li {
+        display: flex; align-items: flex-start; gap: 12px;
+        font-size: 14.5px; color: var(--soft); line-height: 1.55;
+      }
+      .pp-checklist li::before {
+        content: "✓"; width: 22px; height: 22px; border-radius: 6px;
+        background: var(--g-pale); border: 1px solid rgba(46, 204, 113, 0.3);
+        color: var(--g-dark); font-size: 11px; font-weight: 800;
+        display: flex; align-items: center; justify-content: center;
+        flex-shrink: 0; margin-top: 1px;
+      }
+
+      /* FEAT GRID */
+      .pp-feat-grid {
+        display: grid; grid-template-columns: repeat(4, 1fr);
+        gap: 16px; margin-top: 24px;
+      }
+      .pp-feat-card {
+        background: var(--white); border: 1px solid var(--border);
+        border-radius: var(--r); padding: 22px 20px; transition: all 0.2s;
+      }
+      .pp-feat-card:hover {
+        border-color: var(--g); transform: translateY(-3px);
+        box-shadow: 0 8px 28px rgba(46, 204, 113, 0.09);
+      }
+      .pp-feat-card .fc-icon { font-size: 26px; margin-bottom: 12px; }
+      .pp-feat-card .fc-name { font-size: 14.5px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+      .pp-feat-card .fc-desc { font-size: 13px; color: var(--soft); line-height: 1.6; }
+
+      /* ALERT GRID */
+      .pp-alert-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 24px; }
+      .pp-alert-card {
+        background: var(--white); border: 1px solid var(--border);
+        border-radius: var(--r); padding: 16px 18px;
+        display: flex; align-items: flex-start; gap: 12px; transition: all 0.2s;
+      }
+      .pp-alert-card:hover { border-color: var(--g); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(46,204,113,.1); }
+      .pp-alert-card .ac-icon { width: 36px; height: 36px; border-radius: 8px; background: var(--g-pale); display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+      .pp-alert-card .ac-name { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+      .pp-alert-card .ac-cat { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--g-dark); }
+
+      /* HW GRID */
+      .pp-hw-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 24px; }
+      .pp-hw-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--r); padding: 20px 14px; text-align: center; transition: all .2s; }
+      .pp-hw-card:hover { border-color: var(--g); transform: translateY(-3px); box-shadow: 0 8px 24px rgba(46,204,113,.1); }
+      .pp-hw-card .hwc-icon { font-size: 26px; margin-bottom: 10px; }
+      .pp-hw-card .hwc-name { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+      .pp-hw-card .hwc-loc { font-size: 11px; color: var(--muted); }
+
+      /* TABLE */
+      .pp-table-wrap {
+        border-radius: var(--r-lg); overflow: hidden;
+        box-shadow: 0 4px 24px rgba(13, 31, 26, 0.07);
+        border: 1px solid var(--border); margin-top: 24px;
+      }
+      .pp-table { width: 100%; border-collapse: collapse; }
+      .pp-table tr { border-bottom: 1px solid var(--border); }
+      .pp-table tr:last-child { border-bottom: none; }
+      .pp-table tr:hover td { background: var(--g-pale) !important; }
+      .pp-table td { padding: 13px 20px; font-size: 14px; vertical-align: top; }
+      .pp-table td:first-child {
+        font-weight: 700; color: var(--soft); width: 40%;
+        background: #fafcfa; border-right: 1px solid var(--border);
+      }
+      .pp-table td:last-child { color: var(--text); font-weight: 500; }
+
+      /* IFACE CHIPS */
+      .pp-iface-grid { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+      .pp-iface-chip { display: flex; align-items: center; gap: 8px; background: var(--white); border: 1px solid var(--border); border-radius: 30px; padding: 8px 16px; font-size: 13px; font-weight: 600; color: var(--text); transition: all .2s; }
+      .pp-iface-chip:hover { border-color: var(--g); background: var(--g-pale); }
+      .pp-iface-chip .ic-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--g); flex-shrink: 0; }
+
+      /* NOTE */
+      .pp-note { margin-top: 16px; background: linear-gradient(135deg, #f3fff7, #ebfff4); border: 1px solid rgba(46,204,113,.18); border-left: 5px solid #2ecc71; border-radius: 16px; padding: 14px 18px; font-size: 14px; line-height: 1.7; color: #234; }
+      .pp-note strong { color: #11a75c; }
+
+      /* APP TAGS */
+      .pp-app-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+      .pp-app-tag { background: var(--navy); color: var(--white); font-size: 12px; font-weight: 600; padding: 6px 16px; border-radius: 30px; letter-spacing: .5px; }
+
+      /* PLATFORM CARDS */
+      .platform-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 24px; }
+      .platform-card {
+        background: linear-gradient(135deg, #032c2c, #0a3f46);
+        border-radius: var(--r-lg); padding: 36px 28px;
+        text-align: center; color: white; transition: transform 0.2s;
+      }
+      .platform-card:hover { transform: translateY(-4px); }
+      .platform-card .pc-icon { font-size: 40px; margin-bottom: 16px; }
+      .platform-card h4 { font-size: 18px; font-weight: 700; color: white; margin-bottom: 6px; }
+      .platform-card p { font-size: 13px; color: rgba(255, 255, 255, 0.65); }
+
+      /* CTA */
+      .pp-cta {
+        background: var(--navy); border-radius: var(--r-lg);
+        margin: 0 6% 80px; padding: 52px 48px;
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 28px; flex-wrap: wrap; position: relative; overflow: hidden;
+      }
+      .pp-cta::before {
+        content: ""; position: absolute; right: -60px; top: -60px;
+        width: 280px; height: 280px; border-radius: 50%;
+        background: radial-gradient(circle, rgba(46, 204, 113, 0.12) 0%, transparent 70%);
+        pointer-events: none;
+      }
+      .pp-cta .cta-text h3 { font-size: 26px; font-weight: 800; color: white; margin-bottom: 6px; }
+      .pp-cta .cta-text p { font-size: 14px; color: rgba(255, 255, 255, 0.6); }
+      .pp-cta-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+
+      .btn-g {
+        background: var(--g); color: white; padding: 13px 30px;
+        border-radius: 30px; font-size: 14px; font-weight: 700;
+        text-decoration: none; display: inline-flex; align-items: center; gap: 8px;
+        transition: background 0.2s, transform 0.2s; white-space: nowrap;
+      }
+      .btn-g:hover { background: var(--g-dark); transform: translateY(-1px); }
+
+      /* RESPONSIVE */
+      @media (max-width: 860px) {
+        .pp-hero, .pp-two-col { grid-template-columns: 1fr; gap: 40px; }
+        .pp-specs-strip { grid-template-columns: 1fr 1fr; margin-inline: 16px; }
+        .platform-grid { grid-template-columns: 1fr; }
+        .pp-feat-grid { grid-template-columns: 1fr 1fr; }
+        .pp-alert-grid { grid-template-columns: 1fr 1fr; }
+        .pp-hw-grid { grid-template-columns: 1fr 1fr; }
+      }
+      @media (max-width: 640px) {
+        .pp-section { padding: 56px 5%; }
+        .pp-feat-grid { grid-template-columns: 1fr; }
+        .pp-alert-grid { grid-template-columns: 1fr; }
+        .pp-specs-strip { grid-template-columns: 1fr 1fr; }
+        .pp-cta { padding: 36px 28px; margin: 0 5% 60px; }
+      }
+    </style>
+  </head>
+  <body class="active-sticky-header">
+
+    <!-- Header Start -->
+    <header class="main-header header-scroll-effect">
+      <div class="header-sticky">
+        <nav class="navbar navbar-expand-lg">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="./" style="width: 25%">
+              <img src="images/logo/nuevasVCOLORlogo.png" alt="Logo" style="width: 45%" />
+            </a>
+            <div class="collapse navbar-collapse main-menu">
+              <div class="nav-menu-wrapper">
+                <ul class="navbar-nav mr-auto" id="menu">
+                  <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                  <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                  <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                  <li class="nav-item submenu">
+                    <a class="nav-link active" href="product.html">Products</a>
+                    <ul>
+                      <li class="nav-item"><a class="nav-link" href="product.html#bike-tracker">Bike Tracker</a></li>
+                      <li class="nav-item"><a class="nav-link" href="product.html#pet-tracker">Pet Tracker</a></li>
+                      <li class="nav-item"><a class="nav-link" href="product.html#car-tracker">Car Tracker</a></li>
+                      <li class="nav-item"><a class="nav-link" href="product.html#kids-tracker">Kids Tracker</a></li>
+                      <li class="nav-item"><a class="nav-link" href="product.html#assets-tracker">Assets Tracker</a></li>
+                      <li class="nav-item"><a class="nav-link" href="product.html#container-tracker">Container Tracker</a></li>
+                      <li class="nav-item"><a class="nav-link" href="product.html#rfid-system">RFID System</a></li>
+                      <li class="nav-item"><a class="nav-link" href="product.html#ai-dashcam">AI Dashcam</a></li>
+                      <li class="nav-item"><a class="nav-link" href="product.html#ai-mdvr">AI MDVR</a></li>
+                      <li class="nav-item"><a class="nav-link" href="product.html#vision-360-system">360° Vision System</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item submenu">
+                    <a class="nav-link" href="#">Solutions</a>
+                    <ul>
+                      <li class="nav-item"><a class="nav-link" href="vehicle-health-monitoring-and-iot.html">Vehicle Health Monitoring &amp; IoT</a></li>
+                      <li class="nav-item"><a class="nav-link" href="system-integration.html">System Integration</a></li>
+                      <li class="nav-item"><a class="nav-link" href="web-app-solution.html">Web App Development</a></li>
+                      <li class="nav-item"><a class="nav-link" href="mobile-app-solution.html">Mobile App Development</a></li>
+                      <li class="nav-item"><a class="nav-link" href="consulting-solution.html">IT Consulting Solutions</a></li>
+                      <li class="nav-item"><a class="nav-link" href="crm-solution.html">CRM Development</a></li>
+                      <li class="nav-item"><a class="nav-link" href="erp-solution.html">ERP Development</a></li>
+                      <li class="nav-item"><a class="nav-link" href="ai-dashcam.html">AI Dashcam</a></li>
+                      <li class="nav-item"><a class="nav-link" href="ai-mdvr.html">AI MDVR</a></li>
+                      <li class="nav-item"><a class="nav-link" href="360-vision.html">AI 360° Vision Systems</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+              <div class="header-btn d-inline-flex">
+                <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn" style="padding: 10px 54px 10px 20px !important">Login</a>
+              </div>
+            </div>
+            <div class="header-mobile-actions d-flex align-items-center">
+              <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn mobile-login-btn">Login</a>
+              <div class="navbar-toggle"></div>
+            </div>
+          </div>
+        </nav>
+        <div class="responsive-menu"></div>
+      </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Page Header Start -->
+    <div class="page-header bg-section parallaxie">
+      <div class="page-header-box">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="page-header-content">
+                <h1 class="wow fadeInUp"><span>4G/5G Connected MDVR <br> with GPS Tracking</span></h1>
+                <nav class="wow fadeInUp" data-wow-delay="0.25s">
+                  <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="./">home</a></li>
+                    <li class="breadcrumb-item"><a href="product.html">products</a></li>
+                  </ol>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Page Header End -->
+
+    <!-- HERO -->
+    <section class="pp-hero">
+      <div class="pp-hero-left">
+        <div class="model-pill">Models: DV455 · HD263D · FHD811 · FHD813 · FHD769 · FHD636</div>
+        <h1>4G/5G Connected<br /><em>MDVR with GPS Tracking</em></h1>
+        <p>
+          Intelligent 4-Channel HD Vehicle Video Recording System integrates ADAS, DMS, and BSD algorithms in a single unit — delivering forward collision warning, lane departure alerts, driver behaviour monitoring, and blind spot detection. Supports 3G/4G/WiFi/GPS with real-time remote monitoring on iOS, Android, and Windows — the complete fleet intelligence platform.
+        </p>
+        <div class="pp-hero-badges">
+          <span class="pp-badge">ADAS + DMS + BSD</span>
+          <span class="pp-badge">4CH 1080P Recording</span>
+          <span class="pp-badge">4G/WiFi/GPS</span>
+          <span class="pp-badge">H.264/H.265</span>
+          <span class="pp-badge">256GB SD Storage</span>
+          <span class="pp-badge">15s Pre-Recording</span>
+          <span class="pp-badge">DVIR Compliance</span>
+          <span class="pp-badge">JT808 / CMSV6</span>
+          <span class="pp-badge">Linux OS</span>
+          <span class="pp-badge">Remote Monitoring</span>
+        </div>
+      </div>
+      <div class="pp-hero-right">
+        <div class="pp-img-main">
+          <img src="assets/product/4G-5GConnectedMDVRwithGPSTracking.jpg" alt="Intelligent 4CH HD AI MDVR"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+          <div style="display:none; flex-direction:column; align-items:center; justify-content:center; gap:12px; width:100%; height:100%; min-height:280px;">
+            <div style="font-size:48px; opacity:0.3;">📹</div>
+            <div style="font-size:13px; font-weight:600; color:var(--muted);">AI MDVR System</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEY SPECS STRIP -->
+    <div class="pp-specs-strip">
+      <div class="pp-strip-item">
+        <div class="si-icon">📹</div>
+        <div class="si-lbl">Video Input</div>
+        <div class="si-val">4CH 1080P Analog HD</div>
+      </div>
+      <div class="pp-strip-item">
+        <div class="si-icon">💾</div>
+        <div class="si-lbl">Storage</div>
+        <div class="si-val">4× SD Card · Max 256GB</div>
+      </div>
+      <div class="pp-strip-item">
+        <div class="si-icon">📡</div>
+        <div class="si-lbl">Wireless</div>
+        <div class="si-val">2G/3G/4G + WiFi + GPS</div>
+      </div>
+      <div class="pp-strip-item">
+        <div class="si-icon">⚡</div>
+        <div class="si-lbl">Power Input</div>
+        <div class="si-val">DC 10 – 32V · &lt;60W</div>
+      </div>
+      <div class="pp-strip-item">
+        <div class="si-icon">🎞️</div>
+        <div class="si-lbl">Compression</div>
+        <div class="si-val">H.264 / H.265</div>
+      </div>
+      <div class="pp-strip-item">
+        <div class="si-icon">🚨</div>
+        <div class="si-lbl">Alarm Input/Output</div>
+        <div class="si-val">6CH In · 2CH Out</div>
+      </div>
+      <div class="pp-strip-item">
+        <div class="si-icon">🌡️</div>
+        <div class="si-lbl">Operating Temp.</div>
+        <div class="si-val">−20°C to +70°C</div>
+      </div>
+      <div class="pp-strip-item">
+        <div class="si-icon">🖥️</div>
+        <div class="si-lbl">OS · Resolution</div>
+        <div class="si-val">Linux · 4×1080P</div>
+      </div>
+    </div>
+
+    <!-- ADAS + DMS + BSD DETECTION -->
+    <section class="pp-section white-bg">
+      <div class="pp-tag">AI Detection Systems</div>
+      <h2 class="pp-h2">ADAS | DMS | BSD - <br /><em>Three Layers of Protection</em></h2>
+      <p class="pp-body" style="max-width:100%;">
+        The AI MDVR integrates three independent deep learning algorithms in one device — covering road hazards ahead, driver behaviour in cab, and blind spots around the vehicle simultaneously.
+      </p>
+      <div class="pp-alert-grid">
+        <div class="pp-alert-card"><div class="ac-icon">⚠️</div><div><div class="ac-cat">ADAS</div><div class="ac-name">Forward Collision Warning (FCW)</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">🛣️</div><div><div class="ac-cat">ADAS</div><div class="ac-name">Lane Departure Warning (LDW)</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">🚶</div><div><div class="ac-cat">ADAS</div><div class="ac-name">Pedestrian Detection (PD)</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">🚦</div><div><div class="ac-cat">ADAS</div><div class="ac-name">Preceding Car Start Reminder</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">🚥</div><div><div class="ac-cat">ADAS</div><div class="ac-name">Speed Sign Recognition (SSR)</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">🚨</div><div><div class="ac-cat">ADAS</div><div class="ac-name">Over-Speed Alarm</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">😴</div><div><div class="ac-cat">DMS</div><div class="ac-name">Fatigue / Drowsiness Detection</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">👀</div><div><div class="ac-cat">DMS</div><div class="ac-name">Distraction Detection</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">📵</div><div><div class="ac-cat">DMS</div><div class="ac-name">Phone Call Detection</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">🥱</div><div><div class="ac-cat">DMS</div><div class="ac-name">Yawning Detection</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">🪑</div><div><div class="ac-cat">DMS</div><div class="ac-name">Seat Belt Not Worn</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">🚬</div><div><div class="ac-cat">DMS</div><div class="ac-name">Smoking Detection</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">😷</div><div><div class="ac-cat">DMS</div><div class="ac-name">No Mask Detection</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">🚫</div><div><div class="ac-cat">DMS</div><div class="ac-name">No Driver Detection</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">🔍</div><div><div class="ac-cat">BSD</div><div class="ac-name">Front Blind Spot Detection</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">↔️</div><div><div class="ac-cat">BSD</div><div class="ac-name">Side Blind Spot Detection</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">🔁</div><div><div class="ac-cat">BSD</div><div class="ac-name">Rear Blind Spot Detection</div></div></div>
+        <div class="pp-alert-card"><div class="ac-icon">🧍</div><div><div class="ac-cat">BSD</div><div class="ac-name">Real-Time Pedestrian Detection</div></div></div>
+      </div>
+      <div class="pp-note">
+        <strong>All-in-one advantage:</strong> ADAS, DMS, and BSD algorithms run simultaneously on a single multi-core processor with neural network inference engine — no separate hardware installations required, saving time and cost.
+      </div>
+    </section>
+
+    <!-- KEY FEATURES -->
+    <section class="pp-section" style="background: var(--bg)">
+      <div class="pp-tag">Key Features</div>
+      <h2 class="pp-h2">Intelligent Fleet Management<br /><em>in One Device</em></h2>
+      <p class="pp-body" style="max-width:100%;">
+        Every feature of the AI MDVR is designed to give fleet operators complete visibility, evidence-ready recordings, and remote control — all from a single integrated unit.
+      </p>
+      <div class="pp-feat-grid">
+        <div class="pp-feat-card">
+          <div class="fc-icon">🧠</div>
+          <div class="fc-name">Multi-Algorithm AI Engine</div>
+          <div class="fc-desc">Multi-core processor with neural network inference engine runs ADAS, DMS, and BSD simultaneously — recognition, warning, recording, and remote reporting in one unit.</div>
+        </div>
+        <div class="pp-feat-card">
+          <div class="fc-icon">⏮️</div>
+          <div class="fc-name">15-Second Pre-Recording</div>
+          <div class="fc-desc">Captures 15 seconds of footage before any trigger event — motion, G-sensor, over-speed, alarm input, panic button, or DMS/ADAS/BSD warning — preserving pre-incident evidence.</div>
+        </div>
+        <div class="pp-feat-card">
+          <div class="fc-icon">🗺️</div>
+          <div class="fc-name">GPS Track Playback</div>
+          <div class="fc-desc">Current location and full historical driving trajectory viewable on OS Map, Google Maps, or Baidu Maps via PC CMS Client or mobile app — with adaptive sparse algorithm for efficient storage.</div>
+        </div>
+        <div class="pp-feat-card">
+          <div class="fc-icon">📱</div>
+          <div class="fc-name">Remote Multi-Platform Monitoring</div>
+          <div class="fc-desc">Real-time monitoring, live video streaming, historical playback, and file download via Windows Client, iOS APP, and WebClient supporting Windows, Android, Mac, and iOS.</div>
+        </div>
+        <div class="pp-feat-card">
+          <div class="fc-icon">📋</div>
+          <div class="fc-name">DVIR Compliance</div>
+          <div class="fc-desc">Drivers conduct daily vehicle inspections through the system. Reports are automatically generated and logged — ensuring fleet safety compliance and audit-ready documentation.</div>
+        </div>
+        <div class="pp-feat-card">
+          <div class="fc-icon">🔌</div>
+          <div class="fc-name">API Integration Support</div>
+          <div class="fc-desc">MDVR links to customer servers via API — enabling seamless docking with existing fleet management, ERP, or dispatch systems. Compatible with CMSV6, WIALON, and JT808 protocol.</div>
+        </div>
+        <div class="pp-feat-card">
+          <div class="fc-icon">📶</div>
+          <div class="fc-name">WiFi AP &amp; Station Mode</div>
+          <div class="fc-desc">WiFi AP mode lets mobile phones connect directly to the device for live preview and WebUI configuration without a network — ideal for field setup and maintenance.</div>
+        </div>
+        <div class="pp-feat-card">
+          <div class="fc-icon">☁️</div>
+          <div class="fc-name">Auto Data Upload</div>
+          <div class="fc-desc">Automatically uploads alarm recordings, alarm information, log data, GPS trajectory, real-time videos, and images to the platform for centralised intelligent analysis and management.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPLOYMENT OPTIONS -->
+    <section class="pp-section white-bg">
+      <div class="pp-tag">Deployment Options</div>
+      <h2 class="pp-h2">Three System Configurations<br /><em>for Every Fleet Need</em></h2>
+      <p class="pp-body" style="max-width:100%; margin-bottom: 8px;">
+        Choose the combination that matches your fleet's safety requirements — from full ADAS+DMS integration to BSD blind spot monitoring or a complete 360° around-view system.
+      </p>
+      <div class="platform-grid">
+        <div class="platform-card">
+          <div class="pc-icon">🧠</div>
+          <h4>Option 1: ADAS + DMS</h4>
+          <p>Full driver and road monitoring — forward collision, lane departure, pedestrian detection, speed sign recognition combined with fatigue, distraction, phone, and seat belt detection.</p>
+        </div>
+        <div class="platform-card">
+          <div class="pc-icon">🔍</div>
+          <h4>Option 2: BSD Blind Spot</h4>
+          <p>Real-time pedestrian and obstacle detection at front, side, and rear of vehicle — essential for trucks, buses, and construction vehicles operating in tight or high-traffic environments.</p>
+        </div>
+        <div class="platform-card">
+          <div class="pc-icon">🌐</div>
+          <h4>Option 3: 360° Around View</h4>
+          <p>Full surround view system combining multiple cameras for complete 360-degree situational awareness — eliminating all blind zones around large vehicles during manoeuvring.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS + RECORDING TRIGGERS -->
+    <section class="pp-two-col pp-section" style="background: var(--bg); align-items: flex-start;">
+      <div>
+        <div class="pp-tag">Recording Triggers</div>
+        <h2 class="pp-h2">Multiple Trigger Modes<br /><em>Nothing Gets Missed</em></h2>
+        <p class="pp-body">Six independent trigger modes ensure every incident is captured — before, during, and after the event.</p>
+        <ul class="pp-checklist">
+          <li>Motion detection trigger — adjustable high/low sensitivity</li>
+          <li>G-sensor trigger — captures sudden impacts and collisions</li>
+          <li>Over-speeding trigger — activates when speed limit is exceeded</li>
+          <li>6-channel customised alarm input trigger</li>
+          <li>Panic button trigger — driver-activated emergency recording</li>
+          <li>DMS/ADAS/BSD warning trigger — AI event auto-recording</li>
+          <li>15-second pre-recording captures scene before the event</li>
+          <li>Continuous recording — 1080P/720P/D1 quality selectable</li>
+        </ul>
+      </div>
+      <div>
+        <div class="pp-tag">Remote Management</div>
+        <h2 class="pp-h2">Full Fleet Control<br /><em>from Any Device</em></h2>
+        <ul class="pp-checklist">
+          <li>Watch live video by selecting vehicle license number in CMS Client</li>
+          <li>Real-time GPS positioning and historical trajectory on maps</li>
+          <li>Remote video file download via PC Client or mobile app</li>
+          <li>Electronic geofence setup with entry/exit alerts</li>
+          <li>Automatic alarm recording upload with GPS-tagged location</li>
+          <li>Log information and data statistics for irregular situation analysis</li>
+          <li>Remote HD screenshot support while vehicle is in motion</li>
+          <li>Customer system integration via API — data exchange and sharing</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- HARDWARE -->
+    <section class="pp-section white-bg">
+      <div class="pp-tag">Hardware</div>
+      <h2 class="pp-h2">Built-in Interfaces &amp;<br /><em>Communication Ports</em></h2>
+      <p class="pp-body" style="max-width:100%;">Full-featured hardware with touchscreen control, IR remote, multiple communication interfaces, and dual-stream storage design for maximum data protection.</p>
+      <div class="pp-hw-grid">
+        <div class="pp-hw-card"><div class="hwc-icon">📹</div><div class="hwc-name">4CH Video Input</div><div class="hwc-loc">Max 1080P Analog HD</div></div>
+        <div class="pp-hw-card"><div class="hwc-icon">🖥️</div><div class="hwc-name">Video Output</div><div class="hwc-loc">CVBS / VGA / AHD</div></div>
+        <div class="pp-hw-card"><div class="hwc-icon">💾</div><div class="hwc-name">SD Card × 4</div><div class="hwc-loc">Max 256GB Total</div></div>
+        <div class="pp-hw-card"><div class="hwc-icon">🔊</div><div class="hwc-name">Audio</div><div class="hwc-loc">4CH In · 1CH Out · ADPCM</div></div>
+        <div class="pp-hw-card"><div class="hwc-icon">📡</div><div class="hwc-name">GPS Module</div><div class="hwc-loc">Tracking + Speed · Offline Upload</div></div>
+        <div class="pp-hw-card"><div class="hwc-icon">📶</div><div class="hwc-name">WiFi Module</div><div class="hwc-loc">Station + AP Hotspot Mode</div></div>
+        <div class="pp-hw-card"><div class="hwc-icon">🚨</div><div class="hwc-name">Alarm I/O</div><div class="hwc-loc">6CH Input · 2CH Output · Buzzer</div></div>
+        <div class="pp-hw-card"><div class="hwc-icon">🖱️</div><div class="hwc-name">Touch Screen + IR Remote</div><div class="hwc-loc">HD Touchscreen · Flat OSD UI</div></div>
+      </div>
+
+      <div style="margin-top: 40px;">
+        <div class="pp-tag">Interfaces &amp; Protocols</div>
+        <div class="pp-iface-grid">
+          <div class="pp-iface-chip"><div class="ic-dot"></div>RS232 · 1CH</div>
+          <div class="pp-iface-chip"><div class="ic-dot"></div>RS485 · 1CH</div>
+          <div class="pp-iface-chip"><div class="ic-dot"></div>CAN Bus · 2CH</div>
+          <div class="pp-iface-chip"><div class="ic-dot"></div>RJ45 Ethernet · 1CH</div>
+          <div class="pp-iface-chip"><div class="ic-dot"></div>USB 2.0 · 1CH</div>
+          <div class="pp-iface-chip"><div class="ic-dot"></div>2G / 3G / 4G (Optional)</div>
+          <div class="pp-iface-chip"><div class="ic-dot"></div>WiFi Standard</div>
+          <div class="pp-iface-chip"><div class="ic-dot"></div>GPS Tracking</div>
+          <div class="pp-iface-chip"><div class="ic-dot"></div>H.264 / H.265 Encoding</div>
+          <div class="pp-iface-chip"><div class="ic-dot"></div>JT808 Protocol</div>
+          <div class="pp-iface-chip"><div class="ic-dot"></div>CMSV6 / WIALON Platform</div>
+          <div class="pp-iface-chip"><div class="ic-dot"></div>G-Sensor / Gyroscope (Optional)</div>
+          <div class="pp-iface-chip"><div class="ic-dot"></div>Super Capacitor (Optional)</div>
+          <div class="pp-iface-chip"><div class="ic-dot"></div>Windows / iOS / WebClient</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL SPECS TABLE -->
+    <section class="pp-two-col pp-section" style="background: var(--bg); align-items: flex-start;">
+      <div>
+        <div class="pp-tag">Specifications</div>
+        <h2 class="pp-h2">Full Technical<br /><em>Specifications</em></h2>
+        <p class="pp-body">Complete datasheet for the Intelligent 4CH HD AI MDVR System.</p>
+        <div style="margin-top: 28px; display: flex; flex-direction: column; gap: 10px;">
+          <div style="display: flex; align-items: center; gap: 10px">
+            <span style="font-size: 20px">📹</span>
+            <div>
+              <div style="font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px">Video Resolution</div>
+              <div style="font-size: 15px; font-weight: 700; color: var(--text)">4 × 1080P (1920 × 1080)</div>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 10px">
+            <span style="font-size: 20px">💾</span>
+            <div>
+              <div style="font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px">Storage</div>
+              <div style="font-size: 15px; font-weight: 700; color: var(--text)">SD Card × 4 · Max 256GB</div>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 10px">
+            <span style="font-size: 20px">⚡</span>
+            <div>
+              <div style="font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px">Power</div>
+              <div style="font-size: 15px; font-weight: 700; color: var(--text)">DC 10–32V Input · 12V@4A Output · &lt;60W</div>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 10px">
+            <span style="font-size: 20px">🌡️</span>
+            <div>
+              <div style="font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px">Operating Temp.</div>
+              <div style="font-size: 15px; font-weight: 700; color: var(--text)">−20°C to +70°C · RH 80% MAX</div>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 10px">
+            <span style="font-size: 20px">🎞️</span>
+            <div>
+              <div style="font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px">Video Bit Rate</div>
+              <div style="font-size: 15px; font-weight: 700; color: var(--text)">64kbps – 4Mbps per channel</div>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 10px">
+            <span style="font-size: 20px">🔊</span>
+            <div>
+              <div style="font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px">Audio Bit Rate</div>
+              <div style="font-size: 15px; font-weight: 700; color: var(--text)">32kbps · ADPCM Compression</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="pp-table-wrap" style="max-height: 700px; overflow-y: auto">
+          <table class="pp-table">
+            <tbody>
+              <tr><td>Models</td><td>DV455 · HD263D · FHD811 · FHD813 · FHD769 · FHD636</td></tr>
+              <tr><td>Operating System</td><td>Linux</td></tr>
+              <tr><td>Operating Interface</td><td>Graphical OSD Menu</td></tr>
+              <tr><td>Video Permission</td><td>Administrator &amp; User</td></tr>
+              <tr><td>Video Input</td><td>Max 4CH 1080P Analog HD</td></tr>
+              <tr><td>Video Output</td><td>CVBS / VGA / AHD</td></tr>
+              <tr><td>Video Display</td><td>1 / 2 / 3 / 4 channel</td></tr>
+              <tr><td>Video Compression</td><td>H.264 / H.265</td></tr>
+              <tr><td>Video Resolution</td><td>4 × 1080P (1920 × 1080)</td></tr>
+              <tr><td>Video Bit Rate</td><td>64kbps – 4Mbps per channel</td></tr>
+              <tr><td>Storage Consumption</td><td>56 – 2700 MB / (CH × hour)</td></tr>
+              <tr><td>Audio Input</td><td>4CH</td></tr>
+              <tr><td>Audio Output</td><td>1CH</td></tr>
+              <tr><td>Audio Compression</td><td>ADPCM</td></tr>
+              <tr><td>Audio Bit Rate</td><td>32kbps</td></tr>
+              <tr><td>Record Format</td><td>Synchronised video &amp; audio</td></tr>
+              <tr><td>Storage</td><td>SD Card × 4 · Max 256GB</td></tr>
+              <tr><td>Alarm Input</td><td>6CH</td></tr>
+              <tr><td>Alarm Output</td><td>2CH · 1 Buzzer</td></tr>
+              <tr><td>Motion Detection</td><td>Adjustable High / Low Sensitivity</td></tr>
+              <tr><td>RS232</td><td>1CH</td></tr>
+              <tr><td>RS485</td><td>1CH</td></tr>
+              <tr><td>CAN Bus</td><td>2CH</td></tr>
+              <tr><td>RJ45</td><td>1CH</td></tr>
+              <tr><td>USB 2.0</td><td>1CH</td></tr>
+              <tr><td>2G/3G/4G</td><td>Optional</td></tr>
+              <tr><td>WiFi</td><td>Standard (Hotspot/AP Optional)</td></tr>
+              <tr><td>GPS</td><td>Tracking + Speed Recorded</td></tr>
+              <tr><td>G-Sensor / Gyroscope</td><td>Optional</td></tr>
+              <tr><td>Windows Client</td><td>Optional</td></tr>
+              <tr><td>iOS Client</td><td>Optional</td></tr>
+              <tr><td>WebClient</td><td>Windows · Android · Mac · iOS</td></tr>
+              <tr><td>Power Input</td><td>DC 10 – 32V</td></tr>
+              <tr><td>Power Output</td><td>12V @ 4A</td></tr>
+              <tr><td>Power Supply</td><td>Less than 60W</td></tr>
+              <tr><td>Standby Consumption</td><td>50mW</td></tr>
+              <tr><td>Operating Temp.</td><td>−20°C to +70°C · RH 80% MAX</td></tr>
+              <tr><td>Electronic Clock</td><td>Built-in · Calendar</td></tr>
+              <tr><td>Super Capacitor</td><td>Optional</td></tr>
+              <tr><td>Compatible Platforms</td><td>CMSV6 · WIALON · JT808</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPLICATIONS -->
+    <section class="pp-section white-bg">
+      <div class="pp-tag">Applications</div>
+      <h2 class="pp-h2">Built for Every<br /><em>Commercial Fleet Type</em></h2>
+      <p class="pp-body" style="max-width: 100%; margin-bottom: 32px;">
+        The AI MDVR is deployed across all large vehicle categories where integrated road safety, driver monitoring, blind spot detection, and fleet management are mission-critical.
+      </p>
+      <div class="pp-app-tags">
+        <div class="pp-app-tag">🚌 Buses &amp; Coaches</div>
+        <div class="pp-app-tag">🏫 School Buses</div>
+        <div class="pp-app-tag">🚐 Tourist Buses</div>
+        <div class="pp-app-tag">🚛 Trucks &amp; Heavy Vehicles</div>
+        <div class="pp-app-tag">🏗️ Construction Machines</div>
+        <div class="pp-app-tag">🚚 Logistics &amp; Freight</div>
+        <div class="pp-app-tag">⚗️ Oil Tankers &amp; Chemical Transport</div>
+        <div class="pp-app-tag">🏛️ Government Fleet Supervision</div>
+        <div class="pp-app-tag">🚑 Ambulances &amp; Emergency Vehicles</div>
+        <div class="pp-app-tag">🚖 Taxis &amp; Ride-Hailing</div>
+        <div class="pp-app-tag">📦 Last-Mile Delivery Fleets</div>
+        <div class="pp-app-tag">🤖 Intelligent Driving Systems</div>
+      </div>
+      <div class="pp-note" style="margin-top: 28px;">
+        <strong>Platform Compatible:</strong> Works with CMSV6, WIALON, and JT808 protocol out of the box. API support allows integration with any existing customer fleet management, ERP, or dispatch system — no vendor lock-in.
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="pp-cta">
+      <div class="cta-text">
+        <h3>Ready to Deploy AI MDVR on Your Fleet?</h3>
+        <p>Our team can help with system configuration, camera setup, platform integration, and fleet-wide rollout.</p>
+      </div>
+      <div class="pp-cta-btns">
+        <a href="contact.html" class="btn-g">
+          Get in Touch
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 7h10M7 2l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Footer Start -->
+    <footer class="main-footer bg-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 col-md-3">
+            <div class="about-footer">
+              <a class="navbar-brand" href="./">
+                <img class="footer-brand-logo" src="images/logo/nuevasVCOLORlogo.png" alt="Logo" />
+              </a>
+            </div>
+            <div class="accordion-body text-white mt-3">
+              <p>"Providing advanced GPS tracking solutions through smart hardware and real-time software integration. Stay connected for updates, product innovations, and smarter ways to track what matters."</p>
+            </div>
+            <div class="mt-3 col-md-12 col-6 d-none d-md-block">
+              <div class="header-btn d-inline-flex">
+                <a href="contact.html" class="btn-default">get in touch</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6" style="font-size: 14px !important">
+            <div class="row px-md-5 px-2">
+              <div class="col-md-6 col-5 ps-md-5 mb-4 mb-md-0">
+                <div class="footer-contact-info mb-3" style="border-bottom: 1px solid #ffffff33; width: 100%">
+                  <h3 class="mb-1">Company</h3>
+                </div>
+                <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%">
+                  <ul class="d-flex flex-column text-start">
+                    <li style="width: 100%"><a href="index.html">Home</a></li>
+                    <li style="width: 100%"><a href="about.html">About</a></li>
+                    <li style="width: 100%"><a href="contact.html">Contact</a></li>
+                    <li style="width: 100%"><a href="product.html">Products</a></li>
+                    <li style="width: 100%"><a href="index.html#industries">Industries</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6 col-7 pe-md-5">
+                <div class="footer-contact-info mb-3" style="border-bottom: 1px solid #ffffff33; width: 100%">
+                  <h3 class="mb-1">Solutions</h3>
+                </div>
+                <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%">
+                  <ul class="d-flex flex-column text-start">
+                    <li style="width: 100%"><a href="vehicle-health-monitoring-and-iot.html">Vehicle Tracking &amp; IoT</a></li>
+                    <li style="width: 100%"><a href="system-integration.html">System Integration</a></li>
+                    <li style="width: 100%"><a href="web-app-solution.html">Web App Development</a></li>
+                    <li style="width: 100%"><a href="mobile-app-solution.html">Mobile App Development</a></li>
+                    <li style="width: 100%"><a href="consulting-solution.html">IT Consulting Solution</a></li>
+                    <li style="width: 100%"><a href="crm-solution.html">CRM Development</a></li>
+                    <li style="width: 100%"><a href="erp-solution.html">ERP Development</a></li>
+                    <li style="width: 100%"><a href="ai-dashcam.html">AI Dashcam</a></li>
+                    <li style="width: 100%"><a href="ai-mdvr.html">AI MDVR</a></li>
+                    <li style="width: 100%"><a href="360-vision.html">AI 360° Vision Systems</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-3">
+            <div class="row">
+              <div class="footer-contact-info">
+                <h3 class="mb-2">Contact Information</h3>
+                <div class="contact-info-body mb-3" style="align-items: flex-start">
+                  <div class="icon-box me-2 mt-1" style="width: 30px; height: 30px; border: none">
+                    <img style="width: 18px; height: 18px" src="images/icon-location.svg" alt="" />
+                  </div>
+                  <div>
+                    <a href="https://www.google.com/maps/place/Nuevas+Technologies+Pvt.+Ltd/data=!4m7!3m6!1s0x3bc2b8c9a4894ecb:0xa12daa5b17e07105!8m2!3d18.59643!4d73.7187876!16s%2Fg%2F11h0d0zbc!19sChIJy06JpMm4wjsRBXHgF1uqLaE" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none">
+                      <h1 class="mt-0 p-0" style="color: white; font-size: 0.8rem;">
+                        <span style="background-clip: text; -webkit-text-fill-color: transparent; background-image: linear-gradient(267.43deg, var(--accent-color) 4.95%, var(--dark-color) 97.92%); font-size: 13px; text-decoration: underline;">Corporate Office</span><br />
+                        <span style="font-size: 14px; font-weight: 350">1116 Gera Imperium Rise, <br />Opp to Wipro Circle, Hinjewadi Phase 2, <br />Pune - 411057</span>
+                      </h1>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row mb-4">
+              <div class="footer-contact-info">
+                <div class="contact-info-body mb-3">
+                  <div class="icon-box me-2" style="width: 30px; height: 30px; border: none">
+                    <img style="width: 18px; height: 18px" src="images/icon-mail.svg" alt="" />
+                  </div>
+                  <a href="mailto:info@nuevastech.com" style="color: white; font-size: 14px; text-decoration: none">info@nuevastech.com</a>
+                </div>
+                <div class="contact-info-body">
+                  <div class="icon-box me-2" style="width: 30px; height: 30px; border: none">
+                    <img style="width: 18px; height: 18px" src="images/icon-phone.svg" alt="" />
+                  </div>
+                  <a href="tel:+919665555777" style="color: white; font-size: 14px; text-decoration: none">966 5555 777</a>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="footer-contact-info"><h3 class="mb-0">Follow Us</h3></div>
+            </div>
+            <div class="row">
+              <div class="col-md-12 col-6 pe-0">
+                <div class="footer-social-links m-0">
+                  <ul>
+                    <li><a style="width: 25px; height: 25px; border: none" href="https://in.pinterest.com/nuevastech/" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color)" class="fa-brands fa-pinterest-p"></i></a></li>
+                    <li><a style="width: 25px; height: 25px; border: none" href="https://x.com/Nuevas_tech" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color)" class="fa-brands fa-x-twitter"></i></a></li>
+                    <li><a style="width: 25px; height: 25px; border: none" href="https://in.linkedin.com/company/nuevas-technologies-pvt-ltd" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color)" class="fa-brands fa-linkedin-in"></i></a></li>
+                    <li><a style="width: 25px; height: 25px; border: none" href="https://www.instagram.com/accounts/login/?next=%2Fnuevastechnologies123%2F&source=omni_redirect" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color)" class="fa-brands fa-instagram"></i></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row footer-copyright m-0 mt-4 p-0 pt-3">
+          <div class="footer-menu col-md-9 col-12">
+            <ul class="footer-policy-links">
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="terms-condition.html">Terms and Conditions</a></li>
+              <li><a href="cancellation-policy.html">Cancellation &amp; Refund Policy</a></li>
+              <li><a href="shippingdeliverypolicy.html">Shipping &amp; Delivery Policy</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-12">
+            <p class="text-white">© 2026 Nuevastech. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/validator.min.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/SmoothScroll.js"></script>
+    <script src="js/parallaxie.js"></script>
+    <script src="js/gsap.min.js"></script>
+    <script src="js/magiccursor.js"></script>
+    <script src="js/SplitText.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <script src="js/jquery.mb.YTPlayer.min.js"></script>
+    <script src="js/wow.js"></script>
+    <script src="js/function.js"></script>
+  </body>
+</html>

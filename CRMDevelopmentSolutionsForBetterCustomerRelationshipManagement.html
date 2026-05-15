@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+	<meta name="description" content="How custom CRM systems help businesses manage leads, sales, and customer interactions. CRM Development Solutions by Nuevas Technologies for better customer relationship management.">
+	<meta name="keywords" content="CRM development, customer relationship management, lead management, sales pipeline, customer communication, Nuevas Technologies">
+	<meta name="author" content="Awaiken">
+	<!-- Page Title -->
+    <title>CRM Development for Better Customer Relationships | Nuevas Technologies</title>
+	<!-- Favicon Icon -->
+	<link rel="shortcut icon" type="image/x-icon" href="images/favicon/nuevasFavicon.png">
+	<!-- Google Fonts Css-->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap" rel="stylesheet">
+	<!-- Bootstrap Css -->
+	<link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+	<!-- SlickNav Css -->
+	<link href="css/slicknav.min.css" rel="stylesheet">
+	<!-- Swiper Css -->
+	<link rel="stylesheet" href="css/swiper-bundle.min.css">
+	<!-- Font Awesome Icon Css-->
+	<link href="css/all.css" rel="stylesheet" media="screen">
+	<!-- Animated Css -->
+	<link href="css/animate.css" rel="stylesheet">
+    <!-- Magnific Popup Core Css File -->
+	<link rel="stylesheet" href="css/magnific-popup.css">
+	<!-- Mouse Cursor Css File -->
+	<link rel="stylesheet" href="css/mousecursor.css">
+	<!-- Main Custom Css -->
+	<link href="css/custom.css" rel="stylesheet" media="screen">
+	<style>
+		/* Blog page design - matches CustomWebAppDevelopmentSolutionsforModernBusinesses */
+		.webapp-page .page-intro-subtitle { font-size: 1.15rem; color: var(--text-color); opacity: 0.9; max-width: 800px; margin: 1.25rem auto 0; line-height: 1.8; }
+		.webapp-page .business-process-steps .how-work-item { background: var(--white-color); border-radius: 12px; padding: 1rem 1.25rem; box-shadow: 0 1px 8px rgba(0,0,0,0.05); transition: all 0.25s ease; border: 1px solid rgba(1, 147, 151, 0.1); }
+		.webapp-page .business-process-steps .how-work-item:hover { box-shadow: 0 4px 16px rgba(1, 147, 151, 0.1); border-color: var(--accent-color); transform: translateY(-2px); }
+		.webapp-page .business-process-steps .how-work-content { border-top: none; padding-top: 0.6rem; margin-top: 0rem; }
+		.webapp-page .business-process-steps .how-work-content h3 { font-size: 1rem; margin-bottom: 0.25rem; }
+		.webapp-page .business-process-steps .how-work-content p { font-size: 0.9rem; line-height: 1.4; }
+		.webapp-page .business-process-steps .how-work-item .icon-box { width: 36px !important; height: 36px !important; min-width: 36px !important; }
+		.webapp-page .business-process-steps .how-work-item .icon-box img { width: 18px !important; max-width: 18px !important; }
+		.webapp-page .business-planing-images { gap: 24px; }
+		.webapp-page .business-planing-img figure { border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+		.webapp-page .accordion-item { border: 1px solid var(--divider-color); border-radius: 12px !important; margin-bottom: 12px; overflow: hidden; }
+		.webapp-page .accordion-button:not(.collapsed) { background: linear-gradient(135deg, rgba(1,147,151,0.08), rgba(115,237,124,0.08)); color: var(--primary-color); }
+		.webapp-page .accordion-button:focus { box-shadow: 0 0 0 0.2rem rgba(1,147,151,0.2); border-color: var(--accent-color); }
+		.webapp-page .service-entry h3 { font-size: 1.5rem; margin-top: 0.5rem; margin-bottom: 1rem; }
+		.webapp-page .service-entry hr { border: none; height: 1px; background: linear-gradient(90deg, transparent, var(--divider-color), transparent); margin: 2.5rem 0; }
+		.webapp-page .feature-cards-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+		.webapp-page .feature-card { background: var(--white-color); border-radius: 14px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.06); transition: all 0.3s ease; display: flex; flex-direction: column; border: 1px solid rgba(0,0,0,0.04); min-width: 0; }
+		.webapp-page .feature-card:hover { box-shadow: 0 8px 24px rgba(1,147,151,0.12); transform: translateY(-2px); }
+		.webapp-page .feature-card-top { display: flex; align-items: stretch; min-height: 80px; }
+		.webapp-page .feature-card-title { flex: 1; padding: 1rem 1.25rem; font-size: 1rem; font-weight: 700; color: var(--primary-color); line-height: 1.3; display: flex; align-items: center; }
+		.webapp-page .feature-card-icon-wrap { width: 90px; min-width: 90px; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+		.webapp-page .feature-card-icon-wrap.i-teal { background: rgba(1,147,151,0.12); }
+		.webapp-page .feature-card-icon-wrap.i-mint { background: rgba(115,237,124,0.2); }
+		.webapp-page .feature-card-icon-wrap.i-purple { background: rgba(147,112,219,0.12); }
+		.webapp-page .feature-card-icon-wrap.i-blue { background: rgba(135,206,250,0.25); }
+		.webapp-page .feature-card-icon-wrap i { font-size: 1.75rem; color: var(--dark-color); }
+		.webapp-page .feature-card-bottom { padding: 0.75rem 1.25rem 1rem; border-top: 1px solid rgba(0,0,0,0.05); }
+		.webapp-page .feature-card-desc { font-size: 0.875rem; line-height: 1.5; color: var(--text-color); margin: 0; }
+		.webapp-page .service-entry-img figure { border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+		@media (max-width: 991px) { .webapp-page .business-process-steps .col-lg-4 { margin-bottom: 1rem; } .webapp-page .feature-cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+		@media (max-width: 575px) { .webapp-page .feature-cards-grid { grid-template-columns: 1fr; } }
+	</style>
+</head>
+<body class="webapp-page">
+
+    <!-- Header Start -->
+    <header class="main-header header-scroll-effect">
+
+        <div class="header-sticky">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <!-- Logo Start -->
+                    <a class="navbar-brand" href="./" style="width: 25%;">
+                        <img src="images/logo/nuevasVCOLORlogo.png" alt="Logo" style="width: 45%;">
+                    </a>
+                    <!-- Logo End -->
+
+                    <!-- Main Menu Start -->
+                    <div class="collapse navbar-collapse main-menu">
+                        <div class="nav-menu-wrapper">
+                            <ul class="navbar-nav mr-auto" id="menu">
+                                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                                <li class="nav-item submenu"><a class="nav-link" href="product.html">Products</a>
+
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#bike-tracker">Bike Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#pet-tracker">Pet Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#car-tracker">Car Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#kids-tracker">Kids Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#assets-tracker">Assets Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#container-tracker">Container Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#rfid-system">RFID System</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-dashcam">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-mdvr">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#vision-360-system">360 Degree Vision System</a></li>
+                                    </ul>
+
+                                </li>
+                                <li class="nav-item submenu"><a class="nav-link" href="#">Solutions</a>
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="vehicle-health-monitoring-and-iot.html">Vehicle Health Monitoring & IoT</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="system-integration.html">System Integration</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="web-app-solution.html">Web App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="mobile-app-solution.html">Mobile App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="consulting-solution.html">IT Consulting Solutions</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="crm-solution.html">CRM Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="erp-solution.html">ERP Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-dashcam.html">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-mdvr.html">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="360-vision.html">AI 360° Vision Systems</a></li>
+                                    </ul>
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                        <!-- Header Btn Start -->
+                        <div class="header-btn d-inline-flex">
+                            <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn" style="padding: 10px 54px 10px 20px !important;">Login</a>
+                        </div>
+                        <!-- Header Btn End -->
+
+                    </div>
+
+                    <!-- Main Menu End -->
+
+                    <div class="header-mobile-actions d-flex align-items-center">
+                        <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn mobile-login-btn">Login</a>
+                        <div class="navbar-toggle"></div>
+                    </div>
+                </div>
+
+            </nav>
+
+            <div class="responsive-menu"></div>
+
+        </div>
+
+    </header>
+    <!-- Header End -->
+
+    <!-- Page Header Start -->
+	<div class="page-header bg-section parallaxie">
+        <!-- Page Header Box Start -->
+        <div class="page-header-box">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <!-- Page Header Content Start -->
+                        <div class="page-header-content">
+                            <h1 class="wow fadeInUp">CRM Development <span>Solutions</span></h1>
+                            <nav class="wow fadeInUp" data-wow-delay="0.25s">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a href="./">home</a></li>
+                                    <li class="breadcrumb-item"><a href="allblogs.html">blogs</a></li>
+                                    <li class="breadcrumb-item active" aria-current="page">CRM development solutions</li>
+                                </ol>
+                            </nav>
+                        </div>
+                        <!-- Page Header Content End -->
+                    </div>
+                </div>
+            </div>
+        </div>	
+        <!-- Page Header Box End -->	
+	</div>
+	<!-- Page Header End -->
+
+    <!-- Page Intro Section -->
+    <div class="our-faq-section service-faqs-section pt-5 pb-0">
+        <div class="section-title">
+            <h2 class="wow fadeInUp text-center" data-wow-delay="0.2s">How custom CRM systems help businesses <span>manage leads</span>, sales, and customer interactions</h2>
+            <p class="wow fadeInUp page-intro-subtitle text-center" data-wow-delay="0.3s">A well-designed CRM centralizes customer data, streamlines communication, and improves sales processes for better customer relationship management and business growth.</p>
+        </div>
+    </div>
+
+    <!-- Page Service Single Start -->
+    <div class="page-service-single pt-0">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12">
+                    <!-- Service Single Content Start -->
+                    <div class="service-single-content">
+
+                        <!-- Service Entry Start -->
+                        <div class="service-entry">
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">In today's competitive business environment, building strong relationships with customers is essential for long-term success. Companies need efficient systems to manage leads, track customer interactions, and monitor sales performance. This is where <strong>Customer Relationship Management (CRM) systems</strong> play a vital role.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">A well-designed CRM system helps businesses organize customer information, streamline communication, and improve sales processes. Technology providers such as Nuevas Technologies Pvt. Ltd. develop customized CRM solutions that help organizations manage customer relationships more effectively and drive business growth.</p>
+
+                            <hr class="wow fadeInUp" data-wow-delay="0.3s">
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">What is a CRM System?</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">A <strong>Customer Relationship Management (CRM)</strong> system is a software platform that helps businesses manage their interactions with customers and potential clients. It centralizes customer data, making it easier for teams to track communication, monitor sales opportunities, and provide better service.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">CRM systems typically manage:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Customer contact information</li>
+                                <li>Lead and opportunity tracking</li>
+                                <li>Sales pipeline management</li>
+                                <li>Customer service interactions</li>
+                                <li>Marketing campaigns and follow-ups</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">By keeping all customer-related information in one place, businesses can improve coordination across departments and deliver a better customer experience.</p>
+
+                            <!-- Service Entry Img Start -->
+                            <div class="service-entry-img">
+                                <figure class="image-anime reveal">
+                                    <img src="images/service-entry-1.jpg" alt="CRM system for customer relationship management">
+                                </figure>
+                            </div>
+                            <!-- Service Entry Img End -->
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Managing Leads and Sales Efficiently</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">One of the primary functions of a CRM system is <strong>lead and sales management</strong>. Businesses often receive leads from multiple sources such as websites, marketing campaigns, referrals, or social media platforms. Without a proper system, tracking and converting these leads can become challenging.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">A custom CRM solution helps organizations:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Capture and organize leads automatically</li>
+                                <li>Assign leads to sales representatives</li>
+                                <li>Track progress through the sales pipeline</li>
+                                <li>Monitor conversion rates and performance</li>
+                                <li>Generate sales reports and insights</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">With better visibility into the sales process, businesses can focus on converting prospects into loyal customers.</p>
+
+                            <!-- Business Process Start -->
+                            <div class="business-process-steps">
+                                <div class="row">
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="how-work-item wow fadeInUp">
+                                            <div class="icon-box">
+                                                <img src="images/icon-how-work-1.svg" alt="">
+                                            </div>
+                                            <div class="how-work-content">
+                                                <h3><span>01.</span> Lead capture and organization</h3>
+                                                <p>Automatically capture and organize leads from multiple sources.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="how-work-item wow fadeInUp" data-wow-delay="0.2s">
+                                            <div class="icon-box">
+                                                <img src="images/icon-how-work-3.svg" alt="">
+                                            </div>
+                                            <div class="how-work-content">
+                                                <h3><span>02.</span> Sales pipeline tracking</h3>
+                                                <p>Monitor opportunities through every stage of the sales cycle.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-4 col-md-6">
+                                        <div class="how-work-item wow fadeInUp" data-wow-delay="0.4s">
+                                            <div class="icon-box">
+                                                <img src="images/icon-how-work-2.svg" alt="">
+                                            </div>
+                                            <div class="how-work-content">
+                                                <h3><span>03.</span> Performance analytics</h3>
+                                                <p>Generate reports and insights to improve sales outcomes.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Business Process End -->
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Improving Customer Communication</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">Effective communication is key to maintaining strong relationships with customers. CRM systems store all interaction history, including emails, calls, and support requests, making it easier for teams to provide personalized services.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Benefits of centralized communication include:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Faster response times to customer inquiries</li>
+                                <li>Consistent communication across departments</li>
+                                <li>Personalized customer interactions</li>
+                                <li>Better customer service management</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">This organized approach helps businesses maintain long-term relationships and improve customer satisfaction.</p>
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Automation for Increased Productivity</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">Custom CRM systems can automate many routine tasks that usually consume valuable time. Automation improves efficiency and allows employees to focus on strategic business activities.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Common CRM automation features include:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Automatic lead assignment</li>
+                                <li>Follow-up reminders and notifications</li>
+                                <li>Sales activity tracking</li>
+                                <li>Automated email communication</li>
+                                <li>Report generation and performance monitoring</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">Companies like Nuevas Technologies Pvt. Ltd. build CRM solutions that integrate automation tools to simplify business operations and increase productivity.</p>
+
+                            <!-- Business Planing Images Start -->
+                            <div class="business-planing-images">
+                                <div class="business-planing-img">
+                                    <figure class="image-anime reveal">
+                                        <img src="images/service-entry-2.jpg" alt="CRM automation and workflow management">
+                                    </figure>
+                                </div>
+                                <div class="business-planing-img">
+                                    <figure class="image-anime reveal">
+                                        <img src="images/service-entry-3.jpg" alt="Data insights and CRM analytics">
+                                    </figure>
+                                </div>
+                            </div>
+                            <!-- Business Planing Images End -->
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Data Insights and Business Growth</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">CRM platforms collect valuable data about customer behavior, purchasing patterns, and sales performance. This data can be analyzed to identify opportunities for growth and improvement.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">With CRM analytics, businesses can:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Understand customer preferences and trends</li>
+                                <li>Identify high-value leads and clients</li>
+                                <li>Measure sales team performance</li>
+                                <li>Improve marketing strategies</li>
+                                <li>Forecast future sales growth</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">These insights enable businesses to make data-driven decisions that improve overall performance.</p>
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Scalable and Customizable Solutions</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">Every business has unique processes and requirements. Custom CRM development allows organizations to design systems that align with their workflows and operational goals.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Scalable CRM solutions allow businesses to:</p>
+
+                            <ul class="wow fadeInUp" data-wow-delay="0.4s">
+                                <li>Add new modules and features as they grow</li>
+                                <li>Integrate with existing business software</li>
+                                <li>Support larger teams and customer bases</li>
+                                <li>Adapt to changing business needs</li>
+                            </ul>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">Technology partners such as Nuevas Technologies Pvt. Ltd. focus on building flexible CRM platforms that support long-term digital transformation.</p>
+
+                            <hr class="wow fadeInUp" data-wow-delay="0.3s">
+
+                            <h3 class="wow fadeInUp" data-wow-delay="0.4s">Conclusion</h3>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">Customer Relationship Management systems are essential tools for businesses that want to strengthen customer relationships and improve sales performance. By centralizing customer data, automating workflows, and providing valuable insights, CRM solutions help organizations manage their customer interactions more effectively.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.6s">With customized CRM development services, companies like Nuevas Technologies Pvt. Ltd. enable businesses to build powerful systems that streamline lead management, enhance customer communication, and support sustainable growth.</p>
+
+                            <p class="wow fadeInUp" data-wow-delay="0.8s">Investing in a custom CRM solution allows organizations to deliver better customer experiences while improving operational efficiency and business performance. 📊🤝</p>
+
+                        </div>
+                        <!-- Service Entry End -->
+
+                        <!-- Our FAQs Section Start -->
+                        <div class="our-faq-section service-faqs-section">
+                            <div class="section-title">
+                                <h2 class="wow fadeInUp" data-wow-delay="0.2s">Frequently <span>asked questions</span></h2>
+                            </div>
+
+                            <div class="faq-accordion" id="faqaccordion">
+                                <div class="accordion-item wow fadeInUp">
+                                    <h2 class="accordion-header" id="heading1">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                                            What is a CRM system and what does it manage?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="heading1" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>A CRM (Customer Relationship Management) system is a software platform that centralizes customer data and helps businesses manage interactions with customers and potential clients. It typically manages customer contact information, lead and opportunity tracking, sales pipeline, customer service interactions, and marketing campaigns. By keeping all customer-related information in one place, CRM systems improve coordination and customer experience.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.2s">
+                                    <h2 class="accordion-header" id="heading2">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                                            How does a custom CRM improve lead and sales management?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Custom CRM solutions help capture and organize leads automatically from multiple sources (websites, marketing campaigns, referrals, social media), assign leads to sales representatives, track progress through the sales pipeline, monitor conversion rates and performance, and generate sales reports and insights. This visibility helps businesses convert prospects into loyal customers more effectively.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.4s">
+                                    <h2 class="accordion-header" id="heading3">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                                            What automation features do CRM systems offer?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>CRM automation features include automatic lead assignment, follow-up reminders and notifications, sales activity tracking, automated email communication, and report generation with performance monitoring. These features reduce manual work, improve efficiency, and allow teams to focus on strategic activities.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item wow fadeInUp" data-wow-delay="0.6s">
+                                    <h2 class="accordion-header" id="heading4">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                                            How does Nuevas Technologies build custom CRM solutions?
+                                        </button>
+                                    </h2>
+                                    <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#faqaccordion">
+                                        <div class="accordion-body">
+                                            <p>Nuevas Technologies Pvt. Ltd. develops customized CRM solutions that align with each organization's workflows and operational goals. They build scalable, flexible CRM platforms with automation tools, analytics capabilities, and integration options. Their solutions support lead management, customer communication, and long-term digital transformation.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Our FAQs Section End -->
+                    </div>
+                    <!-- Service Single Content End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Service Single End -->
+
+    <!-- Footer Start -->
+    <footer class="main-footer bg-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-3">
+
+                    <div class="about-footer">
+                        <a class="navbar-brand" href="./">
+                            <img class="footer-brand-logo" src="images/logo/nuevasVCOLORlogo.png" alt="Logo">
+                        </a>
+                    </div>
+
+                    <div class="accordion-body text-white mt-3">
+                        <p>
+                            "Providing advanced GPS tracking solutions through smart hardware and real-time software integration.
+                            Stay connected for updates, product innovations, and smarter ways to track what matters."
+                        </p>
+                    </div>
+
+                    <div class="mt-3 col-md-12 col-6 d-none d-md-block">
+                        <div class="header-btn d-inline-flex">
+                            <a href="contact.html" class="btn-default">get in touch</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 col-md-6" style="font-size: 14px !important;">
+
+                    <div class="row px-md-5 px-2">
+                        <div class="col-md-6 col-5 ps-md-5 mb-4 mb-md-0">
+
+                            <div class="footer-contact-info mb-3"
+                                style=" border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                <h3 class="mb-1">Company</h3>
+                            </div>
+
+                            <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                <ul class="d-flex flex-column text-start">
+                                    <li style="width: 100%;"><a href="index.html">Home</a></li>
+                                    <li style="width: 100%;"><a href="about.html">About</a></li>
+                                    <li style="width: 100%;"><a href="contact.html">Contact</a></li>
+                                    <li style="width: 100%;"><a href="product.html">Products</a></li>
+                                    <li style="width: 100%;"><a href="index.html#industries">Industries</a></li>
+                                </ul>
+                            </div>
+
+                        </div>
+
+                        <div class="col-md-6 col-7 pe-md-5">
+
+                            <div class="footer-contact-info mb-3"
+                                style=" border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                <h3 class="mb-1">Solutions</h3>
+                            </div>
+
+                            <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                <ul class="d-flex flex-column text-start">
+                                    <li style="width: 100%;"><a href="vehicle-health-monitoring-and-iot.html">Vehicle Tracking & IoT</a></li>
+                                    <li style="width: 100%;"><a href="system-integration.html">System Integration</a></li>
+                                    <li style="width: 100%;"><a href="web-app-solution.html">Web App Development</a></li>
+                                    <li style="width: 100%;"><a href="mobile-app-solution.html">Mobile App Development</a></li>
+                                    <li style="width: 100%;"><a href="consulting-solution.html">IT Consulting Solution</a></li>
+                                    <li style="width: 100%;"><a href="crm-solution.html">CRM Development</a></li>
+                                    <li style="width: 100%;"><a href="erp-solution.html">ERP Development</a></li>
+                                    <li style="width: 100%;"><a href="ai-dashcam.html">AI Dashcam</a></li>
+                                    <li style="width: 100%;"><a href="ai-mdvr.html">AI MDVR</a></li>
+                                    <li style="width: 100%;"><a href="360-vision.html">AI 360° Vision Systems</a></li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-3">
+
+                    <div class="row">
+
+                        <div class="footer-contact-info">
+                            <h3 class="mb-2">Contact Information</h3>
+
+                            <div class="contact-info-body mb-3" style="align-items: flex-start;">
+
+                                <div class="icon-box me-2 mt-1" style="width: 30px; height: 30px; border: none;">
+                                    <img style="width: 18px; height: 18px;" src="images/icon-location.svg" alt="">
+                                </div>
+                                <div>
+                                    <a href="https://www.google.com/maps/place/Nuevas+Technologies+Pvt.+Ltd/data=!4m7!3m6!1s0x3bc2b8c9a4894ecb:0xa12daa5b17e07105!8m2!3d18.59643!4d73.7187876!16s%2Fg%2F11h0d0zbc!19sChIJy06JpMm4wjsRBXHgF1uqLaE" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">
+                                    <h1 class="mt-0 p-0" 
+                                        style="color: white; font-size: 0.8rem; text-decoration: none;">
+                                       <span style="background-clip: text; -webkit-text-fill-color: transparent;
+                                        background-image: linear-gradient(267.43deg, var(--accent-color) 4.95%, var(--dark-color) 97.92%);  font-size: 13px; text-decoration: underline;">
+                                        Corporate Office
+                                        </span> <br>
+                                        <span style="font-size: 14px; font-weight: 350;">1116 Gera Imperium Rise, <br>
+                                        Opp to Wipro Circle, Hinjewadi Phase 2, <br>
+                                        Pune - 411057</span>
+                                    </h1>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="row mb-4">
+                            <div class="footer-contact-info">
+                                <div class="contact-info-body mb-3">
+                                    <div class="icon-box me-2" style="width: 30px; height: 30px; border: none;">
+                                        <img style="width: 18px; height: 18px;" src="images/icon-mail.svg" alt="">
+                                    </div>
+                                    <a href="mailto:info@nuevastech.com" style="color: white; font-size: 14px; text-decoration: none;">info@nuevastech.com</a>
+                                </div>
+
+                                <div class="contact-info-body">
+                                    <div class="icon-box me-2" style="width: 30px; height: 30px; border: none;">
+                                        <img style="width: 18px; height: 18px;" src="images/icon-phone.svg" alt="">
+                                    </div>
+                                    <a href="tel:+919665555777" style="color: white; font-size: 14px; text-decoration: none;">966 5555 777</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="footer-contact-info">
+                                <h3 class="mb-0">Follow Us</h3>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-12 col-6 pe-0">
+                                <div class="footer-social-links m-0">
+                                    <ul>
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://in.pinterest.com/nuevastech/" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color);" class="fa-brands fa-pinterest-p"></i></a></li>
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://x.com/Nuevas_tech" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color);" class="fa-brands fa-x-twitter"></i></a></li>
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://in.linkedin.com/company/nuevas-technologies-pvt-ltd" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color);" class="fa-brands fa-linkedin-in"></i></a></li>
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://www.instagram.com/accounts/login/?next=%2Fnuevastechnologies123%2F&source=omni_redirect" target="_blank" rel="noopener noreferrer"><i style="color: var(--accent-color);" class="fa-brands fa-instagram"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="row footer-copyright m-0 mt-4 p-0 pt-3">
+                <div class="footer-menu col-md-9 col-12">
+                    <ul class="footer-policy-links">
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-condition.html">Terms and Conditions</a></li>
+                        <li><a href="cancellation-policy.html">Cancellation & Refund Policy</a></li>
+                        <li><a href="shippingdeliverypolicy.html">Shipping & Delivery Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class=" col-md-3 col-12">
+                    <p class="text-white" >© 2026 Nuevastech. All rights reserved.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Jquery Library File -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap js file -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- Validator js file -->
+    <script src="js/validator.min.js"></script>
+    <!-- SlickNav js file -->
+    <script src="js/jquery.slicknav.js"></script>
+    <!-- Swiper js file -->
+    <script src="js/swiper-bundle.min.js"></script>
+    <!-- Counter js file -->
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <!-- Magnific js file -->
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <!-- SmoothScroll -->
+    <script src="js/SmoothScroll.js"></script>
+    <!-- Parallax js -->
+    <script src="js/parallaxie.js"></script>
+    <!-- MagicCursor js file -->
+    <script src="js/gsap.min.js"></script>
+    <script src="js/magiccursor.js"></script>
+    <!-- Text Effect js file -->
+    <script src="js/SplitText.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <!-- YTPlayer js File -->
+    <script src="js/jquery.mb.YTPlayer.min.js"></script>
+    <!-- Wow js file -->
+    <script src="js/wow.js"></script>
+    <!-- Main Custom js file -->
+    <script src="js/function.js"></script>
+</body>
+</html>

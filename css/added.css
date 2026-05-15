@@ -1,0 +1,71 @@
+.cardHowWord1{
+    height: auto; 
+    background: #f0f2ff; 
+    padding: 4px; 
+    border-radius: 8px;
+    border-top: 5px solid #0022ff;
+    box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+}
+
+.cardHowWord1:hover img{
+    padding: 4px !important;
+    cursor: pointer !important;
+    transition: 0.1s ease-in !important;
+}
+
+.cardHowWord2{
+    height: auto; 
+    background: #f4fff7; 
+    padding: 4px; 
+    border-radius: 8px;
+    border-top: 5px solid #00ff4c;
+    box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+}
+
+.cardHowWord2:hover img{
+    padding: 4px !important;
+    cursor: pointer !important;
+    transition: 0.1s ease-in !important;
+}
+.cardHowWord3{
+    height: auto; 
+    background: #ffffff; 
+    padding: 4px; 
+    border-radius: 8px;
+    border-top: 5px solid #ff3c00;
+    box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+}
+
+.cardHowWord3:hover img{
+    padding: 4px !important;
+    cursor: pointer !important;
+    transition: 0.1s ease-in !important;
+}
+.cardHowWord4{
+    height: auto; 
+    background: #fff1fb; 
+    padding: 4px; 
+    border-radius: 8px;
+    border-top: 5px solid #ff00b3;
+    box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+}
+
+.cardHowWord4:hover img{
+    padding: 4px !important;
+    cursor: pointer !important;
+    transition: 0.1s ease-in !important;
+}
+.cardHowWord5{
+    height: auto; 
+    background: #f3fdff; 
+    padding: 4px; 
+    border-radius: 8px;
+    border-top: 5px solid #00ccff;
+    box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+}
+
+.cardHowWord5:hover img{
+    padding: 4px !important;
+    cursor: pointer !important;
+    transition: 0.1s ease-in !important;
+}

@@ -1,0 +1,1776 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+	<meta name="description" content="">
+	<meta name="keywords" content="">
+	<meta name="author" content="Awaiken">
+	<!-- Page Title -->
+    <title>GPS Tracking Devices & Fleet Management Products | Nuevas Technologies</title>
+	<!-- Favicon Icon -->
+	<link rel="shortcut icon" type="image/x-icon" href="images/favicon/nuevasFavicon.png">
+	<!-- Google Fonts Css-->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap" rel="stylesheet">
+	<!-- Bootstrap Css -->
+	<link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+	<!-- SlickNav Css -->
+	<link href="css/slicknav.min.css" rel="stylesheet">
+	<!-- Swiper Css -->
+	<link rel="stylesheet" href="css/swiper-bundle.min.css">
+	<!-- Font Awesome Icon Css-->
+	<link href="css/all.css" rel="stylesheet" media="screen">
+	<!-- Animated Css -->
+	<link href="css/animate.css" rel="stylesheet">
+    <!-- Magnific Popup Core Css File -->
+	<link rel="stylesheet" href="css/magnific-popup.css">
+	<!-- Mouse Cursor Css File -->
+	<link rel="stylesheet" href="css/mousecursor.css">
+	<!-- Main Custom Css -->
+	<link href="css/custom.css" rel="stylesheet" media="screen">
+
+    <style>
+    .page-header {
+        background-image: url('assets/SolutionImagesNew/productpage.avif');
+    }
+ 
+    .page-service-single .service-catagery-list ul {
+        max-height: 380px;
+        overflow-y: auto;
+        padding-right: 6px;
+    }
+ 
+    /* ── DESIGN TOKENS ── */
+    :root {
+        --g: #2ECC71;
+        --g-dark: #27ae60;
+        --g-pale: #f0faf4;
+        --navy: #0d1f1a;
+        --navy2: #1a2e25;
+        --text: #1c2b22;
+        --soft: #4a6057;
+        --muted: #869c91;
+        --border: #dde8e3;
+        --bg: #f0f2ee;
+        --white: #ffffff;
+        --r: 12px;
+        --r-lg: 20px;
+    }
+ 
+    .pp-wrap { background: var(--bg); font-family: 'Fustat', sans-serif; }
+ 
+    /* ── SECTION UTILITY ── */
+    .pp-section { padding: 80px 6%; }
+    .pp-section.white-bg { background: var(--white); }
+    .pp-section.dark-bg  { background: var(--navy); }
+ 
+    .pp-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 2.5px;
+        text-transform: uppercase;
+        color: var(--g-dark);
+        margin-bottom: 16px;
+    }
+    .pp-tag::before { content: '//'; color: var(--g); font-weight: 900; }
+ 
+    .pp-h2 {
+        font-size: clamp(28px, 4vw, 44px);
+        font-weight: 700;
+        color: var(--text);
+        line-height: 1.15;
+        margin-bottom: 20px;
+    }
+    .pp-h2 em { font-style: normal; color: var(--g); }
+    .pp-h2.light { color: var(--white); }
+ 
+    .pp-body {
+        font-size: 15px;
+        color: var(--soft);
+        line-height: 1.8;
+        max-width: 600px;
+    }
+    .pp-body.wide { max-width: 100%; }
+ 
+    /* ── HERO ── */
+    .pp-hero {
+        padding: 72px 6% 80px;
+        background: var(--white);
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 64px;
+        align-items: center;
+    }
+    @media(max-width:860px){ .pp-hero { grid-template-columns: 1fr; gap: 40px; } }
+ 
+    .pp-hero-left .model-pill {
+        display: inline-block;
+        background: var(--navy);
+        color: var(--white);
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        padding: 5px 14px;
+        border-radius: 30px;
+        margin-bottom: 20px;
+    }
+    .pp-hero-left h1 {
+        font-size: clamp(34px, 5vw, 54px);
+        font-weight: 800;
+        color: var(--text);
+        line-height: 1.1;
+        margin-bottom: 18px;
+    }
+    .pp-hero-left h1 em { font-style: normal; color: var(--g); }
+    .pp-hero-left p {
+        font-size: 15.5px;
+        color: var(--soft);
+        line-height: 1.75;
+        margin-bottom: 28px;
+    }
+ 
+    .pp-hero-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pp-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        background: var(--g-pale);
+        border: 1px solid rgba(46,204,113,0.25);
+        color: #1a5e35;
+        font-size: 12px;
+        font-weight: 600;
+        padding: 5px 13px;
+        border-radius: 30px;
+    }
+    .pp-badge::before { content: '✓'; color: var(--g); font-size: 11px; }
+ 
+    .pp-hero-right { position: relative; }
+    .pp-img-main {
+        width: 100%;
+        border-radius: var(--r-lg);
+        overflow: hidden;
+        background: linear-gradient(135deg, #e8f5ee, #d0ead8);
+        aspect-ratio: 4/3;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 20px 60px rgba(13,31,26,0.12);
+    }
+    .pp-img-main img { width: 100%; height: 100%; object-fit: contain; padding: 8px; }
+ 
+    .pp-img-placeholder {
+        display: flex; flex-direction: column; align-items: center;
+        justify-content: center; gap: 12px; width: 100%; height: 100%; min-height: 280px;
+    }
+    .pp-img-placeholder .ph-icon {
+        width: 72px; height: 72px; border-radius: 16px;
+        border: 2px dashed rgba(46,204,113,0.4);
+        display: flex; align-items: center; justify-content: center;
+        font-size: 28px; color: var(--g); opacity: 0.5;
+    }
+    .pp-img-placeholder .ph-lbl { font-size: 13px; font-weight: 600; color: var(--muted); }
+    .pp-img-placeholder .ph-sub { font-size: 11px; color: var(--muted); opacity: 0.7; }
+ 
+    /* ── VIEWS STRIP ── */
+    .pp-views-section { padding: 0 6% 72px; background: var(--white); }
+    .pp-views-label {
+        font-size: 11px; font-weight: 700; letter-spacing: 2px;
+        text-transform: uppercase; color: var(--muted); margin-bottom: 16px;
+    }
+    .pp-views-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 14px;
+    }
+    @media(max-width:700px){ .pp-views-grid { grid-template-columns: 1fr 1fr; } }
+ 
+    .pp-view-slot {
+        background: var(--g-pale);
+        border: 1px solid var(--border);
+        border-radius: var(--r);
+        aspect-ratio: 1;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 8px; cursor: pointer; transition: all 0.2s; position: relative; overflow: hidden;
+    }
+    .pp-view-slot:hover {
+        border-color: var(--g);
+        box-shadow: 0 6px 24px rgba(46,204,113,0.12);
+        transform: translateY(-2px);
+    }
+    .pp-view-slot img { width: 100%; height: 100%; object-fit: contain; padding: 16px; }
+    .pp-view-slot .vs-icon  { font-size: 22px; opacity: 0.4; }
+    .pp-view-slot .vs-name  { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+    .pp-view-slot .vs-sub   { font-size: 10px; color: var(--muted); opacity: 0.7; }
+ 
+    /* ── KEY SPECS STRIP ── */
+    .pp-specs-strip {
+        background: linear-gradient(135deg, #1f7e7e, #0a272b);
+        padding: 24px 4%;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0;
+        border-radius: 24px;
+        overflow: hidden;
+        margin-inline: 40px;
+    }
+    @media(max-width:800px){ .pp-specs-strip { grid-template-columns: 1fr 1fr; margin-inline: 16px; } }
+    @media(max-width:480px){ .pp-specs-strip { grid-template-columns: 1fr; } }
+ 
+    .pp-strip-item {
+        padding: 18px 20px;
+        display: flex; flex-direction: column; align-items: flex-start;
+        gap: 4px;
+        border-right: 1px solid rgba(255,255,255,0.06);
+        border-bottom: 1px solid rgba(255,255,255,0.06);
+        transition: background 0.2s;
+        min-height: 140px;
+    }
+    .pp-strip-item:hover { background: rgba(46,204,113,0.05); }
+    .pp-strip-item:nth-child(4),
+    .pp-strip-item:nth-child(8) { border-right: none; }
+    .pp-strip-item:nth-child(n+5) { border-bottom: none; }
+ 
+    .pp-strip-item .si-icon {
+        width: 38px; height: 38px; border-radius: 8px;
+        background: rgb(20 22 23 / 93%);
+        display: flex; align-items: center; justify-content: center;
+        font-size: 20px; margin-bottom: 4px;
+    }
+    .pp-strip-item .si-lbl {
+        font-size: 9px; font-weight: 700; letter-spacing: 1.3px;
+        text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 2px;
+    }
+    .pp-strip-item .si-val { font-size: 15px; font-weight: 700; color: var(--white); line-height: 1.3; }
+ 
+    /* ── TWO-COL ── */
+    .pp-two-col {
+        padding: 80px 6%;
+        display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center;
+    }
+    .pp-two-col.reverse { direction: rtl; }
+    .pp-two-col.reverse > * { direction: ltr; }
+    @media(max-width:860px){
+        .pp-two-col { grid-template-columns: 1fr; gap: 40px; }
+        .pp-two-col.reverse { direction: ltr; }
+    }
+ /* Make the sticky layout work with independent right scroll */
+.pp-two-col {
+    align-items: start; /* REQUIRED for sticky to work */
+}
+
+.pp-two-col-scroll-right {
+    max-height: 80vh;
+    overflow-y: auto;
+    padding-right: 8px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--g) var(--g-pale);
+}
+
+.pp-two-col-scroll-right::-webkit-scrollbar {
+    width: 4px;
+}
+
+.pp-two-col-scroll-right::-webkit-scrollbar-track {
+    background: var(--g-pale);
+    border-radius: 4px;
+}
+
+.pp-two-col-scroll-right::-webkit-scrollbar-thumb {
+    background: var(--g);
+    border-radius: 4px;
+}
+ 
+    /* checklist */
+    .pp-checklist { list-style: none; margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+    .pp-checklist li {
+        display: flex; align-items: flex-start; gap: 12px;
+        font-size: 14.5px; color: var(--soft); line-height: 1.55;
+    }
+    .pp-checklist li::before {
+        content: '✓'; width: 22px; height: 22px; border-radius: 6px;
+        background: var(--g-pale); border: 1px solid rgba(46,204,113,0.3);
+        color: var(--g-dark); font-size: 11px; font-weight: 800;
+        display: flex; align-items: center; justify-content: center;
+        flex-shrink: 0; margin-top: 1px;
+    }
+ 
+    /* image frame */
+    .pp-img-frame {
+        border-radius: var(--r-lg); overflow: hidden;
+        background: linear-gradient(135deg, #e8f5ee, #d0ead8);
+        aspect-ratio: 5/4;
+        display: flex; align-items: center; justify-content: center;
+        box-shadow: 0 16px 56px rgba(13,31,26,0.1); position: relative;
+    }
+    .pp-img-frame img { width: 100%; height: 100%; object-fit: cover; }
+    .pp-img-frame .frame-ph { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+    .pp-img-frame .frame-ph .ph-icon  { font-size: 36px; opacity: 0.3; }
+    .pp-img-frame .frame-ph .ph-txt   { font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; }
+ 
+    /* ── HARDWARE GRID ── */
+    .pp-hw-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+        gap: 14px; margin-top: 24px;
+    }
+    .pp-hw-card {
+        background: var(--white); border: 1px solid var(--border);
+        border-radius: var(--r); padding: 20px 14px; text-align: center;
+        transition: all 0.2s; cursor: default;
+    }
+    .pp-hw-card:hover {
+        border-color: var(--g); transform: translateY(-3px);
+        box-shadow: 0 8px 24px rgba(46,204,113,0.1);
+    }
+    .pp-hw-card .hwc-icon { font-size: 26px; margin-bottom: 10px; }
+    .pp-hw-card .hwc-name { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+    .pp-hw-card .hwc-loc  { font-size: 11px; color: var(--muted); }
+ 
+    /* ── SPECS TABLE ── */
+    .pp-table-wrap {
+        border-radius: var(--r-lg); overflow: hidden;
+        box-shadow: 0 4px 24px rgba(13,31,26,0.07);
+        border: 1px solid var(--border); margin-top: 24px;
+    }
+    .pp-table { width: 100%; border-collapse: collapse; }
+    .pp-table tr { border-bottom: 1px solid var(--border); }
+    .pp-table tr:last-child { border-bottom: none; }
+    .pp-table tr:hover td { background: var(--g-pale) !important; }
+    .pp-table td { padding: 13px 20px; font-size: 14px; vertical-align: top; }
+    .pp-table td:first-child {
+        font-weight: 700; color: var(--soft); width: 40%;
+        background: #fafcfa; border-right: 1px solid var(--border);
+    }
+    .pp-table td:last-child { color: var(--text); font-weight: 500; }
+ 
+    /* ── LED ── */
+    .pp-led-grid {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 24px;
+    }
+    @media(max-width:600px){ .pp-led-grid { grid-template-columns: 1fr; } }
+ 
+    .pp-led-card {
+        background: var(--white); border: 1px solid var(--border);
+        border-radius: var(--r); padding: 18px 20px;
+        display: flex; align-items: flex-start; gap: 14px;
+        transition: border-color 0.2s;
+    }
+    .pp-led-card:hover { border-color: var(--g); }
+    .pp-led-dot { width: 14px; height: 14px; border-radius: 50%; flex-shrink: 0; margin-top: 3px; }
+    .dot-green  { background: #2ECC71; box-shadow: 0 0 10px rgba(46,204,113,0.45); }
+    .dot-red    { background: #e74c3c; box-shadow: 0 0 10px rgba(231,76,60,0.45); }
+    .dot-yellow { background: #f1c40f; box-shadow: 0 0 10px rgba(241,196,15,0.45); }
+    .dot-blue   { background: #3498db; box-shadow: 0 0 10px rgba(52,152,219,0.45); }
+    .pp-led-card .lc-state { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+    .pp-led-card .lc-desc  { font-size: 14px; font-weight: 600; color: var(--text); }
+ 
+    /* ── LED TABLE (3-state) ── */
+    .pp-led-table-wrap {
+        border-radius: var(--r-lg); overflow: hidden;
+        box-shadow: 0 4px 24px rgba(13,31,26,0.07);
+        border: 1px solid var(--border); margin-top: 24px;
+    }
+    .pp-led-table { width: 100%; border-collapse: collapse; }
+    .pp-led-table th {
+        padding: 12px 16px; font-size: 11px; font-weight: 700;
+        letter-spacing: 1px; text-transform: uppercase;
+        background: var(--navy); color: rgba(255,255,255,0.7);
+        text-align: left;
+    }
+    .pp-led-table td {
+        padding: 12px 16px; font-size: 13px; vertical-align: middle;
+        border-bottom: 1px solid var(--border); color: var(--text);
+    }
+    .pp-led-table tr:last-child td { border-bottom: none; }
+    .pp-led-table tr:hover td { background: var(--g-pale); }
+    .pp-led-table td:first-child { font-weight: 700; width: 18%; }
+ 
+    .led-color-dot {
+        display: inline-flex; align-items: center; gap: 8px; font-weight: 700;
+    }
+    .led-color-dot .dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+ 
+    /* ── APP STEPS ── */
+    .pp-steps { display: flex; flex-direction: column; gap: 0; margin-top: 20px; }
+    .pp-step {
+        display: flex; gap: 20px; align-items: flex-start;
+        padding-bottom: 28px; position: relative;
+    }
+    .pp-step:last-child { padding-bottom: 0; }
+    .pp-step::after {
+        content: ''; position: absolute; left: 17px; top: 36px; bottom: 0;
+        width: 2px; background: linear-gradient(to bottom, var(--g), transparent); opacity: 0.2;
+    }
+    .pp-step:last-child::after { display: none; }
+    .pp-step .sn {
+        width: 36px; height: 36px; border-radius: 50%; background: var(--g);
+        color: white; font-size: 14px; font-weight: 800;
+        display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+        box-shadow: 0 4px 16px rgba(46,204,113,0.3);
+    }
+    .pp-step .sc { padding-top: 5px; }
+    .pp-step .sc strong { display: block; font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .pp-step .sc p { font-size: 14px; color: var(--soft); line-height: 1.65; }
+ 
+    /* ── APP FEATURES GRID ── */
+    .pp-feat-grid {
+        display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 16px; margin-top: 24px;
+    }
+    .pp-feat-card {
+        background: var(--white); border: 1px solid var(--border);
+        border-radius: var(--r); padding: 22px 20px; transition: all 0.2s;
+    }
+    .pp-feat-card:hover {
+        border-color: var(--g); transform: translateY(-3px);
+        box-shadow: 0 8px 28px rgba(46,204,113,0.09);
+    }
+    .pp-feat-card .fc-icon  { font-size: 26px; margin-bottom: 12px; }
+    .pp-feat-card .fc-name  { font-size: 14.5px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+    .pp-feat-card .fc-desc  { font-size: 13px; color: var(--soft); line-height: 1.6; }
+ 
+    /* ── SMS COMMANDS ── */
+    .pp-cmd-block {
+        background: linear-gradient(135deg, #032c2c, #0a3f46);
+        border: 1px solid rgba(46,204,113,0.12);
+        border-radius: 22px; padding: 18px; color: white;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08); transition: all 0.25s ease;
+    }
+    .pp-cmd-block:hover { transform: translateY(-3px); box-shadow: 0 18px 40px rgba(0,0,0,0.12); }
+    .cb-label { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #42d67c; margin-bottom: 18px; }
+    .cb-syntax {
+        background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.06);
+        border-left: 4px solid #2ecc71; border-radius: 14px; padding: 1px 10px;
+        font-size: 14px; line-height: 1.7; font-family: monospace; color: #ffffff;
+        margin-bottom: 16px; overflow-x: auto;
+    }
+    .cb-ex { font-size: 14px; color: rgba(255,255,255,0.72); }
+    .cb-ex code { background: rgba(255,255,255,0.08); padding: 4px 8px; border-radius: 6px; color: #ffffff; }
+ 
+    /* ── NOTES ── */
+    .pp-note {
+        margin-top: 16px;
+        background: linear-gradient(135deg, #f3fff7, #ebfff4);
+        border: 1px solid rgba(46,204,113,0.18);
+        border-left: 5px solid #2ecc71;
+        border-radius: 16px; padding: 12px 16px;
+        font-size: 14px; line-height: 1.7; color: #234;
+    }
+    .pp-note strong { color: #11a75c; }
+    .pp-note code { background: rgba(46,204,113,0.08); padding: 3px 8px; border-radius: 6px; color: #087443; }
+ 
+    /* ── COMPLIANCE ── */
+    .pp-compliance {
+        background: var(--white); border: 1px solid var(--border);
+        border-radius: var(--r-lg); padding: 28px 30px; margin-top: 24px;
+    }
+    .pp-compliance h4 { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 12px; }
+    .pp-compliance p,
+    .pp-compliance li { font-size: 13.5px; color: var(--soft); line-height: 1.75; }
+    .pp-compliance ul { padding-left: 20px; margin-top: 8px; }
+    .pp-compliance ul li { margin-bottom: 5px; }
+ 
+    /* ── PACKING LIST ── */
+    .pp-pack-list { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 20px; }
+    .pp-pack-item {
+        display: flex; align-items: center; gap: 12px;
+        background: var(--white); border: 1px solid var(--border);
+        border-radius: var(--r); padding: 16px 22px;
+        font-size: 14px; font-weight: 600; color: var(--text);
+        min-width: 180px; height: 100px; flex: 1; transition: all 0.2s;
+    }
+    .pp-pack-item:hover { border-color: var(--g); background: var(--g-pale); }
+    .pp-pack-item .pi-icon { font-size: 24px; }
+ 
+    /* ── CTA BANNER ── */
+    .pp-cta {
+        background: var(--navy); border-radius: var(--r-lg);
+        margin: 0 6% 80px; padding: 52px 48px;
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 28px; flex-wrap: wrap; position: relative; overflow: hidden;
+    }
+    .pp-cta::before {
+        content: ''; position: absolute; right: -60px; top: -60px;
+        width: 280px; height: 280px; border-radius: 50%;
+        background: radial-gradient(circle, rgba(46,204,113,0.12) 0%, transparent 70%);
+    }
+    .pp-cta .cta-text h3 { font-size: 26px; font-weight: 800; color: white; margin-bottom: 6px; }
+    .pp-cta .cta-text p  { font-size: 14px; color: rgba(255,255,255,0.6); }
+    .pp-cta-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn-g {
+        background: var(--g); color: white; padding: 13px 30px;
+        border-radius: 30px; font-size: 14px; font-weight: 700;
+        text-decoration: none; display: inline-flex; align-items: center; gap: 8px;
+        transition: background 0.2s, transform 0.2s; white-space: nowrap;
+    }
+    .btn-g:hover { background: var(--g-dark); transform: translateY(-1px); }
+    .btn-outline {
+        background: rgba(255,255,255,0.08); color: white; padding: 13px 26px;
+        border-radius: 30px; font-size: 14px; font-weight: 600;
+        text-decoration: none; display: inline-flex; align-items: center; gap: 7px;
+        border: 1px solid rgba(255,255,255,0.18); transition: background 0.2s; white-space: nowrap;
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.16); }
+ 
+    /* ── SMS OPS GRID ── */
+    .pp-sms-grid {
+        display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 14px; margin-top: 24px;
+    }
+    .pp-sms-card {
+        background: var(--white); border: 1px solid var(--border);
+        border-radius: var(--r); padding: 18px 20px; transition: all 0.2s;
+    }
+    .pp-sms-card:hover {
+        border-color: var(--g); transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(46,204,113,0.1);
+    }
+    .pp-sms-card .sms-code {
+        font-family: monospace; font-size: 18px; font-weight: 800;
+        color: var(--g-dark); margin-bottom: 6px;
+    }
+    .pp-sms-card .sms-desc { font-size: 13px; color: var(--soft); line-height: 1.55; }
+ 
+    /* ── RESPONSIVE ── */
+    @media(max-width:640px){
+        .pp-section { padding: 56px 5%; }
+        .pp-feat-grid { grid-template-columns: 1fr; }
+        .pp-specs-strip { grid-template-columns: 1fr 1fr; }
+        .pp-cta { padding: 36px 28px; margin: 0 5% 60px; }
+    }
+    /* ── POSITIONING METHODS GRID ── */
+    .pp-pos-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-top: 36px;
+    }
+ 
+    @media(max-width:860px) {
+        .pp-pos-grid { grid-template-columns: 1fr; }
+    }
+ 
+    .pp-pos-card {
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-radius: var(--r);
+        padding: 28px 24px;
+        transition: all 0.2s;
+        position: relative;
+        overflow: hidden;
+    }
+ 
+    .pp-pos-card::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0;
+        height: 3px;
+        background: linear-gradient(90deg, var(--g), #1abc9c);
+    }
+ 
+    .pp-pos-card:hover {
+        border-color: var(--g);
+        transform: translateY(-3px);
+        box-shadow: 0 8px 28px rgba(46, 204, 113, 0.09);
+    }
+ 
+    .pp-pos-card .ppc-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 16px;
+    }
+ 
+    .pp-pos-card .ppc-icon { font-size: 28px; }
+ 
+    .pp-pos-card .ppc-badge {
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        background: var(--g-pale);
+        color: var(--g-dark);
+        border: 1px solid rgba(46,204,113,0.3);
+        padding: 4px 10px;
+        border-radius: 20px;
+    }
+ 
+    .ppc-badge-mid {
+        background: #fff8e6 !important;
+        color: #a06800 !important;
+        border-color: rgba(241,196,15,0.3) !important;
+    }
+ 
+    .ppc-badge-low {
+        background: #f0f4ff !important;
+        color: #3a5aad !important;
+        border-color: rgba(52,152,219,0.3) !important;
+    }
+ 
+    .pp-pos-card .ppc-name {
+        font-size: 18px;
+        font-weight: 800;
+        color: var(--text);
+        margin-bottom: 4px;
+    }
+ 
+    .pp-pos-card .ppc-accuracy {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--g-dark);
+        margin-bottom: 12px;
+        letter-spacing: 0.5px;
+    }
+ 
+    .pp-pos-card .ppc-desc {
+        font-size: 13.5px;
+        color: var(--soft);
+        line-height: 1.65;
+        margin-bottom: 14px;
+    }
+ 
+    .pp-pos-card .ppc-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+ 
+    .pp-pos-card .ppc-list li {
+        font-size: 12.5px;
+        color: var(--soft);
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+    }
+ 
+    .pp-pos-card .ppc-list li::before {
+        content: '→';
+        color: var(--g);
+        font-weight: 700;
+        flex-shrink: 0;
+    }
+ 
+    /* ── SETUP STEPS GRID ── */
+    .pp-setup-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+    }
+ 
+    @media(max-width:860px) {
+        .pp-setup-grid { grid-template-columns: 1fr 1fr; }
+    }
+ 
+    @media(max-width:540px) {
+        .pp-setup-grid { grid-template-columns: 1fr; }
+    }
+ 
+    .pp-setup-card {
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: var(--r);
+        padding: 24px 20px;
+        display: flex;
+        gap: 16px;
+        align-items: flex-start;
+        transition: all 0.2s;
+        position: relative;
+        overflow: hidden;
+    }
+ 
+    .pp-setup-card::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0;
+        height: 3px;
+        background: linear-gradient(90deg, var(--g), #1abc9c);
+    }
+ 
+    .pp-setup-card:hover {
+        border-color: var(--g);
+        transform: translateY(-3px);
+        box-shadow: 0 8px 28px rgba(46, 204, 113, 0.09);
+    }
+ 
+    .pp-setup-card .ps-num {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        background: var(--g-pale);
+        border: 1px solid rgba(46, 204, 113, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--g-dark);
+        font-size: 14px;
+        font-weight: 800;
+        flex-shrink: 0;
+    }
+ 
+    .pp-setup-card .ps-content strong {
+        display: block;
+        font-size: 14.5px;
+        font-weight: 700;
+        color: var(--text);
+        margin-bottom: 6px;
+    }
+ 
+    .pp-setup-card .ps-content p {
+        font-size: 13px;
+        color: var(--soft);
+        line-height: 1.65;
+        margin: 0;
+    }
+ 
+    .pp-setup-card .ps-content p strong {
+        display: inline;
+        font-size: inherit;
+        color: var(--text);
+    }
+
+
+    </style>
+
+</head>
+<body class="active-sticky-header">
+
+    <!-- Preloader Start -->
+	<!-- <div class="preloader">
+		<div class="loading-container">
+			<div class="loading"></div>
+			<div id="loading-icon"><img src="images/loader.svg" alt=""></div>
+		</div>
+	</div> -->
+	<!-- Preloader End -->
+
+    <!-- Header Start -->
+    <header class="main-header header-scroll-effect">
+
+
+        <div class="header-sticky">
+
+            <nav class="navbar navbar-expand-lg">
+
+                <div class="container-fluid">
+
+                    <!-- Logo Start -->
+
+                    <a class="navbar-brand" href="./" style="width: 25%;">
+                        <img src="images/logo/nuevasVCOLORlogo.png" alt="Logo" style="width: 45%;">
+                    </a>
+
+                    <!-- Logo End -->
+
+
+                    <!-- Main Menu Start -->
+
+                    <div class="collapse navbar-collapse main-menu">
+
+                        <div class="nav-menu-wrapper">
+
+                            <ul class="navbar-nav mr-auto" id="menu">
+
+                                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+                                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+                                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+                                <li class="nav-item submenu"><a class="nav-link active" href="product.html">Products</a>
+
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#bike-tracker">Bike Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#pet-tracker">Pet Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#car-tracker">Car Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#kids-tracker">Kids Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#assets-tracker">Assets Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#container-tracker">Container Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#rfid-system">RFID System</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-dashcam">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-mdvr">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#vision-360-system">360° Vision System</a></li>
+                                    </ul>
+
+                                </li>
+
+                                <li class="nav-item submenu"><a class="nav-link" href="#">Solutions</a>
+
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="vehicle-health-monitoring-and-iot.html">Vehicle Health Monitoring & IoT</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="system-integration.html">System Integration</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="web-app-solution.html">Web App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="mobile-app-solution.html">Mobile App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="consulting-solution.html">IT Consulting Solutions</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="crm-solution.html">CRM Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="erp-solution.html">ERP Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-dashcam.html">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-mdvr.html">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="360-vision.html">AI 360° Vision Systems</a></li>
+                                    </ul>
+
+                                </li>
+
+                             <!-- <li class="nav-item submenu"><a class="nav-link" href="#">Pages</a>
+
+                                    <ul>
+
+                                        <li class="nav-item"><a class="nav-link" href="service-single.html">Service Details</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="blog-single.html">Blog Details</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="team.html">Our Team</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="team-single.html">Team Details</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing Plan</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="testimonial.html">Testimonial</a> </li>
+
+                                        <li class="nav-item"><a class="nav-link" href="image-gallery.html">Image Gallery</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="video-gallery.html">Video Gallery</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="faqs.html">FAQs</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="book-appointment.html">Book Appointment</a></li>
+
+                                        <li class="nav-item"><a class="nav-link" href="404.html">404</a></li>
+
+                                    </ul>
+
+                                </li> -->
+
+
+
+                            </ul>
+
+                        </div>
+
+                        <!-- Header Btn Start -->
+
+                        <div class="header-btn d-inline-flex">
+                            <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn" style="padding: 10px 54px 10px 20px !important;">Login</a>
+                        </div>
+
+                        <!-- Header Btn End -->
+
+                    </div>
+
+                    <!-- Main Menu End -->
+
+                    <div class="header-mobile-actions d-flex align-items-center">
+                        <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn mobile-login-btn">Login</a>
+                        <div class="navbar-toggle"></div>
+                    </div>
+
+                </div>
+
+            </nav>
+
+            <div class="responsive-menu"></div>
+
+        </div>
+
+    </header>
+    <!-- Header End -->
+
+    <!-- Page Header Start -->
+	<div class="page-header bg-section parallaxie">
+        <!-- Page Header Box Start -->
+        <div class="page-header-box">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <!-- Page Header Content Start -->
+                        <div class="page-header-content">
+                            <h1 class="wow fadeInUp"><span>ID Card Tracker</span></h1>
+                            <nav class="wow fadeInUp" data-wow-delay="0.25s">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a href="./">home</a></li>
+                                    <li class="breadcrumb-item active" aria-current="page">products</li>
+                                </ol>
+                            </nav>
+                        </div>
+                        <!-- Page Header Content End -->
+                    </div>
+                </div>
+            </div>
+        </div>	
+        <!-- Page Header Box End -->	
+	</div>
+	<!-- Page Header End -->
+<!-- -------------------------------------------------------------------------------------------------------- -->
+<!-- ══ SECTION 1 — HERO INTRO ══ -->
+<section class="pp-hero white-bg">
+ 
+    <!-- LEFT TEXT -->
+    <div class="pp-hero-left">
+        <!-- <div class="model-pill">Model: ID Card Tracker</div> -->
+        <h1> Overview </em></h1>
+        <p>A slim, credit-card-sized GPS tracker built for  safety. Designed to be worn as an ID card, it
+            delivers real-time location via GPS + BDS + WiFi + LBS through the ID Card Tracker  — giving parents and
+            schools instant peace of mind.</p>
+        <div class="pp-hero-badges">
+            <span class="pp-badge">Real-Time GPS</span>
+            <span class="pp-badge">GPS + BDS + WiFi + LBS</span>
+            <span class="pp-badge">1500 mAh Battery</span>
+            <span class="pp-badge">SOS Emergency Call</span>
+            <span class="pp-badge">Geo-Fence Alerts</span>
+            <span class="pp-badge">Two-Way Voice</span>
+            <span class="pp-badge">Voice Recording</span>
+            <span class="pp-badge">Vibration Alarm</span>
+        </div>
+    </div>
+ 
+    <!-- RIGHT IMAGE -->
+    <div class="pp-hero-right">
+        <div class="pp-img-main">
+            <img src="assets/product/2GIDCard.avif" alt=" ID Card Tracker">
+        </div>
+    </div>
+ 
+</section>
+ 
+<!-- ══ KEY SPECS DARK STRIP ══ -->
+<div class="pp-specs-strip">
+    <div class="pp-strip-item">
+        <div class="si-icon">📡</div>
+        <div class="si-lbl">Network</div>
+        <div class="si-val">GSM 850/900/1800/1900 MHz + GPRS</div>
+    </div>
+    <div class="pp-strip-item">
+        <div class="si-icon">🛰️</div>
+        <div class="si-lbl">Positioning</div>
+        <div class="si-val">GPS + BDS + WiFi + LBS</div>
+    </div>
+    <div class="pp-strip-item">
+        <div class="si-icon">🔋</div>
+        <div class="si-lbl">Battery</div>
+        <div class="si-val">1500 mAh Li-polymer</div>
+    </div>
+    <div class="pp-strip-item">
+        <div class="si-icon">📐</div>
+        <div class="si-lbl">Dimensions · Weight</div>
+        <div class="si-val">85.5 × 54 × 7.2 mm · 46 g</div>
+    </div>
+    <div class="pp-strip-item">
+        <div class="si-icon">🎯</div>
+        <div class="si-lbl">GPS Accuracy</div>
+        <div class="si-val">~10 m outdoor</div>
+    </div>
+    <div class="pp-strip-item">
+        <div class="si-icon">📶</div>
+        <div class="si-lbl">WiFi Accuracy</div>
+        <div class="si-val">~50 m</div>
+    </div>
+    <div class="pp-strip-item">
+        <div class="si-icon">🌡️</div>
+        <div class="si-lbl">Working Temp</div>
+        <div class="si-val">−20°C to +45°C</div>
+    </div>
+    <div class="pp-strip-item">
+        <div class="si-icon">💳</div>
+        <div class="si-lbl">SIM · Tracking</div>
+        <div class="si-val">Nano-SIM · APP + Web + SMS</div>
+    </div>
+</div>
+ 
+<!-- ══ SECTION 2 — HARDWARE DESCRIPTION ══ -->
+<section class="pp-section white-bg">
+    <div class="pp-tag">Hardware</div>
+    <h2 class="pp-h2">What's Inside &amp;<br><em>How It's Built</em></h2>
+    <p class="pp-body">The ID Card Tracker packs every component into a slim 7.2 mm profile. Here's where each part
+        lives — both on the outside and when the cover is opened.</p>
+ 
+    <div class="pp-hw-grid">
+        <div class="pp-hw-card">
+            <div class="hwc-icon">🔘</div>
+            <div class="hwc-name">Power / SOS Button</div>
+            <div class="hwc-loc">Top rear edge</div>
+        </div>
+        <div class="pp-hw-card">
+            <div class="hwc-icon">⚡</div>
+            <div class="hwc-name">Micro-USB Charging Port</div>
+            <div class="hwc-loc">Rear — centre</div>
+        </div>
+        <div class="pp-hw-card">
+            <div class="hwc-icon">🔊</div>
+            <div class="hwc-name">Sound Hole (Speaker)</div>
+            <div class="hwc-loc">Right side edge</div>
+        </div>
+        <div class="pp-hw-card">
+            <div class="hwc-icon">🪢</div>
+            <div class="hwc-name">Lanyard Holes (×2)</div>
+            <div class="hwc-loc">Top left &amp; top right</div>
+        </div>
+        <div class="pp-hw-card">
+            <div class="hwc-icon">🎙️</div>
+            <div class="hwc-name">Microphone</div>
+            <div class="hwc-loc">Interior — top centre</div>
+        </div>
+        <div class="pp-hw-card">
+            <div class="hwc-icon">💳</div>
+            <div class="hwc-name">Nano SIM Card Slot</div>
+            <div class="hwc-loc">Interior — top left</div>
+        </div>
+        <div class="pp-hw-card">
+            <div class="hwc-icon">💾</div>
+            <div class="hwc-name">TF (MicroSD) Card Slot</div>
+            <div class="hwc-loc">Interior — top left</div>
+        </div>
+        <div class="pp-hw-card">
+            <div class="hwc-icon">💡</div>
+            <div class="hwc-name">LED Indicators (×3)</div>
+            <div class="hwc-loc">Interior — left column (Red / Yellow / Blue)</div>
+        </div>
+        <div class="pp-hw-card">
+            <div class="hwc-icon">🔁</div>
+            <div class="hwc-name">Reset Button</div>
+            <div class="hwc-loc">Interior — right side</div>
+        </div>
+        <div class="pp-hw-card">
+            <div class="hwc-icon">🔋</div>
+            <div class="hwc-name">1500 mAh Li-polymer Battery</div>
+            <div class="hwc-loc">Interior — main body</div>
+        </div>
+        <div class="pp-hw-card">
+            <div class="hwc-icon">🔖</div>
+            <div class="hwc-name">IMEI QR Code Sticker</div>
+            <div class="hwc-loc">Interior — right of SIM slot</div>
+        </div>
+        <div class="pp-hw-card">
+            <div class="hwc-icon">ℹ️</div>
+            <div class="hwc-name">Info Sticker</div>
+            <div class="hwc-loc">Front face</div>
+        </div>
+    </div>
+</section>
+ 
+<!-- ══ SECTION 3 — FULL SPECS TABLE ══ -->
+<section class="pp-two-col pp-section" style="background:var(--bg);">
+    <div>
+        <div class="pp-tag">Specifications</div>
+        <h2 class="pp-h2">Full Technical<br><em>Specifications</em></h2>
+        <p class="pp-body">Complete factory-verified data for the  ID Card GPS Tracker.</p>
+ 
+        <div style="margin-top:28px; display:flex; flex-direction:column; gap:10px;">
+            <div style="display:flex;align-items:center;gap:10px;">
+                <span style="font-size:20px;">🌡️</span>
+                <div>
+                    <div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Working Temp</div>
+                    <div style="font-size:15px;font-weight:700;color:var(--text);">−20°C to +45°C</div>
+                </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;">
+                <span style="font-size:20px;">💧</span>
+                <div>
+                    <div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Working Humidity</div>
+                    <div style="font-size:15px;font-weight:700;color:var(--text);">5%–95%</div>
+                </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;">
+                <span style="font-size:20px;">⏱️</span>
+                <div>
+                    <div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">GPS Cold Boot</div>
+                    <div style="font-size:15px;font-weight:700;color:var(--text);">38 s (open sky)</div>
+                </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;">
+                <span style="font-size:20px;">⚡</span>
+                <div>
+                    <div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">GPS Warm Boot</div>
+                    <div style="font-size:15px;font-weight:700;color:var(--text);">2 s (open sky)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+ 
+    <div>
+        <div class="pp-table-wrap" style="max-height:700px;overflow-y:auto;">
+            <table class="pp-table">
+                <tbody>
+                    <tr><td>Product Name</td><td>ID Card GPS Tracker</td></tr>
+                    <tr><td>Network</td><td>GSM 850/900/1800/1900 MHz · GPRS Class 12 · TCP/IP</td></tr>
+                    <tr><td>Positioning Methods</td><td>GPS + BDS + WiFi + LBS</td></tr>
+                    <tr><td>GPS Accuracy</td><td>~10 metres (outdoor)</td></tr>
+                    <tr><td>WiFi Accuracy</td><td>~50 metres</td></tr>
+                    <tr><td>LBS Accuracy</td><td>100+ metres (varies by tower density)</td></tr>
+                    <tr><td>GPS Cold Boot</td><td>38 s (open sky)</td></tr>
+                    <tr><td>GPS Warm Boot</td><td>2 s (open sky)</td></tr>
+                    <tr><td>Battery</td><td>1500 mAh rechargeable Li-polymer</td></tr>
+                    <tr><td>Charging Port</td><td>Micro-USB</td></tr>
+                    <tr><td>Dimensions</td><td>85.5 × 54 × 7.2 mm</td></tr>
+                    <tr><td>Net Weight</td><td>46 g (without packaging/accessories)</td></tr>
+                    <tr><td>SIM Type</td><td>Nano-SIM (GSM + GPRS required)</td></tr>
+                    <tr><td>Storage Slot</td><td>TF (MicroSD) card slot</td></tr>
+                    <tr><td>Tracking System</td><td>APP + Web Platform + SMS</td></tr>
+                    <tr><td>Mobile App</td><td>ID Card Tracker (Android &amp; iOS)</td></tr>
+                    <tr><td>Web Platform</td><td>www.365gps.net</td></tr>
+                    <tr><td>Login ID</td><td>IMEI number (15 digits — on sticker inside)</td></tr>
+                    <tr><td>Default Password</td><td>123456</td></tr>
+                    <tr><td>Working Temp.</td><td>−20°C to +45°C</td></tr>
+                    <tr><td>Working Humidity</td><td>5%–95%</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+ 
+<!-- ══ SECTION 4 — LED STATUS ══ -->
+<section class="pp-section white-bg">
+    <div class="pp-tag">Status Indicators</div>
+    <h2 class="pp-h2">Three-LED<br><em>Indicator Guide</em></h2>
+    <p class="pp-body">Three independent LEDs sit inside the device — each reporting a different system status.
+        Open the back cover to check them after powering on.</p>
+ 
+    <!-- 3-state LED table -->
+    <div class="pp-led-table-wrap">
+        <table class="pp-led-table">
+            <thead>
+                <tr>
+                    <th>LED</th>
+                    <th>Function</th>
+                    <th>Blinking Slow</th>
+                    <th>Blinking Fast</th>
+                    <th>LED Off / No Blink</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="led-color-dot"><span class="dot" style="background:#e74c3c;box-shadow:0 0 8px rgba(231,76,60,.5)"></span> Red</span></td>
+                    <td>Battery Level</td>
+                    <td>Battery ≥ 30%</td>
+                    <td>Low battery</td>
+                    <td>Power off / Sleep mode</td>
+                </tr>
+                <tr>
+                    <td><span class="led-color-dot"><span class="dot" style="background:#f1c40f;box-shadow:0 0 8px rgba(241,196,15,.5)"></span> Yellow</span></td>
+                    <td>GSM Signal</td>
+                    <td>Online &amp; working normally</td>
+                    <td>Searching network (set APN)</td>
+                    <td>Invalid SIM / Sleep mode</td>
+                </tr>
+                <tr>
+                    <td><span class="led-color-dot"><span class="dot" style="background:#3498db;box-shadow:0 0 8px rgba(52,152,219,.5)"></span> Blue</span></td>
+                    <td>GPS Signal</td>
+                    <td>Connected to GPS satellite</td>
+                    <td>Searching GPS satellite</td>
+                    <td>Power off / Sleep mode</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+ 
+    <!-- quick-reference cards -->
+    <div class="pp-led-grid" style="margin-top:24px;">
+        <div class="pp-led-card">
+            <div class="pp-led-dot dot-yellow"></div>
+            <div>
+                <div class="lc-state">GPRS Online</div>
+                <div class="lc-desc">Yellow LED blinking slowly — device is connected and tracking normally</div>
+            </div>
+        </div>
+        <div class="pp-led-card">
+            <div class="pp-led-dot dot-yellow" style="background:#f39c12;box-shadow:0 0 10px rgba(243,156,18,0.6)"></div>
+            <div>
+                <div class="lc-state">Network Search (APN Needed)</div>
+                <div class="lc-desc">Yellow LED blinking fast — send SMS "APN#parameter#" to configure</div>
+            </div>
+        </div>
+        <div class="pp-led-card">
+            <div class="pp-led-dot dot-red"></div>
+            <div>
+                <div class="lc-state">Low Battery</div>
+                <div class="lc-desc">Red LED blinking fast — charge via Micro-USB immediately</div>
+            </div>
+        </div>
+        <div class="pp-led-card">
+            <div class="pp-led-dot dot-blue"></div>
+            <div>
+                <div class="lc-state">GPS Satellite Lock</div>
+                <div class="lc-desc">Blue LED blinking slowly — GPS position is active and accurate</div>
+            </div>
+        </div>
+    </div>
+</section>
+ 
+<section class="pp-section" style="background:var(--bg);">
+    <div class="pp-tag">Positioning</div>
+    <h2 class="pp-h2">Three Ways to<br><em>Find Your Child</em></h2>
+    <p class="pp-body">The tracker automatically selects the best available positioning method so location is
+        always available — indoors or outdoors.</p>
+ 
+    <div class="pp-pos-grid">
+        <div class="pp-pos-card">
+            <div class="ppc-top">
+                <div class="ppc-icon">🛰️</div>
+                <div class="ppc-badge">Most Accurate</div>
+            </div>
+            <div class="ppc-name">GPS + BDS</div>
+            <div class="ppc-accuracy">~10 m precision</div>
+            <p class="ppc-desc">Best used outdoors under open sky. Combines GPS and BDS (Chinese satellite system)
+                for the highest location accuracy available.</p>
+            <ul class="ppc-list">
+                <li>Ideal for parks, streets, and open areas</li>
+                <li>Requires clear sky visibility to satellite</li>
+                <li>Primary mode when available</li>
+            </ul>
+        </div>
+ 
+        <div class="pp-pos-card">
+            <div class="ppc-top">
+                <div class="ppc-icon">📶</div>
+                <div class="ppc-badge ppc-badge-mid">Indoor Use</div>
+            </div>
+            <div class="ppc-name">WiFi Positioning</div>
+            <div class="ppc-accuracy">~50 m precision</div>
+            <p class="ppc-desc">Detects nearby WiFi router IPs to estimate location — no need to connect to the
+                network. Used automatically when GPS signal is weak indoors.</p>
+            <ul class="ppc-list">
+                <li>Works inside malls, schools, stations</li>
+                <li>Does not require WiFi login or connection</li>
+                <li>Can be disabled to save battery</li>
+            </ul>
+        </div>
+ 
+        <div class="pp-pos-card">
+            <div class="ppc-top">
+                <div class="ppc-icon">📡</div>
+                <div class="ppc-badge ppc-badge-low">Fallback</div>
+            </div>
+            <div class="ppc-name">LBS Cell Tower</div>
+            <div class="ppc-accuracy">100 m+ precision</div>
+            <p class="ppc-desc">Uses nearby mobile cell towers to triangulate position. Accuracy varies with local
+                tower density — more towers means better accuracy in cities.</p>
+            <ul class="ppc-list">
+                <li>Always-on fallback when GPS and WiFi fail</li>
+                <li>Accuracy varies by area and carrier</li>
+                <li>Can be toggled off in Power Saving settings</li>
+            </ul>
+        </div>
+    </div>
+ 
+    <div class="pp-note" style="margin-top:28px;">
+        <strong>Battery tip:</strong> You can disable LBS or GPS individually in the app's Power Saving settings
+        to extend battery life based on your usage needs.
+    </div>
+</section>
+ 
+<!-- ══ SECTION 6 — APP SETUP (two-col reverse) ══ -->
+<section class="pp-section white-bg">
+    <div class="pp-tag">Mobile App</div>
+    <h2 class="pp-h2">Setup with<br><em>ID Card Tracker</em></h2>
+    <p class="pp-body">Available free on Google Play and the App Store. Track your child in under 5 minutes.</p>
+ 
+    <div class="pp-setup-grid" style="margin-top:36px;">
+        <div class="pp-setup-card">
+            <div class="ps-num">1</div>
+            <div class="ps-content">
+                <strong>Insert SIM Card</strong>
+                <p>Open the back cover. Insert a nano-SIM that supports GSM + GPRS (disable the PIN code
+                    first). For SOS calling, ensure the SIM can make regular calls.</p>
+            </div>
+        </div>
+        <div class="pp-setup-card">
+            <div class="ps-num">2</div>
+            <div class="ps-content">
+                <strong>Power On</strong>
+                <p>Long-press the Power/SOS button for 3 seconds until all 3 LEDs light up together and
+                    start blinking. After ~2 minutes the yellow LED should blink slowly (online).</p>
+            </div>
+        </div>
+        <div class="pp-setup-card">
+            <div class="ps-num">3</div>
+            <div class="ps-content">
+                <strong>Download ID Card Tracker</strong>
+                <p>Search "ID Card Tracker" on Google Play or the App Store, or scan the QR code on the
+                    second page of the manual. The web platform is at <strong>www.365gps.net</strong>.</p>
+            </div>
+        </div>
+        <div class="pp-setup-card">
+            <div class="ps-num">4</div>
+            <div class="ps-content">
+                <strong>Login with IMEI</strong>
+                <p>Use the 15-digit IMEI on the sticker inside the device as the Login ID. Default
+                    password is <strong>123456</strong>. Scan the QR code sticker to log in automatically.</p>
+            </div>
+        </div>
+        <div class="pp-setup-card">
+            <div class="ps-num">5</div>
+            <div class="ps-content">
+                <strong>Change Password &amp; Track</strong>
+                <p>Go to <strong>Settings → Modify Password</strong> immediately. You're now live — view
+                    location, set geo-fences, and configure SOS contacts.</p>
+            </div>
+        </div>
+    </div>
+</section>
+ 
+<!-- ══ SECTION 7 — APP FEATURES ══ -->
+<section class="pp-section" style="background:var(--bg);">
+    <div class="pp-tag">App Features</div>
+    <h2 class="pp-h2">Everything You Can Do<br>from <em>ID Card Tracker</em></h2>
+    <p class="pp-body">A powerful monitoring toolkit designed for  safety — real-time tracking, voice access, safe zones, and historical review.</p>
+    <div class="pp-feat-grid">
+        <div class="pp-feat-card">
+            <div class="fc-icon">📍</div>
+            <div class="fc-name">Real-Time Track</div>
+            <div class="fc-desc">View the live position on a map with signal strength, battery level, and positioning
+                mode displayed at a glance.</div>
+        </div>
+        <div class="pp-feat-card">
+            <div class="fc-icon">🔄</div>
+            <div class="fc-name">Historical Playback</div>
+            <div class="fc-desc">Set a start and end time to replay the tracker's complete movement trace on the map —
+                useful for reviewing a student's journey.</div>
+        </div>
+        <div class="pp-feat-card">
+            <div class="fc-icon">🔵</div>
+            <div class="fc-name">Geo-Fence</div>
+            <div class="fc-desc">Draw a safe zone (home, school, office) from 100 m to 3000 m radius. Receive an
+                instant alarm when the boundary is crossed.</div>
+        </div>
+        <div class="pp-feat-card">
+            <div class="fc-icon">📞</div>
+            <div class="fc-name">Pick Up (Remote Listen)</div>
+            <div class="fc-desc">Call the tracker's SIM number from a pre-registered phone to hear the ambient sound
+                around it. The device answers silently — ideal for welfare checks.</div>
+        </div>
+        <div class="pp-feat-card">
+            <div class="fc-icon">🚨</div>
+            <div class="fc-name">SOS Emergency Call</div>
+            <div class="fc-desc">Long-press the Power/SOS button to trigger an emergency call to all bound phone
+                numbers simultaneously — two-way communication like a phone call.</div>
+        </div>
+        <div class="pp-feat-card">
+            <div class="fc-icon">🎙️</div>
+            <div class="fc-name">Voice Recording</div>
+            <div class="fc-desc">Tap the microphone icon in-app to request a 14-second voice clip from the device's
+                surroundings. Clips are uploaded to the Information tab.</div>
+        </div>
+        <div class="pp-feat-card">
+            <div class="fc-icon">🔁</div>
+            <div class="fc-name">Sound-Activated Loop Recording</div>
+            <div class="fc-desc">Enable Sound Control in Settings for continuous voice-activated recording to the app.
+                Disable when not needed to conserve GPRS data.</div>
+        </div>
+        <div class="pp-feat-card">
+            <div class="fc-icon">📳</div>
+            <div class="fc-name">Vibration Alarm</div>
+            <div class="fc-desc">Configure shake sensitivity. The tracker sends an SMS or places a call to bound
+                numbers when movement is detected.</div>
+        </div>
+        <div class="pp-feat-card">
+            <div class="fc-icon">⏰</div>
+            <div class="fc-name">Alarm Clock</div>
+            <div class="fc-desc">Set timed location reminders directly from the app dashboard to stay on schedule.</div>
+        </div>
+        <div class="pp-feat-card">
+            <div class="fc-icon">🔍</div>
+            <div class="fc-name">Find Device</div>
+            <div class="fc-desc">Trigger a sound or alert from the app to help locate the physical device when
+                misplaced.</div>
+        </div>
+        <div class="pp-feat-card">
+            <div class="fc-icon">🌙</div>
+            <div class="fc-name">Do Not Disturb</div>
+            <div class="fc-desc">Set quiet hours (e.g. during school or night) to suppress alerts without disabling
+                tracking entirely.</div>
+        </div>
+        <div class="pp-feat-card">
+            <div class="fc-icon">⚡</div>
+            <div class="fc-name">Power Saving Mode</div>
+            <div class="fc-desc">Toggle LBS/GPS on or off, set scheduled on/off times, and control data upload
+                intervals to maximise battery life.</div>
+        </div>
+    </div>
+</section>
+ 
+
+ 
+<!-- ══ SECTION 9 — PACKING LIST + COMPLIANCE ══ -->
+<section class="pp-two-col pp-section" style="background:var(--bg); align-items: flex-start;">
+    <div>
+        <div class="pp-tag">In the Box</div>
+        <h2 class="pp-h2">Package<br><em>Contents</em></h2>
+        <p class="pp-body">Every unit ships with the essentials needed to get started immediately.</p>
+        <div class="pp-pack-list">
+            <div class="pp-pack-item"><span class="pi-icon">🪪</span>  ID Card Tracker Unit</div>
+            <div class="pp-pack-item"><span class="pi-icon">🔌</span> Micro-USB Charging Cable</div>
+            <div class="pp-pack-item"><span class="pi-icon">📄</span> User Manual</div>
+        </div>
+        <div class="pp-note" style="margin-top:20px;">
+            <strong>SIM card not included.</strong> Prepare a nano-SIM that supports both GSM and GPRS.
+            Disable the SIM PIN code before inserting, and verify GPRS data is active.
+        </div>
+    </div>
+ 
+    <div>
+        <div class="pp-tag">Important Notes</div>
+        <h2 class="pp-h2">Before You<br><em>Get Started</em></h2>
+        <div class="pp-compliance">
+            <h4>Privacy &amp; Legal</h4>
+            <p>Please comply with your local laws and regulations when using this GPS tracking device. It is
+                designed for personal, pet, vehicle, and asset security tracking only. Do not use for
+                unlawful surveillance.</p>
+ 
+            <h4 style="margin-top:16px;">Protect Your Credentials</h4>
+            <p>Do not share your device IMEI number or app password with anyone. Change the default
+                password (123456) immediately after your first login to protect your account.</p>
+ 
+            <h4 style="margin-top:16px;">Communication Delay</h4>
+            <p>Location updates and voice clips depend on your local telecom operator's GPRS network.
+                The manufacturer is not responsible for communication delays caused by network conditions.</p>
+ 
+            <h4 style="margin-top:16px;">Battery Tips</h4>
+            <ul>
+                <li>Shorter GPS upload intervals increase battery drain significantly.</li>
+                <li>Leaving Sound Control (loop recording) active for extended periods consumes large volumes of GPRS data.</li>
+                <li>Use Power Saving settings to balance tracking frequency and battery life.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+ 
+<!-- ══ CTA BANNER ══ -->
+<div class="pp-cta">
+    <div class="cta-text">
+        <h3>Ready to Order or Need Help?</h3>
+        <p>Our team can assist with SIM compatibility, bulk pricing, and setup support.</p>
+    </div>
+    <div class="pp-cta-btns">
+       <a href="contact.html" class="btn-default">get in touch</a>
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                <path d="M2 7h10M7 2l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </a>
+    </div>
+</div>
+<!-- -------------------------------------------------------------------------------------------------------------- -->
+    <!-- Footer Start -->
+    <footer class="main-footer bg-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-3">
+
+                    <!-- About Footer Start -->
+
+                    <div class="about-footer">
+
+                        <!-- Section Title Start -->
+                        <!-- <div class="section-title">
+                            <h2><span>Nuevastech</span></h2>
+                        </div> -->
+
+                        <!-- Section Title End -->
+
+                        <!-- Logo Start -->
+                        <a class="navbar-brand" href="./">
+                            <img class="footer-brand-logo" src="images/logo/nuevasVCOLORlogo.png" alt="Logo">
+                        </a>
+                        <!-- Logo End -->
+                    </div>
+                    <!-- <div class="testimonial-content mt-3">
+
+                        <p>"Stay ahead of the curve with our exclusive updates! Get the latest news, product releases, and industry insights delivered directly to your inbox. Sign up now to be in the loop!"</p>								
+
+                    </div> -->
+
+                    <div class="accordion-body text-white mt-3">
+                        <p>
+                            "Providing advanced GPS tracking solutions through smart hardware and real-time software integration.
+                            Stay connected for updates, product innovations, and smarter ways to track what matters."
+                        </p>
+                    </div>
+
+                    <!-- About Footer End -->
+
+                    <div class="mt-3 col-md-12 col-6 d-none d-md-block">
+                        <div class="header-btn d-inline-flex">
+                            <a href="contact.html" class="btn-default">get in touch</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 col-md-6" style="font-size: 14px !important;">
+
+                    <div class="row px-md-5 px-2">
+                        <div class="col-md-6 col-5 ps-md-5 mb-4 mb-md-0">
+
+                            <!-- Footer Contact Information Start -->
+
+                            <div class="footer-contact-info mb-3"
+                                style=" border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                <h3 class="mb-1">Company</h3>
+                            </div>
+
+                            <!-- Footer Contact Information End -->
+
+                            <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                <ul class="d-flex flex-column text-start">
+                                    <li style="width: 100%;"><a href="index.html">Home</a></li>
+                                    <li style="width: 100%;"><a href="about.html">About</a></li>
+                                    <li style="width: 100%;"><a href="contact.html">Contact</a></li>
+                                    <li style="width: 100%;"><a href="product.html">Products</a></li>
+                                    <li style="width: 100%;"><a href="index.html#industries">Industries</a></li>
+                                    <!-- <li style="width: 100%;"><a href="blog.html">Case Studies</a></li>
+                                    <li style="width: 100%;"><a href="contact.html">Careers</a></li>
+                                    <li style="width: 100%;"><a href="contact.html">Company Overview</a></li> -->
+                                </ul>
+                            </div>
+
+                        </div>
+
+                        <div class="col-md-6 col-7 pe-md-5">
+
+                            <!-- Footer Contact Information Start -->
+
+                            <div class="footer-contact-info mb-3"
+                                style=" border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                <h3 class="mb-1">Solutions</h3>
+                            </div>
+
+                            <!-- Footer Contact Information End -->
+
+                            <!-- Footer Menu Start -->
+
+                            <!-- Footer Menu Start -->
+
+                            <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                <ul class="d-flex flex-column text-start">
+                                    <li style="width: 100%;"><a href="vehicle-health-monitoring-and-iot.html">Vehicle Tracking & IoT</a></li>
+                                    <li style="width: 100%;"><a href="system-integration.html">System Integration</a></li>
+                                    <li style="width: 100%;"><a href="web-app-solution.html">Web App Development</a></li>
+                                    <li style="width: 100%;"><a href="mobile-app-solution.html">Mobile App Development</a></li>
+                                    <li style="width: 100%;"><a href="consulting-solution.html">IT Consulting Solution</a></li>
+                                    <li style="width: 100%;"><a href="crm-solution.html">CRM Development</a></li>
+                                    <li style="width: 100%;"><a href="erp-solution.html">ERP Development</a></li>
+                                    <li style="width: 100%;"><a href="ai-dashcam.html">AI Dashcam</a></li>
+                                    <li style="width: 100%;"><a href="ai-mdvr.html">AI MDVR</a></li>
+                                    <li style="width: 100%;"><a href="360-vision.html">AI 360° Vision Systems</a></li>
+                                </ul>
+                            </div>
+
+                            <!-- Footer Menu End -->
+
+                            <!-- Footer Menu End -->
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-3">
+
+                    <div class="row">
+
+                        <!-- Footer Contact Information Start -->
+                        <div class="footer-contact-info">
+                            <h3 class="mb-2">Contact Information</h3>
+
+                            <div class="contact-info-body mb-3" style="align-items: flex-start;">
+
+                                <div class="icon-box me-2 mt-1" style="width: 30px; height: 30px; border: none;">
+                                    <img style="width: 18px; height: 18px;" src="images/icon-location.svg" alt="">
+                                </div>
+                                <div>
+                                    <!-- <h1 class="p-2" style="color: rgb(255, 255, 255); font-size: 0.8rem; 
+                                                line-height: 15px; background-color: rgba(255, 255, 255, 0.083); border-radius: 5px;">
+                                        <span style="background-clip: text; -webkit-text-fill-color: transparent;
+                                        background-image: linear-gradient(267.43deg, var(--accent-color) 4.95%, var(--dark-color) 97.92%);  font-size: 13px; text-decoration: underline;"> Head Office </span> <br>
+                                        1116 Gera Imperium Rise, <br>
+                                        Opp to Wipro Circle, Hinjewadi Phase 2, <br>
+                                        Pune - 411057
+                                    </h1> -->
+                                    <a href="https://www.google.com/maps/place/Nuevas+Technologies+Pvt.+Ltd/data=!4m7!3m6!1s0x3bc2b8c9a4894ecb:0xa12daa5b17e07105!8m2!3d18.59643!4d73.7187876!16s%2Fg%2F11h0d0zbc!19sChIJy06JpMm4wjsRBXHgF1uqLaE" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">
+                                    <h1 class="mt-0 p-0" 
+                                        style="color: white; font-size: 0.8rem; text-decoration: none;">
+                                    <span style="background-clip: text; -webkit-text-fill-color: transparent;
+                                        background-image: linear-gradient(267.43deg, var(--accent-color) 4.95%, var(--dark-color) 97.92%);  font-size: 13px; text-decoration: underline;">
+                                        Corporate Office
+                                        </span> <br>
+                                        <span style="font-size: 14px; font-weight: 350;">1116 Gera Imperium Rise, <br>
+                                        Opp to Wipro Circle, Hinjewadi Phase 2, <br>
+                                        Pune - 411057</span>
+                                    </h1>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Footer Contact Information End -->
+
+                        <div class="row mb-4">
+                            <!-- Footer Contact Information Start -->
+
+                            <div class="footer-contact-info">
+
+                                <!-- <h3 class="mb-1">Contact</h3> -->
+                                <div class="contact-info-body mb-3">
+                                    <div class="icon-box me-2" style="width: 30px; height: 30px; border: none;">
+                                        <img style="width: 18px; height: 18px;" src="images/icon-mail.svg" alt="">
+                                    </div>
+                                    <!-- <div class="contact-info-title">
+                                        <h3>info@nuevastech.com</h3>
+                                    </div> -->
+                                    <a href="mailto:info@nuevastech.com" style="color: white; font-size: 14px; text-decoration: none;">info@nuevastech.com</a>
+                                </div>
+
+
+
+                                <div class="contact-info-body">
+
+                                    <div class="icon-box me-2" style="width: 30px; height: 30px; border: none;">
+                                        <img style="width: 18px; height: 18px;" src="images/icon-phone.svg" alt="">
+                                    </div>
+
+                                    <!-- <div class="contact-info-title">
+                                        <h3>info@nuevastech.com</h3>
+                                    </div> -->
+                                    <a href="tel:+919665555777" style="color: white; font-size: 14px; text-decoration: none;">966 5555 777</a>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Footer Contact Information End -->
+
+                        </div>
+
+
+
+                        <div class="row">
+                            <!-- Footer Contact Information Start -->
+                            <div class="footer-contact-info">
+                                <h3 class="mb-0">Follow Us</h3>
+                            </div>
+                            <!-- Footer Contact Information End -->
+
+                        </div>
+
+                        <!-- Footer Contact Information End -->
+
+
+
+                        <!-- Footer Social Link Start -->
+
+                        <div class="row">
+                            <div class="col-md-12 col-6 pe-0">
+                                <div class="footer-social-links m-0">
+                                    <ul>
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://in.pinterest.com/nuevastech/" target="_blank" rel="noopener noreferrer"><i
+                                                    style="color: var(--accent-color);"
+                                                    class="fa-brands fa-pinterest-p"></i></a></li>
+
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://x.com/Nuevas_tech" target="_blank" rel="noopener noreferrer"><i
+                                                    style="color: var(--accent-color);"
+                                                    class="fa-brands fa-x-twitter"></i></a></li>
+
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://in.linkedin.com/company/nuevas-technologies-pvt-ltd" target="_blank" rel="noopener noreferrer"><i
+                                                    style="color: var(--accent-color);"
+                                                    class="fa-brands fa-linkedin-in"></i></a></li>
+
+                                        <li><a style="width: 25px; height: 25px; border: none;" href="https://www.instagram.com/accounts/login/?next=%2Fnuevastechnologies123%2F&source=omni_redirect" target="_blank" rel="noopener noreferrer"><i
+                                                    style="color: var(--accent-color);"
+                                                    class="fa-brands fa-instagram"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Footer Social Link End -->
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="row footer-copyright m-0 mt-4 p-0 pt-3">
+                <div class="footer-menu col-md-9 col-12">
+                    <ul class="footer-policy-links">
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-condition.html">Terms and Conditions</a></li>
+                        <li><a href="cancellation-policy.html">Cancellation & Refund Policy</a></li>
+                        <li><a href="shippingdeliverypolicy.html">Shipping & Delivery Policy</a></li>
+                    </ul>
+
+                </div>
+
+                <div class=" col-md-3 col-12">
+                    <p class="text-white" >© 2026 Nuevastech. All rights reserved.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </footer>
+    <!-- Footer End -->
+        
+    <!-- Jquery Library File -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap js file -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- Validator js file -->
+    <script src="js/validator.min.js"></script>
+    <!-- SlickNav js file -->
+    <script src="js/jquery.slicknav.js"></script>
+    <!-- Swiper js file -->
+    <script src="js/swiper-bundle.min.js"></script>
+    <!-- Counter js file -->
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <!-- Magnific js file -->
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <!-- SmoothScroll -->
+    <script src="js/SmoothScroll.js"></script>
+    <!-- Parallax js -->
+    <script src="js/parallaxie.js"></script>
+    <!-- MagicCursor js file -->
+    <script src="js/gsap.min.js"></script>
+    <script src="js/magiccursor.js"></script>
+    <!-- Text Effect js file -->
+    <script src="js/SplitText.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <!-- YTPlayer js File -->
+    <script src="js/jquery.mb.YTPlayer.min.js"></script>
+    <!-- Wow js file -->
+    <script src="js/wow.js"></script>
+    <!-- Main Custom js file -->
+    <script src="js/function.js"></script>
+    <script>
+        (function resetCategoryListScroll() {
+            function setToTop() {
+                var categoryList = document.querySelector('.page-service-single .service-catagery-list ul');
+                if (categoryList) {
+                    categoryList.scrollTop = 0;
+                }
+            }
+
+            function forceTopOnLoad() {
+                setToTop();
+                // Some scripts/layout shifts run after load and can reapply old scroll.
+                setTimeout(setToTop, 80);
+                setTimeout(setToTop, 240);
+                setTimeout(setToTop, 500);
+            }
+
+            window.addEventListener('load', forceTopOnLoad);
+            window.addEventListener('pageshow', forceTopOnLoad);
+        })();
+    </script>
+</body>
+</html>

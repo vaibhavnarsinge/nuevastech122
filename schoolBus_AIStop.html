@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <title>GPS Tracking Devices & Fleet Management Products | Nuevas Technologies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/x-icon" href="images/favicon/nuevasFavicon.png">
+    <link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+    <link href="css/slicknav.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <link href="css/all.css" rel="stylesheet" media="screen">
+    <link href="css/animate.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/mousecursor.css">
+    <link href="css/custom.css" rel="stylesheet" media="screen">
+
+    <style>
+        .page-header {
+            background-image: url('assets/SolutionImagesNew/productpage.avif');
+        }
+
+        :root {
+            --g: #2ECC71;
+            --g-dark: #27ae60;
+            --g-pale: #f0faf4;
+            --navy: #0d1f1a;
+            --text: #1c2b22;
+            --soft: #4a6057;
+            --muted: #869c91;
+            --border: #dde8e3;
+            --bg: #f0f2ee;
+            --white: #ffffff;
+            --r: 12px;
+            --r-lg: 20px;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Fustat', sans-serif; background: var(--bg); color: var(--text); }
+
+        .pp-section { padding: 80px 6%; }
+        .pp-section.white-bg { background: var(--white); }
+
+        .pp-tag {
+            display: inline-flex; align-items: center; gap: 7px;
+            font-size: 11px; font-weight: 700; letter-spacing: 2.5px;
+            text-transform: uppercase; color: var(--g-dark); margin-bottom: 16px;
+        }
+        .pp-tag::before { content: '//'; color: var(--g); font-weight: 900; }
+
+        .pp-h2 {
+            font-size: clamp(28px, 4vw, 44px); font-weight: 700;
+            color: var(--text); line-height: 1.15; margin-bottom: 20px;
+        }
+        .pp-h2 em { font-style: normal; color: var(--g); }
+
+        .pp-body { font-size: 15px; color: var(--soft); line-height: 1.8; }
+        .pp-body.wide { max-width: 100%; }
+
+        /* HERO */
+        .pp-hero {
+            padding: 72px 6% 80px; background: var(--white);
+            display: grid; grid-template-columns: 1fr 1fr;
+            gap: 64px; align-items: center;
+        }
+        @media(max-width:860px) { .pp-hero { grid-template-columns: 1fr; gap: 40px; } }
+
+        .model-pill {
+            display: inline-block; background: var(--navy); color: var(--white);
+            font-size: 10px; font-weight: 700; letter-spacing: 2px;
+            text-transform: uppercase; padding: 5px 14px; border-radius: 30px; margin-bottom: 20px;
+        }
+
+        .pp-hero-left h1 {
+            font-size: clamp(30px, 4vw, 48px); font-weight: 800;
+            color: var(--text); line-height: 1.1; margin-bottom: 18px;
+        }
+        .pp-hero-left h1 em { font-style: normal; color: var(--g); }
+        .pp-hero-left p { font-size: 15.5px; color: var(--soft); line-height: 1.75; margin-bottom: 28px; }
+
+        .pp-hero-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+        .pp-badge {
+            display: inline-flex; align-items: center; gap: 5px;
+            background: var(--g-pale); border: 1px solid rgba(46,204,113,.25);
+            color: #1a5e35; font-size: 12px; font-weight: 600;
+            padding: 5px 13px; border-radius: 30px;
+        }
+        .pp-badge::before { content: '✓'; color: var(--g); font-size: 11px; }
+
+        .pp-img-main {
+            width: 100%; border-radius: var(--r-lg); overflow: hidden;
+            display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 20px 60px rgba(13,31,26,.12); height: 380px;
+            background: var(--g-pale); border: 1px solid var(--border);
+        }
+        .pp-img-main img { width: 100%; height: 100%; object-fit: contain; padding: 28px; }
+
+        /* SPECS STRIP */
+        .pp-specs-strip {
+            background: linear-gradient(135deg, #1f7e7e, #0a272b);
+            margin-inline: 40px; border-radius: 24px; overflow: hidden;
+            padding: 24px 4%; display: grid;
+            grid-template-columns: repeat(4, 1fr); gap: 0;
+        }
+        @media(max-width:800px) { .pp-specs-strip { grid-template-columns: 1fr 1fr; margin-inline: 16px; } }
+        @media(max-width:480px) { .pp-specs-strip { grid-template-columns: 1fr; } }
+
+        .pp-strip-item {
+            padding: 18px 20px; display: flex; flex-direction: column;
+            align-items: flex-start; gap: 4px;
+            border-right: 1px solid rgba(255,255,255,.06);
+            border-bottom: 1px solid rgba(255,255,255,.06);
+            transition: background .2s; min-height: 140px;
+        }
+        .pp-strip-item:hover { background: rgba(46,204,113,.05); }
+        .pp-strip-item:nth-child(4n) { border-right: none; }
+        .pp-strip-item:nth-last-child(-n+4) { border-bottom: none; }
+
+        .pp-strip-item .si-icon {
+            width: 38px; height: 38px; border-radius: 8px;
+            background: rgb(20 22 23 / 93%); display: flex;
+            align-items: center; justify-content: center; font-size: 20px; margin-bottom: 4px;
+        }
+        .pp-strip-item .si-lbl {
+            font-size: 9px; font-weight: 700; letter-spacing: 1.3px;
+            text-transform: uppercase; color: rgba(255,255,255,.45); margin-bottom: 2px;
+        }
+        .pp-strip-item .si-val { font-size: 15px; font-weight: 700; color: var(--white); line-height: 1.3; }
+
+        /* TWO-COL */
+        .pp-two-col {
+            padding: 80px 6%; display: grid;
+            grid-template-columns: 1fr 1fr; gap: 72px; align-items: center;
+        }
+        @media(max-width:860px) { .pp-two-col { grid-template-columns: 1fr; gap: 40px; } }
+
+        /* CHECKLIST */
+        .pp-checklist { list-style: none; margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+        .pp-checklist li {
+            display: flex; align-items: flex-start; gap: 12px;
+            font-size: 14.5px; color: var(--soft); line-height: 1.55;
+        }
+        .pp-checklist li::before {
+            content: '✓'; width: 22px; height: 22px; border-radius: 6px;
+            background: var(--g-pale); border: 1px solid rgba(46,204,113,.3);
+            color: var(--g-dark); font-size: 11px; font-weight: 800;
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0; margin-top: 1px;
+        }
+
+        /* HOW IT WORKS — numbered steps */
+        .pp-steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px; margin-top: 28px;
+        }
+        @media(max-width:900px) { .pp-steps-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media(max-width:500px) { .pp-steps-grid { grid-template-columns: 1fr; } }
+
+        .pp-step-card {
+            background: var(--white); border: 1px solid var(--border);
+            border-radius: var(--r); padding: 28px 22px;
+            position: relative; overflow: hidden; transition: all .2s;
+        }
+        .pp-step-card::before {
+            content: ''; position: absolute; top: 0; left: 0;
+            width: 4px; height: 100%; background: var(--g);
+        }
+        .pp-step-card:hover {
+            border-color: var(--g); transform: translateY(-3px);
+            box-shadow: 0 8px 28px rgba(46,204,113,.09);
+        }
+        .pp-step-card .sc-num {
+            font-size: 48px; font-weight: 800; line-height: 1;
+            color: #12d279; margin-bottom: 12px;
+            font-family: 'Fustat', sans-serif;
+        }
+        .pp-step-card .sc-title { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 10px; }
+        .pp-step-card .sc-desc { font-size: 13.5px; color: var(--soft); line-height: 1.65; }
+
+        /* FEAT CARDS */
+        .pp-feat-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px; margin-top: 24px;
+        }
+        @media(max-width:900px) { .pp-feat-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media(max-width:500px) { .pp-feat-grid { grid-template-columns: 1fr; } }
+
+        .pp-feat-card {
+            background: var(--white); border: 1px solid var(--border);
+            border-radius: var(--r); padding: 22px 20px; transition: all .2s;
+        }
+        .pp-feat-card:hover {
+            border-color: var(--g); transform: translateY(-3px);
+            box-shadow: 0 8px 28px rgba(46,204,113,.09);
+        }
+        .pp-feat-card .fc-icon { font-size: 26px; margin-bottom: 12px; }
+        .pp-feat-card .fc-name { font-size: 14.5px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+        .pp-feat-card .fc-desc { font-size: 13px; color: var(--soft); line-height: 1.6; }
+
+        /* ALERT GRID */
+        .pp-alert-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px; margin-top: 24px;
+        }
+        @media(max-width:900px) { .pp-alert-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media(max-width:500px) { .pp-alert-grid { grid-template-columns: 1fr; } }
+
+        .pp-alert-card {
+            background: var(--white); border: 1px solid var(--border);
+            border-radius: var(--r); padding: 16px 18px;
+            display: flex; align-items: flex-start; gap: 12px; transition: all .2s;
+        }
+        .pp-alert-card:hover {
+            border-color: var(--g); transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(46,204,113,.1);
+        }
+        .pp-alert-card .ac-icon {
+            width: 36px; height: 36px; border-radius: 8px; background: var(--g-pale);
+            display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0;
+        }
+        .pp-alert-card .ac-name { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+        .pp-alert-card .ac-cat { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--g-dark); }
+
+        /* MODEL CARDS */
+        .pp-model-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px; margin-top: 28px;
+        }
+        @media(max-width:860px) { .pp-model-grid { grid-template-columns: 1fr; } }
+
+        .pp-model-card {
+            background: var(--white); border: 1px solid var(--border);
+            border-radius: var(--r-lg); padding: 32px 28px;
+            transition: all .2s; position: relative; overflow: hidden;
+        }
+        .pp-model-card::after {
+            content: ''; position: absolute; bottom: 0; left: 0;
+            width: 100%; height: 4px; background: var(--g);
+        }
+        .pp-model-card:hover {
+            border-color: var(--g); transform: translateY(-4px);
+            box-shadow: 0 12px 36px rgba(46,204,113,.12);
+        }
+        .pp-model-card .mc-badge {
+            display: inline-block; background: var(--navy); color: var(--white);
+            font-size: 10px; font-weight: 700; letter-spacing: 2px;
+            text-transform: uppercase; padding: 4px 12px; border-radius: 20px; margin-bottom: 16px;
+        }
+        .pp-model-card .mc-name { font-size: 22px; font-weight: 800; color: var(--text); margin-bottom: 8px; }
+        .pp-model-card .mc-sub { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+        .pp-model-card ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .pp-model-card ul li { font-size: 13.5px; color: var(--soft); display: flex; align-items: flex-start; gap: 8px; }
+        .pp-model-card ul li::before {
+            content: '→'; color: var(--g); font-weight: 700; flex-shrink: 0;
+        }
+
+        /* TABLE */
+        .pp-table-wrap {
+            border-radius: var(--r-lg); overflow: hidden;
+            box-shadow: 0 4px 24px rgba(13,31,26,.07);
+            border: 1px solid var(--border); margin-top: 24px;
+        }
+        .pp-table { width: 100%; border-collapse: collapse; }
+        .pp-table tr { border-bottom: 1px solid var(--border); }
+        .pp-table tr:last-child { border-bottom: none; }
+        .pp-table tr:hover td { background: var(--g-pale) !important; }
+        .pp-table td { padding: 13px 20px; font-size: 14px; vertical-align: top; }
+        .pp-table td:first-child {
+            font-weight: 700; color: var(--soft); width: 40%;
+            background: #fafcfa; border-right: 1px solid var(--border);
+        }
+        .pp-table td:last-child { color: var(--text); font-weight: 500; }
+
+        /* IFACE CHIPS */
+        .pp-iface-grid { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+        .pp-iface-chip {
+            display: flex; align-items: center; gap: 8px; background: var(--white);
+            border: 1px solid var(--border); border-radius: 30px; padding: 8px 16px;
+            font-size: 13px; font-weight: 600; color: var(--text); transition: all .2s;
+        }
+        .pp-iface-chip:hover { border-color: var(--g); background: var(--g-pale); }
+        .pp-iface-chip .ic-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--g); flex-shrink: 0; }
+
+        /* NOTE */
+        .pp-note {
+            margin-top: 16px;
+            background: linear-gradient(135deg, #f3fff7, #ebfff4);
+            border: 1px solid rgba(46,204,113,.18);
+            border-left: 5px solid #2ecc71;
+            border-radius: 16px; padding: 14px 18px;
+            font-size: 14px; line-height: 1.7; color: #234;
+        }
+        .pp-note strong { color: #11a75c; }
+
+        /* APP TAGS */
+        .pp-app-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+        .pp-app-tag {
+            background: var(--navy); color: var(--white);
+            font-size: 12px; font-weight: 600; padding: 6px 16px;
+            border-radius: 30px; letter-spacing: .5px;
+        }
+
+        /* CTA */
+        .pp-cta {
+            background: var(--navy); border-radius: var(--r-lg);
+            margin: 0 6% 80px; padding: 52px 48px;
+            display: flex; align-items: center; justify-content: space-between;
+            gap: 28px; flex-wrap: wrap; position: relative; overflow: hidden;
+        }
+        .pp-cta::before {
+            content: ''; position: absolute; right: -60px; top: -60px;
+            width: 280px; height: 280px; border-radius: 50%;
+            background: radial-gradient(circle, rgba(46,204,113,.12) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .pp-cta .cta-text h3 { font-size: 26px; font-weight: 800; color: white; margin-bottom: 6px; }
+        .pp-cta .cta-text p { font-size: 14px; color: rgba(255,255,255,.6); }
+        .pp-cta-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+
+        .btn-g {
+            background: var(--g); color: white; padding: 13px 30px;
+            border-radius: 30px; font-size: 14px; font-weight: 700;
+            text-decoration: none; display: inline-flex; align-items: center;
+            gap: 8px; transition: background .2s, transform .2s; white-space: nowrap;
+        }
+        .btn-g:hover { background: var(--g-dark); transform: translateY(-1px); color: white; }
+
+        @media(max-width:640px) {
+            .pp-section { padding: 56px 5%; }
+            .pp-specs-strip { grid-template-columns: 1fr 1fr; }
+            .pp-cta { padding: 36px 28px; margin: 0 5% 60px; }
+        }
+    </style>
+</head>
+
+<body class="active-sticky-header">
+
+    <!-- HEADER -->
+    <header class="main-header header-scroll-effect">
+        <div class="header-sticky">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="./" style="width: 25%;">
+                        <img src="images/logo/nuevasVCOLORlogo.png" alt="Logo" style="width: 45%;">
+                    </a>
+                    <div class="collapse navbar-collapse main-menu">
+                        <div class="nav-menu-wrapper">
+                            <ul class="navbar-nav mr-auto" id="menu">
+                                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                                <li class="nav-item submenu"><a class="nav-link active" href="product.html">Products</a>
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#bike-tracker">Bike Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#pet-tracker">Pet Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#car-tracker">Car Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#kids-tracker">Kids Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#assets-tracker">Assets Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#container-tracker">Container Tracker</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#rfid-system">RFID System</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-dashcam">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#ai-mdvr">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="product.html#vision-360-system">360° Vision System</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item submenu"><a class="nav-link" href="#">Solutions</a>
+                                    <ul>
+                                        <li class="nav-item"><a class="nav-link" href="vehicle-health-monitoring-and-iot.html">Vehicle Health Monitoring &amp; IoT</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="system-integration.html">System Integration</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="web-app-solution.html">Web App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="mobile-app-solution.html">Mobile App Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="consulting-solution.html">IT Consulting Solutions</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="crm-solution.html">CRM Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="erp-solution.html">ERP Development</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-dashcam.html">AI Dashcam</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="ai-mdvr.html">AI MDVR</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="360-vision.html">AI 360° Vision Systems</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="header-btn d-inline-flex">
+                            <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn" style="padding: 10px 54px 10px 20px !important;">Login</a>
+                        </div>
+                    </div>
+                    <div class="header-mobile-actions d-flex align-items-center">
+                        <a href="https://www.nuevastech.com/LoginPage.aspx" target="_blank" class="btn-default login-btn mobile-login-btn">Login</a>
+                        <div class="navbar-toggle"></div>
+                    </div>
+                </div>
+            </nav>
+            <div class="responsive-menu"></div>
+        </div>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header bg-section parallaxie">
+        <div class="page-header-box">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="page-header-content">
+                            <h1 class="wow fadeInUp"><span>School Bus AI Stop <br>Arm Camera System</span></h1>
+                            <nav class="wow fadeInUp" data-wow-delay="0.25s">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a href="./">Home</a></li>
+                                    <li class="breadcrumb-item"><a href="product.html">Products</a></li>
+                                </ol>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 1 — HERO -->
+    <section class="pp-hero white-bg">
+        <div class="pp-hero-left">
+            <div class="model-pill">Models: DV456 · FHD38 · FHD38XS — STONKAM Stop Arm AI Camera</div>
+            <h1>
+School Bus<em> AI Stop Arm</em> Camera System</h1>
+            <p>STONKAM's School Bus Safety AI Stop Arm Camera System automatically records violation videos during stop arm activation and uploads evidence to the management platform. It supports multi-lane monitoring from the stop-arm side perspective, clearly capturing violator vehicle characteristics and license plate information under complex conditions — effectively helping reduce illegal passing and ensuring student boarding and alighting safety.</p>
+            <div class="pp-hero-badges">
+                <span class="pp-badge">Auto Violation Recording</span>
+                <span class="pp-badge">License Plate Capture</span>
+                <span class="pp-badge">Multi-Lane Monitoring</span>
+                <span class="pp-badge">AI Evidence Upload</span>
+                <span class="pp-badge">Stop Arm Triggered</span>
+                <span class="pp-badge">HD / FHD Resolution</span>
+                <span class="pp-badge">Cloud Platform Upload</span>
+                <span class="pp-badge">Student Safety Focus</span>
+            </div>
+        </div>
+        <div class="pp-hero-right">
+            <div class="pp-img-main">
+                <img src="assets/product/SchoolBusAIStopArmCameraSystem.jpg" alt="STONKAM School Bus AI Stop Arm Camera System"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div style="display:none; flex-direction:column; align-items:center; gap:12px; width:100%; height:100%; justify-content:center;">
+                    <div style="width:72px;height:72px;border-radius:16px;border:2px dashed rgba(46,204,113,.4);display:flex;align-items:center;justify-content:center;font-size:28px;color:var(--g);opacity:.5;">🚌</div>
+                    <div style="font-size:13px;font-weight:600;color:var(--muted);">Product Image — DV456 / FHD38</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEY SPECS STRIP -->
+    <div class="pp-specs-strip">
+        <div class="pp-strip-item">
+            <div class="si-icon">📷</div>
+            <div class="si-lbl">Camera Resolution</div>
+            <div class="si-val">FHD 1080P / 2K / 4K Options</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">🚦</div>
+            <div class="si-lbl">Trigger</div>
+            <div class="si-val">Auto — Stop Arm Activation</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">🪪</div>
+            <div class="si-lbl">AI Detection</div>
+            <div class="si-val">License Plate Recognition</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">📡</div>
+            <div class="si-lbl">Connectivity</div>
+            <div class="si-val">4G / WiFi Cloud Upload</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">👁️</div>
+            <div class="si-lbl">Monitoring Range</div>
+            <div class="si-val">Multi-Lane Side View</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">☀️</div>
+            <div class="si-lbl">Low Light</div>
+            <div class="si-val">WDR + IR Night Vision</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">💾</div>
+            <div class="si-lbl">Storage</div>
+            <div class="si-val">SD Card + Cloud Backup</div>
+        </div>
+        <div class="pp-strip-item">
+            <div class="si-icon">🏫</div>
+            <div class="si-lbl">Application</div>
+            <div class="si-val">School Bus Fleet Safety</div>
+        </div>
+    </div>
+
+    <!-- SECTION 2 — HOW IT WORKS -->
+    <section class="pp-section white-bg">
+        <div class="pp-tag">How It Works</div>
+        <h2 class="pp-h2">4-Step Automated<br><em>Violation Capture Process</em></h2>
+        <p class="pp-body">The system operates fully automatically — no driver action required. From stop arm activation to cloud evidence upload, every step is handled intelligently.</p>
+        <div class="pp-steps-grid">
+            <div class="pp-step-card">
+                <div class="sc-num">01</div>
+                <div class="sc-title">Stop Arm Activated — Camera Auto-On</div>
+                <div class="sc-desc">When the stop arm is deployed, the camera system instantly powers on and begins monitoring the surrounding lanes for approaching vehicles.</div>
+            </div>
+            <div class="pp-step-card">
+                <div class="sc-num">02</div>
+                <div class="sc-title">HD Real-Time Monitoring &amp; Recording</div>
+                <div class="sc-desc">The system continuously captures HD video of oncoming traffic, retaining footage clips of any vehicle that illegally passes or overtakes the stopped school bus.</div>
+            </div>
+            <div class="pp-step-card">
+                <div class="sc-num">03</div>
+                <div class="sc-title">Vehicle &amp; License Plate Capture</div>
+                <div class="sc-desc">From the side-view perspective, the AI captures full vehicle characteristics and license plate information clearly across multiple lanes — even under challenging lighting conditions.</div>
+            </div>
+            <div class="pp-step-card">
+                <div class="sc-num">04</div>
+                <div class="sc-title">Automatic Evidence Upload</div>
+                <div class="sc-desc">Violation evidence is automatically uploaded to the management platform for centralized collection, review, and enforcement — no manual intervention needed.</div>
+            </div>
+        </div>
+        <div class="pp-note" style="margin-top:28px;">
+            <strong>Fully automated workflow:</strong> From camera activation to cloud upload, the entire process runs automatically the moment the stop arm is deployed.
+        </div>
+    </section>
+
+    <!-- SECTION 3 — KEY FEATURES -->
+    <section class="pp-section" style="background:var(--bg);">
+        <div class="pp-tag">Key Features</div>
+        <h2 class="pp-h2">Intelligent Safety<br><em>Capabilities</em></h2>
+        <p class="pp-body">Purpose-built for school bus enforcement — combining AI vision, automatic triggering, and cloud connectivity in one compact system.</p>
+        <div class="pp-feat-grid">
+            <div class="pp-feat-card">
+                <div class="fc-icon">🤖</div>
+                <div class="fc-name">AI-Powered License Plate Recognition</div>
+                <div class="fc-desc">Deep learning algorithms identify and capture license plate data from violating vehicles across multiple lanes with high accuracy in real time.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">⚡</div>
+                <div class="fc-name">Instant Stop Arm Trigger</div>
+                <div class="fc-desc">Camera activation is synchronized directly with the stop arm mechanism — zero delay from deployment to active recording.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">🌐</div>
+                <div class="fc-name">Multi-Lane Side Coverage</div>
+                <div class="fc-desc">Wide-angle side-view optics monitor multiple traffic lanes simultaneously, ensuring no violation escapes capture regardless of lane position.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">☁️</div>
+                <div class="fc-name">Automatic Cloud Evidence Upload</div>
+                <div class="fc-desc">Violation clips and license plate data are instantly uploaded via 4G/WiFi to the centralized management platform for review and enforcement action.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">🌙</div>
+                <div class="fc-name">WDR &amp; IR Night Vision</div>
+                <div class="fc-desc">Wide Dynamic Range imaging combined with infrared illumination ensures clear, usable footage in low-light, glare, and nighttime conditions.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">🔒</div>
+                <div class="fc-name">Tamper-Evident Evidence Chain</div>
+                <div class="fc-desc">Timestamped, GPS-tagged recordings create a legally admissible evidence chain suitable for traffic authority enforcement proceedings.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">📊</div>
+                <div class="fc-name">Centralized Fleet Dashboard</div>
+                <div class="fc-desc">All violation data across the entire school bus fleet is aggregated in one management platform — enabling fleet-wide oversight and reporting.</div>
+            </div>
+            <div class="pp-feat-card">
+                <div class="fc-icon">🔧</div>
+                <div class="fc-name">Compact Easy Installation</div>
+                <div class="fc-desc">The compact weatherproof housing mounts directly onto the stop arm assembly with minimal wiring — compatible with most standard school bus stop arm designs.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4 — AI DETECTION CAPABILITIES -->
+    <section class="pp-section white-bg">
+        <div class="pp-tag">AI Detection</div>
+        <h2 class="pp-h2">What the System<br><em>Detects &amp; Records</em></h2>
+        <p class="pp-body">The AI vision engine captures comprehensive evidence of every passing violation — vehicle type, plate, speed, and lane position.</p>
+        <div class="pp-alert-grid">
+            <div class="pp-alert-card"><div class="ac-icon">🪪</div><div><div class="ac-cat">AI Vision</div><div class="ac-name">License Plate Number Capture</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">🚗</div><div><div class="ac-cat">AI Vision</div><div class="ac-name">Vehicle Type Classification</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">🛣️</div><div><div class="ac-cat">AI Vision</div><div class="ac-name">Multi-Lane Traffic Monitoring</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">🎥</div><div><div class="ac-cat">Recording</div><div class="ac-name">HD Violation Video Clip</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">🕐</div><div><div class="ac-cat">Data</div><div class="ac-name">Timestamp &amp; Duration Logging</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">📍</div><div><div class="ac-cat">Data</div><div class="ac-name">GPS Location &amp; Route Tagging</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">📸</div><div><div class="ac-cat">Evidence</div><div class="ac-name">Auto Snapshot of Violator</div></div></div>
+            <div class="pp-alert-card"><div class="ac-icon">📤</div><div><div class="ac-cat">Upload</div><div class="ac-name">4G/WiFi Instant Upload to Platform</div></div></div>
+        </div>
+    </section>
+
+    <!-- SECTION 5 — MODEL VARIANTS -->
+    <section class="pp-section" style="background:var(--bg);">
+        <div class="pp-tag">Model Variants</div>
+        <h2 class="pp-h2">Three Models for<br><em>Every Requirement</em></h2>
+        <p class="pp-body">Choose the variant that best matches your resolution needs, installation constraints, and connectivity requirements.</p>
+        <div class="pp-model-grid">
+            <div class="pp-model-card">
+                <div class="mc-badge">Model 01</div>
+                <div class="mc-name">DV456</div>
+                <div class="mc-sub">Standard AI Stop Arm DVR Camera</div>
+                <ul>
+                    <li>Full HD 1080P recording</li>
+                    <li>Built-in AI license plate recognition</li>
+                    <li>Stop arm trigger integration</li>
+                    <li>4G / WiFi cloud upload</li>
+                    <li>SD card local storage</li>
+                    <li>GPS tagging and timestamp</li>
+                </ul>
+            </div>
+            <div class="pp-model-card">
+                <div class="mc-badge">Model 02</div>
+                <div class="mc-name">FHD38</div>
+                <div class="mc-sub">Full HD Wide-Angle Stop Arm Camera</div>
+                <ul>
+                    <li>Full HD 1080P + wider FOV</li>
+                    <li>Enhanced WDR for high-contrast scenes</li>
+                    <li>IR night vision for low-light capture</li>
+                    <li>Direct stop arm wiring interface</li>
+                    <li>Dual SD card storage slots</li>
+                    <li>Rugged IP67 weatherproof housing</li>
+                </ul>
+            </div>
+            <div class="pp-model-card">
+                <div class="mc-badge">Model 03</div>
+                <div class="mc-name">FHD38XS</div>
+                <div class="mc-sub">Compact Ultra-Slim Stop Arm Camera</div>
+                <ul>
+                    <li>Ultra-slim form factor for tight arm mounts</li>
+                    <li>Full HD 1080P high-sensitivity sensor</li>
+                    <li>Integrated IR LEDs for night enforcement</li>
+                    <li>Lightweight — minimal arm load</li>
+                    <li>Same AI platform compatibility</li>
+                    <li>Ideal for retrofit installations</li>
+                </ul>
+            </div>
+        </div>
+        <div class="pp-note" style="margin-top:28px;">
+            <strong>Platform compatible:</strong> All three models work with the same centralized management platform — mix and match across your fleet without changing your back-end system.
+        </div>
+    </section>
+
+    <!-- SECTION 6 — FULL SPECS TABLE -->
+    <section class="pp-two-col pp-section white-bg">
+        <div>
+            <div class="pp-tag">Specifications</div>
+            <h2 class="pp-h2">Full Technical<br><em>Specifications</em></h2>
+            <p class="pp-body">Complete datasheet for the STONKAM School Bus Safety AI Stop Arm Camera System.</p>
+            <div style="margin-top:28px;display:flex;flex-direction:column;gap:14px;">
+                <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:20px;">🎥</span><div><div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Resolution</div><div style="font-size:15px;font-weight:700;color:var(--text);">FHD 1080P (1920 × 1080)</div></div></div>
+                <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:20px;">📡</span><div><div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Connectivity</div><div style="font-size:15px;font-weight:700;color:var(--text);">4G LTE / WiFi 2.4G</div></div></div>
+                <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:20px;">⚡</span><div><div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Power Input</div><div style="font-size:15px;font-weight:700;color:var(--text);">12 V DC (vehicle bus)</div></div></div>
+                <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:20px;">🌡️</span><div><div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Operating Temp</div><div style="font-size:15px;font-weight:700;color:var(--text);">−20 °C to +60 °C</div></div></div>
+                <div style="display:flex;align-items:center;gap:10px;"><span style="font-size:20px;">🛡️</span><div><div style="font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;">Protection Rating</div><div style="font-size:15px;font-weight:700;color:var(--text);">IP67 Weatherproof</div></div></div>
+            </div>
+        </div>
+        <div>
+            <div class="pp-table-wrap" style="max-height:700px;overflow-y:auto;">
+                <table class="pp-table">
+                    <tbody>
+                        <tr><td>Models</td><td>DV456 / FHD38 / FHD38XS</td></tr>
+                        <tr><td>Video Resolution</td><td>FHD 1080P (1920 × 1080)</td></tr>
+                        <tr><td>Frame Rate</td><td>25 fps (PAL) / 30 fps (NTSC)</td></tr>
+                        <tr><td>Video Compression</td><td>H.264 / H.265</td></tr>
+                        <tr><td>Field of View</td><td>Wide-angle, multi-lane side coverage</td></tr>
+                        <tr><td>Night Vision</td><td>Built-in IR LEDs + WDR</td></tr>
+                        <tr><td>AI Function</td><td>License plate recognition + vehicle classification</td></tr>
+                        <tr><td>Trigger</td><td>Stop arm activation (hardware signal)</td></tr>
+                        <tr><td>Storage</td><td>Micro SD card (up to 256 GB)</td></tr>
+                        <tr><td>Cloud Upload</td><td>Automatic via 4G / WiFi</td></tr>
+                        <tr><td>Connectivity</td><td>4G LTE / WiFi 2.4 GHz</td></tr>
+                        <tr><td>GPS</td><td>Built-in GPS location tagging</td></tr>
+                        <tr><td>Power Input</td><td>DC 12 V (vehicle electrical system)</td></tr>
+                        <tr><td>Operating Temp</td><td>−20 °C to +60 °C</td></tr>
+                        <tr><td>Humidity</td><td>RH 80% MAX</td></tr>
+                        <tr><td>Protection Rating</td><td>IP67 Weatherproof &amp; Dustproof</td></tr>
+                        <tr><td>Platform Compatibility</td><td>CMSV6 / WIALON / JT808 Protocol</td></tr>
+                        <tr><td>Mobile App</td><td>iOS &amp; Android supported</td></tr>
+                        <tr><td>Web Client</td><td>Windows, Android, Mac, iOS</td></tr>
+                        <tr><td>Evidence Format</td><td>Video clip + snapshot + plate data</td></tr>
+                        <tr><td>Installation</td><td>Direct stop arm mount — no separate control box</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7 — PLATFORM & MANAGEMENT -->
+    <section class="pp-two-col pp-section" style="background:var(--bg);">
+        <div>
+            <div class="pp-tag">Platform &amp; Management</div>
+            <h2 class="pp-h2">Centralized Evidence<br><em>Management Platform</em></h2>
+            <p class="pp-body">All captured violations are automatically organized, timestamped, and accessible from the web dashboard or mobile app — enabling fast enforcement action.</p>
+            <ul class="pp-checklist">
+                <li>Real-time violation alerts pushed to dispatcher</li>
+                <li>Full violation video clip with GPS location on map</li>
+                <li>License plate snapshot attached to each event</li>
+                <li>Searchable violation history by date, route, bus ID</li>
+                <li>Exportable reports for traffic authority submission</li>
+                <li>Compatible with CMSV6, WIALON, and JT808 platforms</li>
+                <li>Admin and operator permission levels</li>
+            </ul>
+        </div>
+        <div>
+            <div class="pp-tag">Connectivity &amp; Integration</div>
+            <h2 class="pp-h2">Seamless Fleet<br><em>Integration</em></h2>
+            <ul class="pp-checklist">
+                <li>4G LTE auto-upload on stop arm trigger</li>
+                <li>WiFi sync when bus returns to depot</li>
+                <li>GPS route and location data per event</li>
+                <li>Integrates with existing school bus DVR/MDVR systems</li>
+                <li>Open API for school district system integration</li>
+                <li>Multi-bus fleet dashboard with single login</li>
+                <li>iOS and Android mobile app for field review</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SECTION 8 — APPLICATIONS -->
+    <section class="pp-section white-bg">
+        <div class="pp-tag">Applications</div>
+        <h2 class="pp-h2">Designed for<br><em>School Bus Safety</em></h2>
+        <p class="pp-body wide">Deployed by school districts, transport operators, and government authorities to enforce stop arm laws and protect students during boarding and alighting.</p>
+        <div class="pp-app-tags">
+            <div class="pp-app-tag">🏫 Public School District Fleets</div>
+            <div class="pp-app-tag">🚌 Private School Bus Operators</div>
+            <div class="pp-app-tag">🏛️ Municipal Traffic Enforcement</div>
+            <div class="pp-app-tag">👮 Law Enforcement Agencies</div>
+            <div class="pp-app-tag">🧳 Student Transport Contractors</div>
+            <div class="pp-app-tag">🛡️ Safety Compliance Auditors</div>
+            <div class="pp-app-tag">📋 Government Fleet Supervision</div>
+            <div class="pp-app-tag">🚐 Special Needs Transport</div>
+        </div>
+        <div class="pp-note" style="margin-top:28px;">
+            <strong>Legal Enforcement Ready:</strong> GPS-tagged, timestamped, and platform-uploaded evidence meets the evidentiary requirements for traffic authority enforcement proceedings in most jurisdictions.
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="pp-cta">
+        <div class="cta-text">
+            <h3>Ready to Protect Your Students?</h3>
+            <p>Contact our team to discuss fleet sizing, model selection, and platform integration for your school bus safety program.</p>
+        </div>
+        <div class="pp-cta-btns">
+            <a href="contact.html" class="btn-g">Get in touch <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="main-footer bg-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-3">
+                    <div class="about-footer">
+                        <a class="navbar-brand" href="./">
+                            <img class="footer-brand-logo" src="images/logo/nuevasVCOLORlogo.png" alt="Logo">
+                        </a>
+                    </div>
+                    <div class="accordion-body text-white mt-3">
+                        <p>"Providing advanced GPS tracking solutions through smart hardware and real-time software integration. Stay connected for updates, product innovations, and smarter ways to track what matters."</p>
+                    </div>
+                    <div class="mt-3 col-md-12 col-6 d-none d-md-block">
+                        <div class="header-btn d-inline-flex">
+                            <a href="contact.html" class="btn-default">get in touch</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6" style="font-size: 14px !important;">
+                    <div class="row px-md-5 px-2">
+                        <div class="col-md-6 col-5 ps-md-5 mb-4 mb-md-0">
+                            <div class="footer-contact-info mb-3" style="border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                <h3 class="mb-1">Company</h3>
+                            </div>
+                            <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                <ul class="d-flex flex-column text-start">
+                                    <li style="width: 100%;"><a href="index.html">Home</a></li>
+                                    <li style="width: 100%;"><a href="about.html">About</a></li>
+                                    <li style="width: 100%;"><a href="contact.html">Contact</a></li>
+                                    <li style="width: 100%;"><a href="product.html">Products</a></li>
+                                    <li style="width: 100%;"><a href="index.html#industries">Industries</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-7 pe-md-5">
+                            <div class="footer-contact-info mb-3" style="border-bottom: 1px solid #FFFFFF33; width: 100%;">
+                                <h3 class="mb-1">Solutions</h3>
+                            </div>
+                            <div class="pricing-list footer-menu" style="line-height: 1.2rem; width: 100%;">
+                                <ul class="d-flex flex-column text-start">
+                                    <li style="width: 100%;"><a href="vehicle-health-monitoring-and-iot.html">Vehicle Tracking &amp; IoT</a></li>
+                                    <li style="width: 100%;"><a href="system-integration.html">System Integration</a></li>
+                                    <li style="width: 100%;"><a href="web-app-solution.html">Web App Development</a></li>
+                                    <li style="width: 100%;"><a href="mobile-app-solution.html">Mobile App Development</a></li>
+                                    <li style="width: 100%;"><a href="consulting-solution.html">IT Consulting Solution</a></li>
+                                    <li style="width: 100%;"><a href="crm-solution.html">CRM Development</a></li>
+                                    <li style="width: 100%;"><a href="erp-solution.html">ERP Development</a></li>
+                                    <li style="width: 100%;"><a href="ai-dashcam.html">AI Dashcam</a></li>
+                                    <li style="width: 100%;"><a href="ai-mdvr.html">AI MDVR</a></li>
+                                    <li style="width: 100%;"><a href="360-vision.html">AI 360° Vision Systems</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3">
+                    <div class="footer-contact-info">
+                        <h3 class="mb-2">Contact Information</h3>
+                        <div class="contact-info-body mb-3" style="align-items: flex-start;">
+                            <div class="icon-box me-2 mt-1" style="width: 30px; height: 30px; border: none;">
+                                <img style="width: 18px; height: 18px;" src="images/icon-location.svg" alt="">
+                            </div>
+                            <div>
+                                <a href="https://www.google.com/maps/place/Nuevas+Technologies+Pvt.+Ltd/data=!4m7!3m6!1s0x3bc2b8c9a4894ecb:0xa12daa5b17e07105!8m2!3d18.59643!4d73.7187876!16s%2Fg%2F11h0d0zbc!19sChIJy06JpMm4wjsRBXHgF1uqLaE" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">
+                                    <h1 class="mt-0 p-0" style="color: white; font-size: 0.8rem;">
+                                        <span style="background-clip: text; -webkit-text-fill-color: transparent; background-image: linear-gradient(267.43deg, var(--accent-color) 4.95%, var(--dark-color) 97.92%); font-size: 13px; text-decoration: underline;">Corporate Office</span><br>
+                                        <span style="font-size: 14px; font-weight: 350;">1116 Gera Imperium Rise,<br>Opp to Wipro Circle, Hinjewadi Phase 2,<br>Pune - 411057</span>
+                                    </h1>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row footer-copyright m-0 mt-4 p-0 pt-3">
+          <div class="footer-menu col-md-9 col-12">
+            <ul class="footer-policy-links">
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="terms-condition.html">Terms and Conditions</a></li>
+              <li><a href="cancellation-policy.html">Cancellation & Refund Policy</a></li>
+              <li><a href="shippingdeliverypolicy.html">Shipping & Delivery Policy</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-12">
+            <p class="text-white">© 2026 Nuevastech. All rights reserved.</p>
+          </div>
+        </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/mousecursor.js"></script>
+    <script src="js/custom.js"></script>
+</body>
+</html>
